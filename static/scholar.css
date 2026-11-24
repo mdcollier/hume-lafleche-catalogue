@@ -59,7 +59,7 @@ a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
   font-size: 10px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--mute);
+  color: #6f675c; /* WCAG 1.4.3: #8a7f66 was about 3.7:1 on the ground; #6f675c is 5.2:1 */
   margin-bottom: 4px;
 }
 .scholar-brand-title {
