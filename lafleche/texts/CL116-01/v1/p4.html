@@ -423,6 +423,75 @@
     a.lz-pn{width:2.2rem;font-size:10.5px}
   }
 
+  .lzt{--numw:4.2rem}
+  /* dark mode for the reading pages */
+  @media (prefers-color-scheme:dark){
+    .lzt{--paper:#121112;--surface:#1a191a;--ink:#ecebe8;--ink2:#d5d2ce;--muted:#aaa5a1;--rule:#3b3738;--rule2:#2c2a2b;
+      --accent:#e3c06b;--focus:#e3c06b;--band:#3e0c13;--onband:#ffffff;--onband2:#ead7db;--gold:#e3c06b;--goldink:#dcb862;
+      --panel:#211f20;--ai:#c4c9d0;--sel:#33291a;--tgt:#221e17}
+    body:has(.lzt){--paper:#121112;--surface:#1a191a;--ink:#ecebe8;--ink2:#d5d2ce;--muted:#aaa5a1;--rule:#3b3738;--rule2:#2c2a2b;
+      --accent:#e3c06b;--focus:#e3c06b;--band:#3e0c13;--onband:#ffffff;--onband2:#ead7db;--gold:#e3c06b;--goldink:#dcb862;
+      --panel:#211f20;--ai:#c4c9d0;--sel:#33291a;--tgt:#221e17;--ground:#121112;--ink-2:#d5d2ce;--ink-3:#c4c0bb;--mute:#aaa5a1}
+    body.scholar-surface:has(.lzt){background:var(--paper);color:var(--ink)}
+    .lzt a{color:var(--accent)}
+  }
+  .lzt{color:var(--ink)}
+  /* the status of the text: an editorial caution; the source: documentation */
+  .lzt .lz-textstatus{border:0;border-left:3px solid var(--accent);background:none;border-radius:0;padding:2px 0 2px 18px;margin:18px 0;max-width:44rem}
+  .lzt .lz-textstatus .lz-h3{font-family:var(--serif);font-style:normal;font-size:16.5px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--accent);margin:0 0 4px}
+  .lzt .lz-textstatus .lz-p{font-size:16.5px}
+  .lzt .lz-textsource{max-width:44rem;border-top:1px solid var(--rule);padding-top:8px}
+  .lzt .lz-textsource .lz-h3{font-family:var(--serif);font-style:normal;font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--ink2);margin:4px 0}
+  .lzt .lz-textsource .lz-p{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--ink2)}
+  .lzt .lz-textsource .lz-copynote{border-left:3px solid var(--goldink);padding-left:10px}
+  /* the citation template */
+  .lzt-cite{max-width:44rem;border-top:1px solid var(--rule);margin:14px 0 0;padding-top:8px}
+  .lzt-cite .lz-h3{font-family:var(--serif);font-style:normal;font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--accent);margin:0}
+  .lzt-cite-t{font-family:var(--serif);font-size:15.5px;line-height:1.5;color:var(--ink);overflow-wrap:anywhere;margin:4px 0;padding-left:1.6em;text-indent:-1.6em}
+  .lzt-cite-n{font-family:var(--mono);font-size:.9em}
+  /* the text: reading column, numbers in the margin */
+  .lzt .lz-h2{font-family:var(--serif)}
+  .lzt-numhead{max-width:44rem;font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--ink2);border-left:3px solid var(--goldink);padding:1px 0 1px 10px;margin:0 0 10px}
+  .lzt .lz-srctext{max-width:calc(44rem + var(--numw));border-top:1px solid var(--ink);padding-top:16px;margin:0 0 18px}
+  .lzt .lz-srctext p{font-family:var(--serif);font-size:18px;line-height:1.6;padding-left:var(--numw);margin:0 0 .75em;color:var(--ink)}
+  .lzt .lz-srctext p:target{background:var(--tgt);box-shadow:inset 3px 0 0 var(--accent)}
+  .lzt a.lz-pn{font-family:var(--mono);font-size:13px;line-height:1.6;width:calc(var(--numw) - 1.2rem);top:.3em;color:var(--muted);text-decoration:none}
+  #lzt .lz-srctext a.lz-pn{text-decoration-color:var(--rule);text-underline-offset:3px}
+  #lzt .lz-srctext a.lz-pn:hover{color:var(--accent);text-decoration-color:var(--accent)}
+  .lzt a.lz-pn:focus-visible{outline:2px solid var(--focus);outline-offset:2px;color:var(--accent)}
+  .lzt a.lz-pn.lzt-cited{color:var(--accent);font-weight:600}
+  .lzt a.lz-pn.lzt-cited::after{content:"\2020";content:"\2020" / "";margin-left:2px}
+  /* the slip that opens under a chosen paragraph */
+  .lzt-slip{margin:2px 0 16px var(--numw);padding:10px 14px 8px;background:var(--surface);border-top:3px solid var(--accent);border-bottom:1px solid var(--ink);font-family:var(--sans);font-size:14px;color:var(--ink2)}
+  #lzt .lz-srctext .lzt-slip p{padding-left:0;margin:0 0 6px;font-family:var(--sans);font-size:14px;line-height:1.5;color:var(--ink2)}
+  #lzt .lz-srctext .lzt-slip p.lzt-slip-h{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--accent);margin:0 0 4px}
+  #lzt .lz-srctext .lzt-slip p.lzt-cite-t{font-family:var(--serif);font-size:15.5px;color:var(--ink);padding-left:1.6em;text-indent:-1.6em}
+  .lzt-slip .lzt-cite-n{font-family:inherit;font-size:inherit;font-weight:600}
+  .lzt-slip-xh{font-weight:600}
+  .lzt-slip-h:focus{outline:none}
+  #lzt .lz-srctext .lzt-slip p.lzt-slip-act{margin:8px 0 2px;display:flex;gap:8px}
+  .lzt-slip-x{list-style:none;margin:8px 0 0;padding:6px 0 0;border-top:1px solid var(--rule2);font-family:var(--sans);font-size:14px}
+  .lzt-btn{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:0;padding:4px 10px;cursor:pointer}
+  .lzt-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+  .lzt-said{align-self:center;font-size:13px;color:var(--ink2)}
+  /* the comparisons that cite paragraphs of this page */
+  .lzt-xrefs{max-width:44rem;border-top:1px solid var(--rule);margin:14px 0 4px;padding-top:8px}
+  .lzt-xrefs .lz-h3{font-family:var(--serif);font-style:normal;font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--ink2);margin:0 0 4px}
+  .lzt-xref-list{list-style:none;margin:6px 0;padding:0;font-family:var(--sans);font-size:14px}
+  .lzt-xref-list li{padding:6px 0;border-top:1px solid var(--rule2)}
+  .lzt-xref-p{font-family:var(--mono);font-size:13px}
+  .lzt-xref-st{color:var(--ink2)}
+  .lzt .lz-partnav,.lzt .lz-parts{font-family:var(--sans)}
+  @media (max-width:760px){
+    .lzt{--numw:3rem}
+    .lzt .lz-srctext p{font-size:17px}
+    .lzt a.lz-pn{font-size:13px}
+  }
+  @media print{
+    .lzt-slip,.lzt-btn{display:none !important}
+    .lzt .lz-srctext p:target{background:none;box-shadow:none}
+  }
+
 </style>
 </head>
 <body class="scholar-surface">
@@ -455,6 +524,7 @@
   </nav>
   <div class="banner"><strong>Claim ceiling.</strong> This site presents approved source previews, catalogue materials, computational routing metadata, and review records to support scholarly inspection. It does not claim that Hume read, used, borrowed from, contacted, depended on, or was influenced by any listed text.</div>
 
+<div class="lzt" id="lzt">
   <p class="lz-ceiling">These pages record textual relations that may warrant historical investigation. They are not evidence that Hume read, used, borrowed from, recalled or replied to any of these books.</p>
   <p class="lz-lead" id="volume">Volume 1 of 4: <cite>Dictionnaire historique et critique (Tome 1)</cite>. Part 4 of 9, paragraphs 4501 to 6000.</p>
   <section class="lz-textsource" id="source">
@@ -469,10 +539,17 @@
     <p class="lz-p" id="rights">The work is in the public domain. The project claims no rights in this text. The digitisation is the BnF&#39;s: its published conditions allow non-commercial reuse free of charge with the source credit above; commercial reuse requires a licence from the BnF.</p>
     <p class="lz-note">The full statement of this volume&#39;s source is on its first page. <a href="index.html">Volume 1, part 1</a> · <a class="lz-gettext" href="text.txt">Download as plain text</a></p>
   </section>
+  <section class="lzt-cite" id="cite" aria-labelledby="cite-h">
+    <h2 class="lz-h3" id="cite-h">How to cite a paragraph</h2>
+    <p class="lzt-cite-t" id="cite-template">Historical Libraries Research Portal. Pierre Bayle, “Dictionnaire historique et critique”, volume 1, working machine-read text, para. <span class="lzt-cite-n">[number]</span> (the project's paragraph number, not a page of the printed book). Text published November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/texts/CL116-01/v1/p4.html#p<span class="lzt-cite-n">[number]</span>. Accessed [date].</p>
+    <p class="lz-note">Replace [number] with the paragraph&#39;s number from the margin. Select a number in the margin to see the citation of that paragraph completed.</p>
+  </section>
+  
   <p class="lz-note lz-partnav"><a rel="prev" href="p3.html">← Part 3</a> · <a rel="next" href="p5.html">Part 5 →</a> · <a href="../index.html">All volumes of this work</a> · <a href="../../../works/CL116-01/index.html">The work's page</a> · <a href="../../index.html">All working texts</a></p>
   <p class="lz-note lz-parts">Parts of volume 1: <a href="index.html">1</a> <a href="p2.html">2</a> <a href="p3.html">3</a> <strong>4</strong> <a href="p5.html">5</a> <a href="p6.html">6</a> <a href="p7.html">7</a> <a href="p8.html">8</a> <a href="p9.html">9</a></p>
 
   <h2 class="lz-h2" id="text">The text</h2>
+  <p class="lzt-numhead" id="numbering">Numbers in the margin are the project&#39;s paragraph numbers (para.) in this machine-read text. They are not page numbers of the printed book. <a href="../../../glossary/index.html#term-paragraph-numbers">What “para.” means</a>.</p>
   <div class="lz-srctext" lang="fr">
 <p id="p4501"><a class="lz-pn" href="#p4501">4501</a>(112) Voiez le Chapitr VII, du Ciapie IV, du I. cie; &amp;, qu’en général, les idées des Anciens, qui brouillées que le cahos même. Disons pour le I. Nous avons vu (117) pourquoi Anaxagoras vouloit que chaque chose fût composée de particules semblables : il vouloit éviter par là, qu’un corps ne fut fait de rien. Or comme les alimens les plus simples peuvent être la matiere Livre de sa dont toutes les parties d’un animal se nourrissent, il faloit Physique (112) Ci qu’il avoüãt que l’herbe d’un pré contient actuellement des os, &amp; des ongles, &amp; des cornes, beaucoup de sang, beaudessus dans coup de chair, beaucoup de peaux &amp; de poils, &amp;C. Elle la Remar(118) voiez Aristotel. n’étoit donc point composée de particules semblables, elle étoit plutôt un assemblage de toutes sortes d’héterogénéitez : à quoi servoit donc la doctrine des homxoméries? Ne faloit-il pas qu’il l’abandonnât dans tous les cas particuliers, après l’avoir suposée dans le général ? Ce que j’ai dit de l&#39;herbe, ne convient-il pas au lait, au vin, à l’eau, au pain, &amp; à une infinité d’autres choses ? Y a-t-il aucun corps, qui ne serve de matiere à plusieurs autres, dans les changemens qu’on apelle génération &amp; corruption ? Voici donc de prémiers principes, qui sont homogenes, &amp; qui ne Ie sont point. Ils le sont dans la suposition d’Anaxagoras; &amp; ils ne le sont point en effet : puis que les mixtes devant être selon lui de la même nature que leurs principes, &amp; n’étant qu’un assemblage de parties dissemblables, il s’ensuit que les principes sont héterogenes. Je rétoucherai ceci dans le Paragraphe V II. Il se trouvera de plus que tous les noms ont été mal imposez : car, par éxemple, si tout le sang des animaux avoit été dans les herbes qu’ils ont mangées, elles méritoient mieux le nom de sang, que celui de foin. Anaxagoras répondoit que certaines particules étant plus nombreuses dans un mixte, ou placées à la surface, le faisoient paroitre uniforme, &amp; lui procuroient un nom spécifique (118). Lucrece a réfuté cette réponse par les fausses conséquences</p>
 <p id="p4502"><a class="lz-pn" href="#p4502">4502</a>tibr.Ecat, qui en émanent.» Il résulteroit de là,, dit-il (119),, que Iv,pag.456. » quand on brise les grains, on en tireroit quelques par¬ (119) Lu¬ ,ticules de sang, ou de quelqu’un des autres organes dont cret Libr. I, » notre corps est composé. Or cela est contraire à l’expé¬ V. s.4 des argumens d’Aristote (116), quelque subtils &amp; quelque solides qu’ils puissent être: &amp;, s’il se trouve que mes Réflé¬ Livre de sa xions aient du raport aux siennes, ce sera un pur hazard. Métaphysie, &amp; le que (C).</p>
@@ -1977,6 +2054,99 @@
 </div>
   <p class="lz-note lz-partnav"><a rel="prev" href="p3.html">← Part 3</a> · <a rel="next" href="p5.html">Part 5 →</a> · <a href="../index.html">All volumes of this work</a> · <a href="../../../works/CL116-01/index.html">The work's page</a> · <a href="../../index.html">All working texts</a></p>
   <p class="lz-note lz-parts">Parts of volume 1: <a href="index.html">1</a> <a href="p2.html">2</a> <a href="p3.html">3</a> <strong>4</strong> <a href="p5.html">5</a> <a href="p6.html">6</a> <a href="p7.html">7</a> <a href="p8.html">8</a> <a href="p9.html">9</a></p>
+</div>
+<script>
+(function(){
+  var root = document.getElementById('lzt');
+  if (!root || !root.querySelector || !document.createElement) return;
+  var src = root.querySelector('.lz-srctext');
+  var tpl = document.getElementById('cite-template');
+  if (!src || !tpl) return;
+  var byP = {};
+  Array.prototype.forEach.call(root.querySelectorAll('#cited li[data-p]'), function (li) {
+    var n = li.getAttribute('data-p');
+    byP[n] = li;
+    var a = document.querySelector('#p' + n + ' > a.lz-pn');
+    if (a) { a.classList.add('lzt-cited'); a.setAttribute('title', 'Cited by a comparison on this site'); }
+  });
+  var slip = null;
+  function close() { if (slip && slip.parentNode) slip.parentNode.removeChild(slip); slip = null; }
+  function open(n, moveFocus) {
+    var p = document.getElementById('p' + n);
+    if (!p || p.parentNode !== src) return;
+    close();
+    slip = document.createElement('div');
+    slip.className = 'lzt-slip';
+    slip.setAttribute('role', 'group');
+    slip.setAttribute('lang', 'en');
+    slip.setAttribute('aria-label', 'Paragraph ' + n + ': citation and cross-references');
+    var h = document.createElement('p');
+    h.className = 'lzt-slip-h';
+    h.textContent = 'para. ' + n;
+    slip.appendChild(h);
+    var c = tpl.cloneNode(true);
+    c.removeAttribute('id');
+    Array.prototype.forEach.call(c.querySelectorAll('.lzt-cite-n'), function (s) { s.textContent = n; });
+    slip.appendChild(c);
+    var act = document.createElement('p');
+    act.className = 'lzt-slip-act';
+    var said = document.createElement('span');
+    said.className = 'lzt-said';
+    said.setAttribute('role', 'status');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'lzt-btn'; b.textContent = 'Copy citation';
+      b.addEventListener('click', function () {
+        navigator.clipboard.writeText(c.textContent.replace(/\s+/g, ' ').trim()).then(function () { said.textContent = 'Citation copied.'; }, function () { said.textContent = 'The citation could not be copied; select it instead.'; });
+      });
+      act.appendChild(b);
+    }
+    var x = document.createElement('button');
+    x.type = 'button'; x.className = 'lzt-btn'; x.textContent = 'Close';
+    x.addEventListener('click', function () { var a = p.querySelector('a.lz-pn'); close(); if (a) a.focus(); });
+    act.appendChild(x);
+    act.appendChild(said);
+    slip.appendChild(act);
+    if (byP[n]) {
+      var ul = document.createElement('ul');
+      ul.className = 'lzt-slip-x';
+      var li = byP[n].cloneNode(true);
+      li.removeAttribute('data-p');
+      var self = li.querySelector('.lzt-xref-p');
+      if (self) {
+        var after = self.nextSibling;
+        li.removeChild(self);
+        if (after && after.nodeType === 3) after.textContent = after.textContent.replace(/^:\s*/, '');
+      }
+      var lab = document.createElement('span');
+      lab.className = 'lzt-slip-xh';
+      lab.textContent = 'Cited by: ';
+      li.insertBefore(lab, li.firstChild);
+      ul.appendChild(li);
+      slip.appendChild(ul);
+    }
+    slip.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { var a = p.querySelector('a.lz-pn'); close(); if (a) a.focus(); }
+    });
+    src.insertBefore(slip, p.nextSibling);
+    if (moveFocus) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
+  }
+  function fromHash(moveFocus) { var m = /^#p(\d+)$/.exec(location.hash); if (m) open(m[1], moveFocus); else close(); }
+  root.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a.lz-pn, a.lzt-xref-p');
+    if (!a || (slip && slip.contains(a))) return;
+    var n = (a.getAttribute('href') || '').slice(2);
+    if (location.hash === '#p' + n) {
+      ev.preventDefault();
+      var p = document.getElementById('p' + n);
+      if (p && a.classList.contains('lzt-xref-p')) p.scrollIntoView({ block: 'start' });
+      open(n, true);
+    }
+  });
+  window.addEventListener('hashchange', function () { fromHash(true); });
+  fromHash(false);
+})();
+</script>
 
 </main>
 <footer class="scholar-footer">
