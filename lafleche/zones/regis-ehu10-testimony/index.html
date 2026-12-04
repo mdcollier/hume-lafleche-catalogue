@@ -264,6 +264,351 @@
     .lz-stack > tbody.lz-wgroup th{display:block;text-align:left}
   }
 
+  /* ---------- tokens ---------- */
+  .lzr2{--paper:#f3f3f1;--surface:#ffffff;--ink:#1a1818;--ink2:#3b3636;--muted:#5d5757;--rule:#cdc9c6;--rule2:#e4e1de;
+    --accent:#82202b;--focus:#82202b;--band:#561019;--onband:#ffffff;--onband2:#eddcd8;--gold:#d6b35f;--goldink:#76581a;
+    --panel:#ebeae7;--stagefill:#ecebe8;--ai:#41464d;--sel:#f6efdc;--tgt:#faf7ee;
+    --rel-opposition:#235ead;--rel-qualification:#ad451d;--rel-support:#167149;--rel-different_target:#87600b;--rel-unclear:#5d5757;
+    --serif:'EB Garamond',Garamond,'Times New Roman',serif;--sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;--off:0px;--mw:0px}
+  body:has(.lzr2){--paper:#f3f3f1;--surface:#ffffff;--ink:#1a1818;--ink2:#3b3636;--muted:#5d5757;--rule:#cdc9c6;--rule2:#e4e1de;
+    --accent:#82202b;--focus:#82202b;--band:#561019;--onband:#ffffff;--onband2:#eddcd8;--gold:#d6b35f;--goldink:#76581a;
+    --panel:#ebeae7;--stagefill:#ecebe8;--ai:#41464d;--sel:#f6efdc;--tgt:#faf7ee;
+    --rel-opposition:#235ead;--rel-qualification:#ad451d;--rel-support:#167149;--rel-different_target:#87600b;--rel-unclear:#5d5757;
+    --serif:'EB Garamond',Garamond,'Times New Roman',serif;--sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+    --mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;--off:0px;--mw:0px}
+  .lzr2{color:var(--ink);background:var(--paper);counter-reset:lzsec}
+  body.scholar-surface:has(.lzr2){background:var(--paper);color:var(--ink)}
+
+  /* ---------- the masthead: a maroon band closed by a gold thick-and-thin rule ---------- */
+  body:has(.lzr2) .scholar-header{background:var(--band);border-bottom:0;position:relative}
+  body:has(.lzr2) .scholar-header::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:7px;
+    background:linear-gradient(var(--gold),var(--gold)) top/100% 3px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom/100% 1px no-repeat}
+  body:has(.lzr2) .scholar-header-inner{padding:22px 32px 18px;align-items:center}
+  body:has(.lzr2) .scholar-brand{display:grid;grid-template-columns:46px auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;color:var(--onband)}
+  body:has(.lzr2) .scholar-brand::before{content:"";grid-row:1/3;width:46px;height:46px;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46'%3E%3Cg fill='none' stroke='%23d6b35f' stroke-linecap='round'%3E%3Cpath stroke-width='3' d='M6 8v8M6 19v8M6 30v8M40 8v8M40 19v8M40 30v8'/%3E%3Cpath stroke-width='2' d='M9 12C23 12 23 34 37 34M9 34C23 34 23 12 37 12M9 23H37'/%3E%3C/g%3E%3C/svg%3E") center/46px 46px no-repeat}
+  body:has(.lzr2) .scholar-brand-kicker{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.16em;text-transform:none;font-variant-caps:all-small-caps;color:var(--gold);margin:0 0 3px}
+  body:has(.lzr2) .scholar-brand-title{font-family:var(--serif);font-style:italic;font-size:27px;font-weight:400;letter-spacing:0;color:var(--onband)}
+  body:has(.lzr2) .scholar-nav{font-family:var(--serif);font-size:16px;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;gap:4px 22px;flex-wrap:wrap;justify-content:flex-end}
+  body:has(.lzr2) .scholar-nav a{color:var(--onband);border-bottom:1px solid transparent}
+  body:has(.lzr2) .scholar-nav a:hover{color:var(--gold);border-bottom-color:var(--gold)}
+  body:has(.lzr2) .scholar-header a:focus-visible,body:has(.lzr2) .scholar-footer a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+  /* ---------- running head (the La Flèche section navigation), crumbs, title ---------- */
+  body:has(.lzr2) main.scholar-main{padding-top:30px}
+  body:has(.lzr2) .crumbs{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0 0 14px}
+  body:has(.lzr2) .crumbs a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  body:has(.lzr2) .scholar-landing h1{font-family:var(--serif);font-size:2.75rem;font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink);margin:0 0 6px;max-width:24ch}
+  body:has(.lzr2) .scholar-landing .subtitle{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--ink2);margin:0 0 20px}
+  body:has(.lzr2) .lf-subnav{background:none;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:9px 0 10px;margin:0 0 22px;gap:6px 30px}
+  body:has(.lzr2) .lf-group-label{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;color:var(--muted)}
+  body:has(.lzr2) .lf-link{font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--ink2);border-bottom:2px solid transparent}
+  body:has(.lzr2) .lf-link:hover{color:var(--accent);border-bottom-color:var(--rule)}
+  body:has(.lzr2) .lf-cur{color:var(--accent);border-bottom-color:var(--gold)}
+  body:has(.lzr2) .lf-link:focus-visible{outline:2px solid var(--focus)}
+  /* the claim ceiling: the page's notice to the reader, ruled above and continued by the status of the zone */
+  body:has(.lzr2) .banner{background:var(--surface);border:0;border-top:2px solid var(--ink);border-radius:0;margin:0;padding:12px 16px 4px;font-family:var(--sans);font-size:13.5px;line-height:1.55;color:var(--ink2)}
+  body:has(.lzr2) .banner strong{font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--accent)}
+
+  /* ---------- the title-page block: status, reading guide, description, figures ---------- */
+  .lzr2-status{background:var(--surface);border:0;border-bottom:1px solid var(--rule);padding:2px 16px 14px;margin:0 0 18px}
+  .lzr2-status .lz-kind{display:block;background:none;border:0;border-left:3px solid var(--accent);border-radius:0;padding:1px 0 1px 10px;margin:6px 0 8px;font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.05em;font-variant-caps:all-small-caps;color:var(--accent)}
+  .lzr2-status .lz-ceiling{border:0;padding:0;margin:0;font-family:var(--sans);font-size:13.5px;color:var(--ink2);max-width:none}
+  .lzr2-ways{display:flex;flex-wrap:wrap;gap:0;margin:0 0 20px;border-bottom:1px solid var(--rule)}
+  .lzr2-ways a{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--accent);text-decoration:none;padding:4px 22px 10px 0;margin-right:22px;border-right:1px solid var(--rule)}
+  .lzr2-ways a:last-child{border-right:0}
+  .lzr2-ways a:hover{text-decoration:underline;text-underline-offset:3px}
+  .lzr2 .lz-facts{font-family:var(--serif);font-size:18px;grid-template-columns:max-content 1fr;gap:2px 18px;margin:0 0 16px}
+  .lzr2 .lz-facts dt{font-family:var(--serif);font-size:16px;font-weight:500;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;color:var(--muted);padding-top:1px}
+  .lzr2 .lz-facts dd{color:var(--ink)}
+  .lzr2 .lz-facts a{color:var(--accent);text-decoration:none}
+  .lzr2 .lz-facts a:hover{text-decoration:underline}
+  .lzr2 .lz-facts cite{font-style:italic}
+  /* the counts as a ruled table of figures, not tiles */
+  .lzr2 .lz-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin:0 0 10px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
+  .lzr2 .lz-stat{background:none;border:0;border-left:1px solid var(--rule);border-radius:0;padding:10px 16px 12px}
+  .lzr2 .lz-stat:first-child{border-left:0;padding-left:0}
+  .lzr2 .lz-stat b{font-family:var(--serif);font-size:2.6rem;font-weight:500;line-height:1;color:var(--accent);font-variant-numeric:lining-nums tabular-nums}
+  .lzr2 .lz-stat span{font-family:var(--sans);font-size:13px;line-height:1.4;color:var(--ink2);margin-top:6px}
+  .lzr2 .lz-note,.lzr2 .lz-scrollhint{font-family:var(--sans);font-size:13px;line-height:1.55;color:var(--muted)}
+  .lzr2 .lz-note a,.lzr2 .lz-scrollhint a,.lzr2 .lz-p a,.lzr2 .lz-list a{color:var(--accent);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}
+  .lzr2 a{color:var(--accent)}
+  .lzr2-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .lzr2 a:focus-visible,.lzr2-btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:0}
+
+  /* ---------- section headings, numbered like the sections of a treatise ---------- */
+  .lzr2 .lz-h2{counter-increment:lzsec;font-family:var(--serif);font-size:1.95rem;font-weight:500;line-height:1.15;color:var(--ink);border-top:1px solid var(--ink);padding-top:22px;margin:44px 0 12px;position:relative}
+  .lzr2 .lz-h2::before{content:"§\2009" counter(lzsec);content:"§\2009" counter(lzsec) / "";font-size:.6em;font-weight:500;color:var(--goldink);margin-right:.55em;vertical-align:.2em;font-variant-numeric:lining-nums}
+  .lzr2 section.lz-ai{border-left:0;padding:0;margin-top:0;margin-bottom:0}
+  .lzr2 .lz-ai > .lz-h2{margin-top:44px;border-top:1px solid var(--ink);padding-top:22px}
+  .lzr2 .lz-h3{font-family:var(--serif);font-size:1.3rem;font-weight:500;font-style:italic;color:var(--ink);margin:22px 0 6px}
+  /* the evidential label as a gloss: sans-serif, introduced by a short gold rule */
+  .lzr2 .lz-ai-label{font-family:var(--sans);font-size:13px;font-weight:500;line-height:1.45;color:var(--ai);margin:0 0 12px;padding-top:8px;position:relative;max-width:72ch}
+  .lzr2 .lz-ai-label::before{content:"";position:absolute;left:0;top:0;width:28px;border-top:2px solid var(--gold)}
+  .lzr2 .lz-p,.lzr2 .lz-limit p,.lzr2 .lz-list{font-family:var(--serif);font-size:18px;line-height:1.55;color:var(--ink);max-width:68ch}
+  .lzr2 .lz-p{margin:0 0 14px}
+  .lzr2 .lz-p strong{font-weight:600;font-variant-caps:all-small-caps;letter-spacing:.04em;font-size:1.06em}
+  /* "What this does not show": an editorial caution, marked by the maroon rule of editorial matter */
+  .lzr2 .lz-limit{background:none;border:0;border-left:3px solid var(--accent);border-radius:0;padding:2px 0 2px 18px;margin:20px 0;max-width:68ch}
+  .lzr2 .lz-limit h3{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.06em;font-style:normal;font-variant-caps:all-small-caps;color:var(--accent);margin:0 0 4px}
+  .lzr2 .lz-genre{font-style:italic}
+  .lzr2 .lz-tagline{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.02em;color:var(--ink2);background:none;border-radius:0;padding:0;margin:0 8px 0 0}
+  .lzr2 .lz-list{list-style:none;padding:0;margin:6px 0 16px}
+  .lzr2 .lz-list li{margin:0;padding:9px 0 10px;border-top:1px solid var(--rule2)}
+  .lzr2 .lz-list li:first-child{border-top:1px solid var(--rule)}
+  .lzr2 .lz-list .lz-tagline{display:block;margin:0 0 2px}
+
+  /* ---------- contents: a table of contents numbered with the sections ---------- */
+  .lzr2-toc{font-family:var(--serif);font-size:17px;margin:4px 0 12px;padding:10px 0 12px;background:none;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;counter-reset:toc}
+  .lzr2-toc-h{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;color:var(--muted);margin:0 0 6px}
+  .lzr2-toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px}
+  .lzr2-toc li{counter-increment:toc}
+  .lzr2-toc li::before{content:"§\2009" counter(toc) "\2002";content:"§\2009" counter(toc) "\2002" / "";font-size:.8em;color:var(--goldink);font-variant-numeric:lining-nums}
+  .lzr2-toc a{color:var(--ink2);text-decoration:none}
+  .lzr2-toc a:hover{color:var(--accent);text-decoration:underline}
+  .lzr2-toc-rec{font-family:var(--mono);font-size:13px;color:var(--muted);margin:10px 0 0;letter-spacing:.02em}
+
+  /* ---------- wide screens: the page with a margin ---------- */
+  @media (min-width:1180px){
+    .lzr2{--mw:190px;--off:230px}
+    body:has(.lzr2){--mw:190px;--off:230px}
+    body:has(.lzr2) main.scholar-main,body:has(.lzr2) .scholar-header-inner,body:has(.lzr2) .scholar-footer-inner{max-width:1320px}
+    .lzr2-intro{display:grid;grid-template-columns:var(--mw) minmax(0,1fr);gap:0 40px;align-items:start}
+    .lzr2-toc{position:sticky;top:16px;margin-top:44px;padding-top:22px}
+    .lzr2-toc ul{display:block}
+    .lzr2-toc li{margin:0 0 8px;padding-left:2.1em;text-indent:-2.1em}
+    .lzr2-toc-rec{border-top:1px solid var(--rule);padding-top:10px}
+    /* after the overview, everything is set in the reading column; headings rule across the margin, whose
+       right edge carries the section mark; each analyst section's label stands in the margin as a gloss */
+    #lzr2 > .lzr2-intro ~ *{margin-left:var(--off)}
+    #lzr2 > .lzr2-intro ~ section{position:relative}
+    #lzr2 > .lzr2-intro ~ .lz-h2{margin-left:0;padding-left:var(--off)}
+    #lzr2 > .lzr2-intro ~ section > .lz-h2,#lzr2 > .lzr2-intro ~ section > .lzr2-sechead{margin-left:calc(-1 * var(--off));padding-left:var(--off)}
+    #lzr2 > .lzr2-intro ~ section > .lzr2-sechead{border-top:1px solid var(--ink);padding-top:22px;margin-top:44px;position:relative}
+    #lzr2 > .lzr2-intro ~ section > .lzr2-sechead > .lz-h2{border-top:0;padding:0;margin:0;position:static}
+    #lzr2 > .lzr2-intro ~ .lz-h2::before,#lzr2 > .lzr2-intro ~ section .lz-h2::before{position:absolute;left:0;width:var(--mw);top:30px;text-align:right;margin:0;font-size:1.15rem;vertical-align:0}
+    #lzr2 > .lzr2-intro ~ section > .lzr2-sechead > .lz-h2::before{top:28px}
+    #lzr2 > .lzr2-intro ~ section > .lz-ai-label{position:absolute;left:calc(-1 * var(--off));width:var(--mw);margin:4px 0 0;text-align:left}
+    #lzr2 > .lzr2-intro ~ section .lzr2-ws{margin-left:calc(-1 * var(--off))}
+    #lzr2 > .lzr2-intro ~ .lz-tablewrap{margin-left:0}   /* the comparison record, like the figure, spans the margin */
+    .lzr2-js .lzr2-ws{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:0 28px;align-items:start}
+    .lzr2-js .lzr2-inspector{position:sticky;top:16px;margin-top:0}
+    /* each relationship record is a catalogue entry: its number and neighbours in the margin */
+    .lzr2-records > .lzr2-rec{margin-left:calc(-1 * var(--off));display:grid;grid-template-columns:var(--mw) minmax(0,1fr);column-gap:40px;max-width:calc(var(--off) + 760px)}
+    .lzr2-records > .lzr2-rec > *{grid-column:2}
+    .lzr2-records > .lzr2-rec > .lzr2-rec-top{grid-column:1;grid-row:1/span 12;flex-direction:column;justify-content:flex-start;align-items:flex-end;text-align:right;gap:6px;padding-top:4px}
+    .lzr2-records > .lzr2-rec .lzr2-rec-pos{font-size:22px}
+    /* in the overview, the caution "What this does not show" stands in the outer margin beside the claims it limits */
+    #reading{display:grid;grid-template-columns:minmax(0,660px) minmax(240px,1fr);column-gap:48px;align-items:start}
+    #reading > *{grid-column:1}
+    #reading > .lz-h2{grid-column:1/-1}
+    #reading > .lz-limit{grid-column:2;grid-row:3/span 6;margin:4px 0 0;position:sticky;top:16px}
+  }
+
+  /* ---------- the workspace: the figure as a plate, the inspector as a collation slip ---------- */
+  .lzr2-fighead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;border-top:1px solid var(--rule);padding-top:10px;margin-top:16px}
+  .lzr2-figtitle{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.08em;font-variant-caps:all-small-caps;color:var(--ink);margin:0}
+  .lzr2-figtitle:focus{outline:none}
+  .lzr2-figstate{margin:0;font-family:var(--sans);font-size:13px;color:var(--ink2)}
+  .lzr2 .lz-legend{font-family:var(--sans);font-size:13px;color:var(--ink2);margin:8px 0 10px}
+  .lzr2 .lz-legend-h{color:var(--muted);font-weight:600}
+  .lzr2 .lz-figscroll{background:var(--surface);border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);border-radius:0;padding:14px 10px}
+  .lzr2 .lz-fig figcaption p{font-family:var(--serif);font-size:16px;line-height:1.5;color:var(--ink2);max-width:92ch}
+  .lzr2 .lz-fig figcaption p.lzr2-capnote{font-family:var(--sans);font-size:13px;color:var(--muted)}
+  .lzr2 .lz-fig figcaption{margin-top:10px}
+  .lzr2 .lz-stage{fill:var(--stagefill)}
+  .lzr2 .lz-bracket{stroke:var(--muted)}
+  .lzr2 .lz-port{fill:var(--ink2)}
+  .lzr2 .lz-t1{fill:var(--ink)}
+  .lzr2 .lz-t2,.lzr2 .lz-t3{fill:var(--muted)}
+  .lzr2 .lz-svg text.lz-halo{stroke:var(--surface)}
+  .lzr2 .lz-curve{opacity:1}
+  .lzr2 .lz-lk[data-rel="opposition"] .lz-curve{stroke:var(--rel-opposition)}
+  .lzr2 .lz-lk[data-rel="qualification"] .lz-curve{stroke:var(--rel-qualification)}
+  .lzr2 .lz-lk[data-rel="support"] .lz-curve{stroke:var(--rel-support)}
+  .lzr2 .lz-lk[data-rel="different_target"] .lz-curve{stroke:var(--rel-different_target)}
+  .lzr2 .lz-lk[data-rel="unclear"] .lz-curve{stroke:var(--rel-unclear)}
+  .lzr2 .lz-mark-opposition{fill:var(--rel-opposition)}
+  .lzr2 .lz-mark-qualification{fill:var(--rel-qualification)}
+  .lzr2 .lz-mark-support{fill:var(--rel-support)}
+  .lzr2 .lz-mark-different_target{fill:var(--rel-different_target)}
+  .lzr2 .lz-mark-unclear{fill:none;stroke:var(--rel-unclear);stroke-width:1.6}
+  .lzr2 .lz-lka{cursor:pointer}
+  .lzr2 .lz-lka:focus{outline:none}
+  .lzr2 .lz-lka:focus-visible .lz-hit{stroke:var(--focus);stroke-opacity:.35}
+  .lzr2 .lz-lka:focus-visible .lz-curve{stroke-width:5px;stroke-dasharray:none}
+  .lzr2 .lz-align:has(.lz-lka:focus-visible) .lz-lk:not(:has(.lz-lka:focus-visible)) .lz-curve{opacity:.18}
+  .lzr2 .lz-align.lzr2-sel .lz-lk:not(.lzr2-on) .lz-curve,.lzr2 .lz-align.lzr2-sel .lz-lk:not(.lzr2-on) .lz-mark{opacity:.24}
+  .lzr2 .lz-align.lzr2-sel .lz-lk.lzr2-on .lz-curve{stroke-width:4.5px}
+  .lzr2-mk{width:11px;height:11px;flex:none;vertical-align:-1px;margin-right:7px;overflow:visible;color:var(--muted)}
+  .lzr2-mk path{fill:currentColor}
+  .lzr2-mk-opposition{color:var(--rel-opposition)}
+  .lzr2-mk-qualification{color:var(--rel-qualification)}
+  .lzr2-mk-support{color:var(--rel-support)}
+  .lzr2-mk-different_target{color:var(--rel-different_target)}
+  .lzr2-mk-unclear path{fill:none;stroke:currentColor;stroke-width:1.6}
+  .lzr2-sw-opposition{--c:var(--rel-opposition)}
+  .lzr2-sw-qualification{--c:var(--rel-qualification)}
+  .lzr2-sw-support{--c:var(--rel-support)}
+  .lzr2-sw-different_target{--c:var(--rel-different_target)}
+  .lzr2 .lz-sw{border-radius:0}
+  .lzr2 .lz-legend .lz-sw{--c:var(--ink2)}
+  .lzr2-openfig{margin:6px 0;font-family:var(--sans);font-size:13px;color:var(--muted)}
+  .lzr2-inspector{background:var(--surface);border:0;border-top:3px solid var(--accent);border-bottom:1px solid var(--ink);border-radius:0;padding:12px 18px 14px;margin:10px 0}
+  .lzr2-insp-hint{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0}
+  .lzr2-inspector .lzr2-rec{margin:0;max-width:none;border:0;padding:0;background:none;display:block}
+  .lzr2-inspector .lzr2-rec-top{flex-direction:row;align-items:baseline;justify-content:space-between}
+  .lzr2-inspector .lzr2-rec-h{font-size:1.5rem}
+  .lzr2-inspector .lzr2-rec-step{font-size:17px}
+  .lzr2-inspector .lzr2-cite-t{font-size:14.5px}
+  .lzr2-inspector .lzr2-loc{display:block}
+
+  /* ---------- the links table, set like a table in a scholarly book ---------- */
+  .lzr2-sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
+  .lzr2-sechead .lz-h2{margin-bottom:0}
+  .lzr2-count{margin:0;font-family:var(--sans);font-size:13px;color:var(--muted)}
+  .lzr2 .lz-tablewrap{margin:14px 0 18px}
+  .lzr2 .lz-table{font-family:var(--serif);font-size:16.5px;color:var(--ink);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+  .lzr2 .lz-table thead th{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.07em;font-variant-caps:all-small-caps;background:none;color:var(--ink2);border-bottom:1px solid var(--ink)}
+  .lzr2 .lz-table th,.lzr2 .lz-table td{border-bottom-color:var(--rule2);color:var(--ink);padding:7px 10px}
+  .lzr2 .lz-table td.lz-loc{font-family:var(--mono);font-size:13.5px;font-variant-numeric:tabular-nums}
+  .lzr2 .lz-table td.lz-ai{background:var(--surface)}
+  .lzr2 .lz-table thead th.lz-ai-label{background:none;color:var(--ai);border-left:0;font-family:var(--sans);font-size:13px;font-variant-caps:normal;letter-spacing:0}
+  .lzr2 .lz-table td.lz-ai-first,.lzr2 .lz-table th.lz-ai-first{border-left:2px solid var(--gold)}
+  .lzr2 .lz-table a{color:var(--accent)}
+  .lzr2 .lzr2-table td.lz-loc:nth-child(4){font-family:var(--serif);font-size:16.5px}
+  .lzr2-table tr[aria-current="true"] td{background:var(--sel)}
+  .lzr2-table tr[aria-current="true"] td:first-child{box-shadow:inset 3px 0 0 var(--accent)}
+  .lzr2-rowlink{font-weight:600;font-variant-numeric:lining-nums}
+
+  /* ---------- the relationship records: catalogue entries ---------- */
+  .lzr2-records{margin:26px 0 0}
+  .lzr2-records-head .lz-h3{margin-top:0}
+  .lzr2-recs-ctl{margin:8px 0 14px}
+  .lzr2-rec{background:none;border:0;border-top:1px solid var(--ink);border-radius:0;padding:14px 0 18px;margin:0;max-width:760px;scroll-margin-top:16px}
+  .lzr2-rec:target{background:var(--tgt);box-shadow:inset 0 3px 0 var(--accent)}
+  .lzr2-rec-top{display:flex;justify-content:space-between;gap:10px;font-family:var(--sans);font-size:13px;color:var(--muted)}
+  .lzr2-rec-top p{margin:0}
+  .lzr2-rec-pos{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--accent);font-variant-numeric:lining-nums}
+  .lzr2-pn a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}
+  .lzr2-off{color:var(--muted)}
+  .lzr2-rec-h{font-family:var(--serif);font-size:1.7rem;font-weight:500;line-height:1.15;color:var(--ink);margin:2px 0 4px;display:flex;align-items:center}
+  .lzr2-rec-h .lzr2-mk{width:13px;height:13px;margin-right:10px}
+  .lzr2-rec-h:focus{outline:none}
+  .lzr2-rec .lz-ai-label{margin:2px 0 8px}
+  .lzr2-rec-sub{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink2);margin:0 0 12px}
+  .lzr2-loc{margin:0;border-top:1px solid var(--rule2);padding-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+  .lzr2-loc dt{grid-row:1;font-family:var(--serif);font-size:16px;font-weight:500;letter-spacing:.05em;font-variant-caps:all-small-caps;color:var(--muted);margin:2px 0 2px}
+  .lzr2-loc dd{grid-row:2;margin:0 0 8px;font-family:var(--sans)}
+  .lzr2-locv{display:block;font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+  .lzr2-locn,.lzr2-locl{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+  .lzr2-locl a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}
+  .lzr2-rec-sh{font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--ink2);margin:12px 0 4px;border-top:1px solid var(--rule2);padding-top:10px}
+  .lzr2-rec-step{font-family:var(--serif);font-size:19px;line-height:1.5;color:var(--ink);margin:0 0 10px}
+  .lzr2-rec-act{font-family:var(--sans);font-size:13px;margin:0}
+  .lzr2-rec-act a{text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}
+  /* citations: a label in small capitals and the citation with a hanging indent, as in a bibliography */
+  .lzr2-cite{border-top:1px solid var(--rule2);margin-top:12px;padding-top:8px}
+  .lzr2-cite-h{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.08em;font-variant-caps:all-small-caps;color:var(--accent);margin:0}
+  .lzr2-cite-t{font-family:var(--serif);font-size:15.5px;line-height:1.5;color:var(--ink2);overflow-wrap:anywhere;margin:4px 0 0;padding-left:1.6em;text-indent:-1.6em}
+  .lzr2-secnote{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0 0 8px}
+
+  /* ---------- checks, comparison record, the work and its colophon ---------- */
+  .lzr2 .lz-two{gap:8px 36px}
+  .lzr2 .lz-two .lz-h3{font-size:1.2rem}
+  .lzr2-intro ~ .lz-two .lz-list,.lzr2-intro ~ .lz-two .lz-list li{font-family:var(--sans);font-size:14.5px;line-height:1.5}
+  .lzr2 .lz-fig figcaption p,.lzr2 .lz-table td,.lzr2 .lz-table th{color:var(--ink)}
+  .lzr2 .lz-sub{font-size:13px;color:var(--muted)}
+  .lzr2 .lz-differs{font-size:13px;color:var(--muted)}
+  .lzr2 .lz-mono,.lzr2 .lz-record,.lzr2 .lz-record .lz-mono{font-size:13px;color:var(--muted)}
+  .lzr2 .lz-stmt-row td{background:var(--surface);border-bottom-color:var(--rule)}
+  .lzr2 details.lz-stmt summary{font-family:var(--sans);font-size:13px;color:var(--ai)}
+  .lzr2 details.lz-stmt p{color:var(--ink)}
+  .lzr2 .lz-scrollhint a,body:has(.lzr2) .crumbs a{text-decoration:underline;text-underline-offset:2px}
+  .lzr2-cite-zone{max-width:760px;margin:22px 0 10px;padding-top:12px;border-top:0;position:relative}
+  .lzr2-cite-zone::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink)}
+  .lzr2-cite-zone .lzr2-cite-t{font-size:16.5px;color:var(--ink)}
+  @media (max-width:760px){
+    .lzr2 .lz-stack > tbody > tr,.lzr2 .lz-stack > tbody.lz-cmp{background:none;border:0;border-top:1px solid var(--ink);border-radius:0}
+    .lzr2 .lz-stack td[data-label]::before,.lzr2 .lz-cl{font-family:var(--sans);font-size:13px;letter-spacing:.04em;color:var(--muted)}
+    .lzr2 .lz-stack td.lz-stmt-cell,.lzr2 .lz-stack td.lz-unread,.lzr2 .lz-stack .lz-zone-row td,.lzr2 .lz-stack td.lz-ai-first{border-top-color:var(--rule)}
+    .lzr2 .lz-table{border-top:0;border-bottom:0}
+  }
+
+  /* ---------- the footer closes the page as the masthead opens it ---------- */
+  body:has(.lzr2) .scholar-footer{background:var(--band);border-top:0;position:relative;margin-top:48px}
+  body:has(.lzr2) .scholar-footer::before{content:"";position:absolute;left:0;right:0;top:-7px;height:7px;
+    background:linear-gradient(var(--gold),var(--gold)) top/100% 1px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom/100% 3px no-repeat}
+  body:has(.lzr2) .scholar-footer-inner{padding:18px 32px 22px}
+  body:has(.lzr2) .scholar-footer-nav{font-family:var(--serif);font-size:16px;letter-spacing:.06em;font-variant-caps:all-small-caps}
+  body:has(.lzr2) .scholar-footer-nav a{color:var(--onband)}
+  body:has(.lzr2) .scholar-footer-nav a:hover{color:var(--gold)}
+  body:has(.lzr2) .scholar-footer-note{font-family:var(--sans);font-size:13px;color:var(--onband2)}
+
+  /* ---------- script-only states: without the script every record and the figure are shown ---------- */
+  .lzr2-js .lzr2-records:not(.lzr2-all) .lzr2-rec:not(.lzr2-cur){display:none}
+  .lzr2-js .lzr2-folded{display:none}
+  .lzr2-btn{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--accent);background:var(--surface);border:1px solid var(--accent);border-radius:0;padding:5px 12px;cursor:pointer}
+  .lzr2-btn:hover{background:var(--sel)}
+  .lzr2-tip{font-size:13px;border-radius:0}
+
+  /* ---------- below the wide layout, the masthead stacks: brand above the navigation ---------- */
+  @media (max-width:1179px){
+    body:has(.lzr2) .scholar-header-inner{flex-direction:column;align-items:flex-start;gap:12px}
+    body:has(.lzr2) .scholar-nav{justify-content:flex-start}
+  }
+
+  /* ---------- narrow screens ---------- */
+  @media (max-width:760px){
+    body:has(.lzr2) .scholar-header-inner{padding:16px 16px 14px;align-items:flex-start}
+    body:has(.lzr2) .scholar-brand{grid-template-columns:38px auto;column-gap:12px}
+    body:has(.lzr2) .scholar-brand::before{width:38px;height:38px;background-size:38px 38px}
+    body:has(.lzr2) .scholar-brand-title{font-size:23px}
+    body:has(.lzr2) .scholar-brand-kicker{font-size:13px;letter-spacing:.08em}
+    body:has(.lzr2) .scholar-nav{justify-content:flex-start;font-size:15px;gap:2px 16px}
+    body:has(.lzr2) .scholar-landing h1{font-size:2.05rem}
+    body:has(.lzr2) .scholar-landing .subtitle{font-size:1.12rem}
+    body:has(.lzr2) .banner{padding:10px 12px 4px}
+    .lzr2-status{padding:2px 12px 12px}
+    .lzr2-ways a{font-size:17px;border-right:0;padding:4px 0 6px;margin-right:18px}
+    .lzr2 .lz-stats{grid-template-columns:1fr 1fr}
+    .lzr2 .lz-stat{padding:10px 12px}
+    .lzr2 .lz-stat:nth-child(odd){border-left:0;padding-left:0}
+    .lzr2 .lz-stat:nth-child(n+3){border-top:1px solid var(--rule)}
+    .lzr2 .lz-stat b{font-size:2.1rem}
+    .lzr2 .lz-h2{font-size:1.6rem}
+    .lzr2 .lz-p,.lzr2 .lz-limit p,.lzr2 .lz-list{font-size:17px}
+    .lzr2-rec-h{font-size:1.45rem}
+    .lzr2-loc{grid-template-columns:1fr}
+    .lzr2-loc dt,.lzr2-loc dd{grid-row:auto}
+    .lzr2-rec-step{font-size:18px}
+  }
+
+  /* ---------- dark mode: the reading room at night; gold takes over the accent ---------- */
+  @media (prefers-color-scheme:dark){
+    .lzr2{--paper:#121112;--surface:#1a191a;--ink:#ecebe8;--ink2:#d5d2ce;--muted:#aaa5a1;--rule:#3b3738;--rule2:#2c2a2b;
+      --accent:#e3c06b;--focus:#e3c06b;--band:#3e0c13;--onband:#ffffff;--onband2:#ead7db;--gold:#e3c06b;--goldink:#dcb862;
+      --panel:#211f20;--stagefill:#262425;--ai:#c4c9d0;--sel:#33291a;--tgt:#221e17;
+      --rel-opposition:#86b9ff;--rel-qualification:#ffab7d;--rel-support:#75dda6;--rel-different_target:#ebcb73;--rel-unclear:#aaa5a1}
+    body:has(.lzr2){--paper:#121112;--surface:#1a191a;--ink:#ecebe8;--ink2:#d5d2ce;--muted:#aaa5a1;--rule:#3b3738;--rule2:#2c2a2b;
+      --accent:#e3c06b;--focus:#e3c06b;--band:#3e0c13;--onband:#ffffff;--onband2:#ead7db;--gold:#e3c06b;--goldink:#dcb862;
+      --panel:#211f20;--stagefill:#262425;--ai:#c4c9d0;--sel:#33291a;--tgt:#221e17;
+      --rel-opposition:#86b9ff;--rel-qualification:#ffab7d;--rel-support:#75dda6;--rel-different_target:#ebcb73;--rel-unclear:#aaa5a1}
+    .lzr2 .lz-muted{color:var(--muted)}
+  }
+
+  /* ---------- print: every record, the figure and the lists; no controls, no inspector, no dimming ---------- */
+  @media print{
+    .lzr2-js .lzr2-records .lzr2-rec,.lzr2-js .lzr2-folded{display:block !important}
+    .lzr2-recs-ctl,.lzr2-openfig,.lzr2-figstate,.lzr2-inspector,body:has(.lzr2) .lz-tip{display:none !important}
+    .lzr2 .lz-align .lz-lk .lz-curve,.lzr2 .lz-align .lz-lk .lz-mark{opacity:1 !important}
+    .lzr2-js .lzr2-ws{display:block !important}
+    .lzr2 .lz-figscroll{overflow:visible !important}
+    .lzr2 .lz-align{min-width:0 !important;width:100% !important;height:auto !important}
+    .lzr2-rec{break-inside:avoid}
+  }
+
 </style>
 </head>
 <body class="scholar-surface">
@@ -296,8 +641,12 @@
   </nav>
   <div class="banner"><strong>Claim ceiling.</strong> This site presents approved source previews, catalogue materials, computational routing metadata, and review records to support scholarly inspection. It does not claim that Hume read, used, borrowed from, contacted, depended on, or was influenced by any listed text.</div>
 
-  <p class="lz-kind lz-kind-putative">Putative zone, not yet recorded by the principal investigator</p>
-  <p class="lz-ceiling">These pages record textual relations that may warrant historical investigation. They are not evidence that Hume read, used, borrowed from, recalled or replied to any of these books.</p>
+<div class="lzr2" id="lzr2">
+  <div class="lzr2-status">
+    <p class="lz-kind lz-kind-putative">Putative zone, not yet recorded by the principal investigator</p>
+    <p class="lz-ceiling">These pages record textual relations that may warrant historical investigation. They are not evidence that Hume read, used, borrowed from, recalled or replied to any of these books.</p>
+  </div>
+  <p class="lzr2-ways"><a href="#reading">Read the investigation <span aria-hidden="true">→</span></a> <a href="#alignment">Explore the arguments <span aria-hidden="true">→</span></a> <a href="#checks">See the checks <span aria-hidden="true">→</span></a></p>
   <dl class="lz-facts">
     <dt>Work</dt>
     <dd><a href="../../works/CL084-05/index.html">Pierre-Sylvain Régis, <cite>Cours entier de philosophie, ou système général selon les principes de M. Descartes</cite></a> (catalogue date 1691)</dd>
@@ -312,187 +661,520 @@
   </div>
   <p class="lz-note">Counts are of links the analyst constructed between paragraphs, some sharing a paragraph; they are not independent observations. All 14 links listed below: 7 substantive, 6 partial, 1 topical. A stretch is called a zone here when it has at least three links rated partial or substantive (<a href="../../method/index.html#zones">method</a>). Numbers given as “para.” followed by a number are paragraph numbers of the project&#39;s machine-read text of the French book, not page numbers of the printed book. Numbers given with “¶” are paragraph numbers within a section of Hume.</p>
 
-  <section class="lz-ai" id="reading">
-    <h2 class="lz-h2">Where the two texts meet and part</h2>
-    <p class="lz-ai-label">AI-assisted summary (written for display from one model analyst&#39;s reading; not reviewed by a second reader; not human-verified)</p>
-    <p class="lz-p lz-contrast">Régis sets out criteria for the credibility of testimony and applies them to Christian historical claims. Hume also asks about the credibility of witnesses, but weighs the testimony against how unusual the reported event is, as uniform experience judges it. The page&#39;s strongest result is an analysis of overlapping argumentative structures and of important philosophical disagreements; it is not evidence that Hume was responding to Régis.</p>
-    <p class="lz-p">Régis, paragraphs p513 to p532 of the machine-read text, is one compact apologetic argument: a rule for believing attested facts, applied to Moses and then to prophecy and the apostles, ending in the claim that religion needs only historical proof together with the gift of faith. The same joints appear in Hume&#39;s section in a different order: the rule of evidence, the supposition of fraud or folly, the Pentateuch, prophecy, omnipotence, faith. The two texts share a framework (facts are contingent, testimony gives less than sense, the question is the credit of the reporters) and are opposed on whether the nature of the fact counts against the testimony. That weighing is the part of Hume&#39;s section with no counterpart in the Régis stretch.</p>
-    <p class="lz-p"><strong>Pattern.</strong> Many-to-many and mostly oppositional. Régis: rule (p513), Moses (p519–526), prophecy and the apostles (p527–528), method and limits (p530–532). Hume: the rule of evidence, the causes of false report, the limits, then Moses and prophecy. One Hume paragraph, ¶40, meets six Régis paragraphs.</p>
-    <div class="lz-limit">
-      <h3>What this does not show</h3>
-      <p>The analyst rated eleven of the thirteen links at partial or better as common to the seventeenth-century genre of proving Christianity from attested facts, the other two as undetermined, and none as specific to Régis. The reading shows that a book recorded in the catalogue of the college library carries, in one stretch, an argument of the kind Hume&#39;s section examines. It does not show that Hume had this or any particular book in view.</p>
-    </div>
-  </section>
+  <div class="lzr2-intro">
+    <nav class="lzr2-toc" aria-labelledby="lzr2-toc-h">
+      <p class="lzr2-toc-h" id="lzr2-toc-h">In this investigation</p>
+      <ul>
+        <li><a href="#reading">Overview</a></li>
+        <li><a href="#alignment">Argument workspace</a></li>
+        <li><a href="#links">Links and citations</a></li>
+        <li><a href="#objections">Critical objections</a></li>
+        <li><a href="#no-counterpart">Unmatched material</a></li>
+        <li><a href="#checks">Checks</a></li>
+        <li><a href="#comparison">Comparison record</a></li>
+        <li><a href="#work">The work</a></li>
+      </ul>
+      <p class="lzr2-toc-rec">CL084-05 · EHU 10</p>
+    </nav>
+
+    <section class="lz-ai" id="reading">
+      <h2 class="lz-h2">Where the two texts meet and part</h2>
+      <p class="lz-ai-label">AI-assisted summary (written for display from one model analyst&#39;s reading; not reviewed by a second reader; not human-verified)</p>
+      <p class="lz-p lz-contrast">Régis sets out criteria for the credibility of testimony and applies them to Christian historical claims. Hume also asks about the credibility of witnesses, but weighs the testimony against how unusual the reported event is, as uniform experience judges it. The page&#39;s strongest result is an analysis of overlapping argumentative structures and of important philosophical disagreements; it is not evidence that Hume was responding to Régis.</p>
+      <p class="lz-p">Régis, paragraphs p513 to p532 of the machine-read text, is one compact apologetic argument: a rule for believing attested facts, applied to Moses and then to prophecy and the apostles, ending in the claim that religion needs only historical proof together with the gift of faith. The same joints appear in Hume&#39;s section in a different order: the rule of evidence, the supposition of fraud or folly, the Pentateuch, prophecy, omnipotence, faith. The two texts share a framework (facts are contingent, testimony gives less than sense, the question is the credit of the reporters) and are opposed on whether the nature of the fact counts against the testimony. That weighing is the part of Hume&#39;s section with no counterpart in the Régis stretch.</p>
+      <p class="lz-p"><strong>Pattern.</strong> Many-to-many and mostly oppositional. Régis: rule (p513), Moses (p519–526), prophecy and the apostles (p527–528), method and limits (p530–532). Hume: the rule of evidence, the causes of false report, the limits, then Moses and prophecy. One Hume paragraph, ¶40, meets six Régis paragraphs.</p>
+      <div class="lz-limit">
+        <h3>What this does not show</h3>
+        <p>The analyst rated eleven of the thirteen links at partial or better as common to the seventeenth-century genre of proving Christianity from attested facts, the other two as undetermined, and none as specific to Régis. The reading shows that a book recorded in the catalogue of the college library carries, in one stretch, an argument of the kind Hume&#39;s section examines. It does not show that Hume had this or any particular book in view.</p>
+      </div>
+    </section>
+  </div>
 
   <section class="lz-ai" id="alignment">
     <h2 class="lz-h2">How the two arguments line up</h2>
     <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
     <p class="lz-p lz-genre">The analyst classified none of the 13 links rated partial or substantive as specific to Régis: 11 as common to a genre or tradition (the seventeenth-century genre of proving Christianity from attested facts) and 2 as undetermined. The convergence may be with that wider tradition rather than with Régis.</p>
-    <figure class="lz-fig" data-table="links-table">
-      <figcaption>
-      <p>Each line joins a paragraph of Régis (left, in book order) to a paragraph of Hume (right, in the order of Hume's text) that one link pairs with it. Brackets group the paragraphs into the stages of each argument; lines that cross join paragraphs that come in a different order in the two texts. The stage labels were added for display; they are not the analyst's words. A link that joins several paragraphs is drawn once for each pair of paragraphs, so there are more lines than links. Colour is the relation recorded for the link; line weight and dash are its rating. Point at a line, or tab to it, for the link and its shared step. The table below carries the same information.</p>
-      <ul class="lz-legend" aria-label="Key to the lines">
-        <li class="lz-legend-h">Relation (colour):</li>
-        <li><span class="lz-sw" style="--c:#2a78d6"></span>opposition</li>
-        <li><span class="lz-sw" style="--c:#eb6834"></span>qualification</li>
-        <li><span class="lz-sw" style="--c:#1baf7a"></span>support</li>
-        <li><span class="lz-sw" style="--c:#eda100"></span>different target</li>
-        <li class="lz-legend-h">Rating (weight):</li>
-        <li><span class="lz-sw lz-sw-substantive"></span>substantive</li>
-        <li><span class="lz-sw lz-sw-partial"></span>partial</li>
-        <li><span class="lz-sw lz-sw-topical"></span>topical</li>
-      </ul>
-      </figcaption>
-      <p class="lz-scrollhint">On a narrow screen the figure scrolls sideways; the <a href="#links">table of links</a> below carries the same information.</p>
-      <div class="lz-figscroll"><svg class="lz-svg lz-align" viewBox="0 0 900 582" role="group" aria-label="Argument alignment: Régis and Hume on testimony and miracles"><text class="lz-t2 lz-tb" x="268" y="20" text-anchor="end">Régis: paragraph</text><text class="lz-t3" x="268" y="35" text-anchor="end">of the machine-read text, in book order</text><text class="lz-t2 lz-tb" x="632" y="20">Hume, EHU 10: paragraph</text><text class="lz-t3" x="632" y="35">in the order of Hume’s text</text><rect class="lz-stage" x="206" y="58" width="65" height="60" rx="4"/><path class="lz-bracket" d="M211,58 H206 V118 H211"/><text class="lz-t1 lz-tb" x="197" y="85.2" text-anchor="end">Rule for attested</text><text class="lz-t1 lz-tb" x="197" y="98.8" text-anchor="end">facts</text><rect class="lz-stage" x="206" y="140" width="65" height="150" rx="4"/><path class="lz-bracket" d="M211,140 H206 V290 H211"/><text class="lz-t1 lz-tb" x="197" y="212.2" text-anchor="end">Moses and the</text><text class="lz-t1 lz-tb" x="197" y="225.8" text-anchor="end">Pentateuch</text><rect class="lz-stage" x="206" y="312" width="65" height="60" rx="4"/><path class="lz-bracket" d="M211,312 H206 V372 H211"/><text class="lz-t1 lz-tb" x="197" y="339.2" text-anchor="end">Prophecy and the</text><text class="lz-t1 lz-tb" x="197" y="352.8" text-anchor="end">apostles</text><rect class="lz-stage" x="206" y="394" width="65" height="90" rx="4"/><path class="lz-bracket" d="M211,394 H206 V484 H211"/><text class="lz-t1 lz-tb" x="197" y="443" text-anchor="end">Method and its limits</text><rect class="lz-stage" x="206" y="506" width="65" height="30" rx="4"/><path class="lz-bracket" d="M211,506 H206 V536 H211"/><text class="lz-t1 lz-tb" x="197" y="525" text-anchor="end">Later echo</text><rect class="lz-stage" x="629" y="58" width="65" height="120" rx="4"/><path class="lz-bracket" d="M689,58 H694 V178 H689"/><text class="lz-t1 lz-tb" x="703" y="122" text-anchor="start">Rule of evidence</text><rect class="lz-stage" x="629" y="200" width="65" height="90" rx="4"/><path class="lz-bracket" d="M689,200 H694 V290 H689"/><text class="lz-t1 lz-tb" x="703" y="242.2" text-anchor="start">Causes of false</text><text class="lz-t1 lz-tb" x="703" y="255.8" text-anchor="start">report</text><rect class="lz-stage" x="629" y="312" width="65" height="30" rx="4"/><path class="lz-bracket" d="M689,312 H694 V342 H689"/><text class="lz-t1 lz-tb" x="703" y="331" text-anchor="start">Particular cases</text><rect class="lz-stage" x="629" y="364" width="65" height="120" rx="4"/><path class="lz-bracket" d="M689,364 H694 V484 H689"/><text class="lz-t1 lz-tb" x="703" y="428" text-anchor="start">Limits</text><rect class="lz-stage" x="629" y="506" width="65" height="60" rx="4"/><path class="lz-bracket" d="M689,506 H694 V566 H689"/><text class="lz-t1 lz-tb" x="703" y="533.2" text-anchor="start">Pentateuch and</text><text class="lz-t1 lz-tb" x="703" y="546.8" text-anchor="start">prophecy</text><g class="lz-lk" data-link="L14" tabindex="0" role="img" aria-label="L14: different target, topical. A days-long darkness as the prodigy under discussion. No shared argument; possibly coincidence." data-tip="L14: different target, topical. A days-long darkness as the prodigy under discussion. No shared argument; possibly coincidence."><title>L14: different target, topical. A days-long darkness as the prodigy under discussion. No shared argument; possibly coincidence.</title><path class="lz-hit" d="M266,225.5 C435.3,225.5 464.7,419.5 634,419.5"/><path class="lz-curve lz-curve-topical" d="M266,225.5 C435.3,225.5 464.7,419.5 634,419.5" stroke="#eda100" stroke-width="1.9" stroke-dasharray="5 4"/></g><g class="lz-lk" data-link="L1" tabindex="0" role="img" aria-label="L1: qualification, partial. Matters of fact carry no necessity, so belief on testimony is a posteriori. Régis denies a necessary link between facts and the nature of things; Hume denies one between a report and the event." data-tip="L1: qualification, partial. Matters of fact carry no necessity, so belief on testimony is a posteriori. Régis denies a necessary link between facts and the nature of things; Hume denies one between a report and the event."><title>L1: qualification, partial. Matters of fact carry no necessity, so belief on testimony is a posteriori. Régis denies a necessary link between facts and the nature of things; Hume denies one between a report and the event.</title><path class="lz-hit" d="M266,67.8 C435.3,67.8 464.7,92.5 634,92.5"/><path class="lz-curve lz-curve-partial" d="M266,67.8 C435.3,67.8 464.7,92.5 634,92.5" stroke="#eb6834" stroke-width="2.3"/><path class="lz-hit" d="M266,73 C435.3,73 464.7,122.5 634,122.5"/><path class="lz-curve lz-curve-partial" d="M266,73 C435.3,73 464.7,122.5 634,122.5" stroke="#eb6834" stroke-width="2.3"/></g><g class="lz-lk" data-link="L7" tabindex="0" role="img" aria-label="L7: opposition, partial. Publicity and hostile witnesses as a mark of truth. Régis treats a whole people of enemies as witnesses no impostor would choose; Hume gives a case with learned, hostile examiners and still rejects it. Hume&#x27;s case is not Régis&#x27;s." data-tip="L7: opposition, partial. Publicity and hostile witnesses as a mark of truth. Régis treats a whole people of enemies as witnesses no impostor would choose; Hume gives a case with learned, hostile examiners and still rejects it. Hume&#x27;s case is not Régis&#x27;s."><title>L7: opposition, partial. Publicity and hostile witnesses as a mark of truth. Régis treats a whole people of enemies as witnesses no impostor would choose; Hume gives a case with learned, hostile examiners and still rejects it. Hume&#x27;s case is not Régis&#x27;s.</title><path class="lz-hit" d="M266,218.5 C435.3,218.5 464.7,327 634,327"/><path class="lz-curve lz-curve-partial" d="M266,218.5 C435.3,218.5 464.7,327 634,327" stroke="#2a78d6" stroke-width="2.3"/></g><g class="lz-lk" data-link="L9" tabindex="0" role="img" aria-label="L9: opposition, partial. Fulfilled prophecy as a proof of revelation. Régis counts it as an independent attested fact; Hume subsumes it under miracle and applies the same test." data-tip="L9: opposition, partial. Fulfilled prophecy as a proof of revelation. Régis counts it as an independent attested fact; Hume subsumes it under miracle and applies the same test."><title>L9: opposition, partial. Fulfilled prophecy as a proof of revelation. Régis counts it as an independent attested fact; Hume subsumes it under miracle and applies the same test.</title><path class="lz-hit" d="M266,337.5 C435.3,337.5 464.7,540.5 634,540.5"/><path class="lz-curve lz-curve-partial" d="M266,337.5 C435.3,337.5 464.7,540.5 634,540.5" stroke="#2a78d6" stroke-width="2.3"/><path class="lz-hit" d="M266,444.2 C435.3,444.2 464.7,551 634,551"/><path class="lz-curve lz-curve-partial" d="M266,444.2 C435.3,444.2 464.7,551 634,551" stroke="#2a78d6" stroke-width="2.3"/></g><g class="lz-lk" data-link="L11" tabindex="0" role="img" aria-label="L11: qualification, partial. Historical proof is insufficient for belief without a supernatural operation. Régis says so sincerely (the gift of faith); Hume says so ironically (faith as itself a miracle) and reports Tillotson&#x27;s exception for the Holy Spirit." data-tip="L11: qualification, partial. Historical proof is insufficient for belief without a supernatural operation. Régis says so sincerely (the gift of faith); Hume says so ironically (faith as itself a miracle) and reports Tillotson&#x27;s exception for the Holy Spirit."><title>L11: qualification, partial. Historical proof is insufficient for belief without a supernatural operation. Régis says so sincerely (the gift of faith); Hume says so ironically (faith as itself a miracle) and reports Tillotson&#x27;s exception for the Holy Spirit.</title><path class="lz-hit" d="M266,428.5 C435.3,428.5 464.7,73 634,73"/><path class="lz-curve lz-curve-partial" d="M266,428.5 C435.3,428.5 464.7,73 634,73" stroke="#eb6834" stroke-width="2.3"/><path class="lz-hit" d="M266,449.5 C435.3,449.5 464.7,561.5 634,561.5"/><path class="lz-curve lz-curve-partial" d="M266,449.5 C435.3,449.5 464.7,561.5 634,561.5" stroke="#eb6834" stroke-width="2.3"/></g><g class="lz-lk" data-link="L12" tabindex="0" role="img" aria-label="L12: opposition, partial. The appeal to divine omnipotence. Régis: God&#x27;s will is the rule of the possible, so nothing he does is impossible. Hume: ascribing the event to the Almighty does not make it more probable. Régis argues possibility, Hume probability." data-tip="L12: opposition, partial. The appeal to divine omnipotence. Régis: God&#x27;s will is the rule of the possible, so nothing he does is impossible. Hume: ascribing the event to the Almighty does not make it more probable. Régis argues possibility, Hume probability."><title>L12: opposition, partial. The appeal to divine omnipotence. Régis: God&#x27;s will is the rule of the possible, so nothing he does is impossible. Hume: ascribing the event to the Almighty does not make it more probable. Régis argues possibility, Hume probability.</title><path class="lz-hit" d="M266,469 C435.3,469 464.7,469 634,469"/><path class="lz-curve lz-curve-partial" d="M266,469 C435.3,469 464.7,469 634,469" stroke="#2a78d6" stroke-width="2.3"/></g><g class="lz-lk" data-link="L13" tabindex="0" role="img" aria-label="L13: support, partial. Testimony yields a lower certainty than sense. Régis holds both premises of the argument Hume reports from Tillotson (religion&#x27;s proof is testimonial; testimony is only morally certain) without drawing its conclusion." data-tip="L13: support, partial. Testimony yields a lower certainty than sense. Régis holds both premises of the argument Hume reports from Tillotson (religion&#x27;s proof is testimonial; testimony is only morally certain) without drawing its conclusion."><title>L13: support, partial. Testimony yields a lower certainty than sense. Régis holds both premises of the argument Hume reports from Tillotson (religion&#x27;s proof is testimonial; testimony is only morally certain) without drawing its conclusion.</title><path class="lz-hit" d="M266,62.5 C435.3,62.5 464.7,62.5 634,62.5"/><path class="lz-curve lz-curve-partial" d="M266,62.5 C435.3,62.5 464.7,62.5 634,62.5" stroke="#1baf7a" stroke-width="2.3"/><path class="lz-hit" d="M266,521 C435.3,521 464.7,83.5 634,83.5"/><path class="lz-curve lz-curve-partial" d="M266,521 C435.3,521 464.7,83.5 634,83.5" stroke="#1baf7a" stroke-width="2.3"/></g><g class="lz-lk" data-link="L2" tabindex="0" role="img" aria-label="L2: qualification, substantive. The rule for sufficient attestation. Régis&#x27;s Axiom 1 looks only at the witnesses (number, times, nations, interests, first-hand, no collusion) and equates such testimony with eyesight. Hume grants a rule of that kind for the eight-day darkness, with a term absent from Régis&#x27;s rule: the unusualness of the fact diminishes the testimony." data-tip="L2: qualification, substantive. The rule for sufficient attestation. Régis&#x27;s Axiom 1 looks only at the witnesses (number, times, nations, interests, first-hand, no collusion) and equates such testimony with eyesight. Hume grants a rule of that kind for the eight-day darkness, with a term absent from Régis&#x27;s rule: the unusualness of the fact diminishes the testimony."><title>L2: qualification, substantive. The rule for sufficient attestation. Régis&#x27;s Axiom 1 looks only at the witnesses (number, times, nations, interests, first-hand, no collusion) and equates such testimony with eyesight. Hume grants a rule of that kind for the eight-day darkness, with a term absent from Régis&#x27;s rule: the unusualness of the fact diminishes the testimony.</title><path class="lz-hit" d="M266,78.2 C435.3,78.2 464.7,133 634,133"/><path class="lz-curve lz-curve-substantive" d="M266,78.2 C435.3,78.2 464.7,133 634,133" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,83.5 C435.3,83.5 464.7,398.5 634,398.5"/><path class="lz-curve lz-curve-substantive" d="M266,83.5 C435.3,83.5 464.7,398.5 634,398.5" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,92.5 C435.3,92.5 464.7,143.5 634,143.5"/><path class="lz-curve lz-curve-substantive" d="M266,92.5 C435.3,92.5 464.7,143.5 634,143.5" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,113.5 C435.3,113.5 464.7,409 634,409"/><path class="lz-curve lz-curve-substantive" d="M266,113.5 C435.3,113.5 464.7,409 634,409" stroke="#eb6834" stroke-width="3.4"/></g><g class="lz-lk" data-link="L3" tabindex="0" role="img" aria-label="L3: opposition, substantive. Testimony rests on a constancy in human nature; may mass folly be supposed? Régis makes the supposition of actual madness in a great number the limit of historical certainty. Hume shares the ground (the delirious man has no authority) but holds fraud and credulity common enough to be preferred to a violation of nature." data-tip="L3: opposition, substantive. Testimony rests on a constancy in human nature; may mass folly be supposed? Régis makes the supposition of actual madness in a great number the limit of historical certainty. Hume shares the ground (the delirious man has no authority) but holds fraud and credulity common enough to be preferred to a violation of nature."><title>L3: opposition, substantive. Testimony rests on a constancy in human nature; may mass folly be supposed? Régis makes the supposition of actual madness in a great number the limit of historical certainty. Hume shares the ground (the delirious man has no authority) but holds fraud and credulity common enough to be preferred to a violation of nature.</title><path class="lz-hit" d="M266,144.5 C435.3,144.5 464.7,103 634,103"/><path class="lz-curve lz-curve-substantive" d="M266,144.5 C435.3,144.5 464.7,103 634,103" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,155 C435.3,155 464.7,428.5 634,428.5"/><path class="lz-curve lz-curve-substantive" d="M266,155 C435.3,155 464.7,428.5 634,428.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,234.5 C435.3,234.5 464.7,113.5 634,113.5"/><path class="lz-curve lz-curve-substantive" d="M266,234.5 C435.3,234.5 464.7,113.5 634,113.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,255.5 C435.3,255.5 464.7,449.5 634,449.5"/><path class="lz-curve lz-curve-substantive" d="M266,255.5 C435.3,255.5 464.7,449.5 634,449.5" stroke="#2a78d6" stroke-width="3.4"/></g><g class="lz-lk" data-link="L4" tabindex="0" role="img" aria-label="L4: opposition, substantive. The falsehood of the record treated as itself a miracle, said of the same book. Régis: it would be a kind of miracle had the Jews accepted the Law from a man who did nothing extraordinary. Hume: the falsehood must be more miraculous than the miracles related, and for the Pentateuch it is not." data-tip="L4: opposition, substantive. The falsehood of the record treated as itself a miracle, said of the same book. Régis: it would be a kind of miracle had the Jews accepted the Law from a man who did nothing extraordinary. Hume: the falsehood must be more miraculous than the miracles related, and for the Pentateuch it is not."><title>L4: opposition, substantive. The falsehood of the record treated as itself a miracle, said of the same book. Régis: it would be a kind of miracle had the Jews accepted the Law from a man who did nothing extraordinary. Hume: the falsehood must be more miraculous than the miracles related, and for the Pentateuch it is not.</title><path class="lz-hit" d="M266,264.5 C435.3,264.5 464.7,152.5 634,152.5"/><path class="lz-curve lz-curve-substantive" d="M266,264.5 C435.3,264.5 464.7,152.5 634,152.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,275 C435.3,275 464.7,517.5 634,517.5"/><path class="lz-curve lz-curve-substantive" d="M266,275 C435.3,275 464.7,517.5 634,517.5" stroke="#2a78d6" stroke-width="3.4"/></g><g class="lz-lk" data-link="L5" tabindex="0" role="img" aria-label="L5: opposition, substantive. The conditions of the Pentateuch&#x27;s attestation, point against point: universal corroboration versus none; contemporaneous writing versus composition long after; the people as interested guardians versus the people as the author&#x27;s partial countrymen." data-tip="L5: opposition, substantive. The conditions of the Pentateuch&#x27;s attestation, point against point: universal corroboration versus none; contemporaneous writing versus composition long after; the people as interested guardians versus the people as the author&#x27;s partial countrymen."><title>L5: opposition, substantive. The conditions of the Pentateuch&#x27;s attestation, point against point: universal corroboration versus none; contemporaneous writing versus composition long after; the people as interested guardians versus the people as the author&#x27;s partial countrymen.</title><path class="lz-hit" d="M266,165.5 C435.3,165.5 464.7,510.5 634,510.5"/><path class="lz-curve lz-curve-substantive" d="M266,165.5 C435.3,165.5 464.7,510.5 634,510.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,185 C435.3,185 464.7,514 634,514"/><path class="lz-curve lz-curve-substantive" d="M266,185 C435.3,185 464.7,514 634,514" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,285.5 C435.3,285.5 464.7,521 634,521"/><path class="lz-curve lz-curve-substantive" d="M266,285.5 C435.3,285.5 464.7,521 634,521" stroke="#2a78d6" stroke-width="3.4"/></g><g class="lz-lk" data-link="L6" tabindex="0" role="img" aria-label="L6: qualification, substantive. A rule about impostors: they avoid audiences that are hard to deceive. Shared major premise; the minor premise is opposite (Régis: 600,000 watchful men; Hume ¶40: the opposite character of the same people)." data-tip="L6: qualification, substantive. A rule about impostors: they avoid audiences that are hard to deceive. Shared major premise; the minor premise is opposite (Régis: 600,000 watchful men; Hume ¶40: the opposite character of the same people)."><title>L6: qualification, substantive. A rule about impostors: they avoid audiences that are hard to deceive. Shared major premise; the minor premise is opposite (Régis: 600,000 watchful men; Hume ¶40: the opposite character of the same people).</title><path class="lz-hit" d="M266,204.5 C435.3,204.5 464.7,245 634,245"/><path class="lz-curve lz-curve-substantive" d="M266,204.5 C435.3,204.5 464.7,245 634,245" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,211.5 C435.3,211.5 464.7,275 634,275"/><path class="lz-curve lz-curve-substantive" d="M266,211.5 C435.3,211.5 464.7,275 634,275" stroke="#eb6834" stroke-width="3.4"/></g><g class="lz-lk" data-link="L8" tabindex="0" role="img" aria-label="L8: opposition, substantive. The deceived-or-deceiver dilemma applied to a report of a resurrection. Régis closes both horns; Hume makes the dilemma one side of a balance against the fact itself and treats both horns as open (enthusiasm, pious fraud)." data-tip="L8: opposition, substantive. The deceived-or-deceiver dilemma applied to a report of a resurrection. Régis closes both horns; Hume makes the dilemma one side of a balance against the fact itself and treats both horns as open (enthusiasm, pious fraud)."><title>L8: opposition, substantive. The deceived-or-deceiver dilemma applied to a report of a resurrection. Régis closes both horns; Hume makes the dilemma one side of a balance against the fact itself and treats both horns as open (enthusiasm, pious fraud).</title><path class="lz-hit" d="M266,316.5 C435.3,316.5 464.7,163 634,163"/><path class="lz-curve lz-curve-substantive" d="M266,316.5 C435.3,316.5 464.7,163 634,163" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,327 C435.3,327 464.7,204.5 634,204.5"/><path class="lz-curve lz-curve-substantive" d="M266,327 C435.3,327 464.7,204.5 634,204.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,346.5 C435.3,346.5 464.7,173.5 634,173.5"/><path class="lz-curve lz-curve-substantive" d="M266,346.5 C435.3,346.5 464.7,173.5 634,173.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,367.5 C435.3,367.5 464.7,225.5 634,225.5"/><path class="lz-curve lz-curve-substantive" d="M266,367.5 C435.3,367.5 464.7,225.5 634,225.5" stroke="#2a78d6" stroke-width="3.4"/></g><g class="lz-lk" data-link="L10" tabindex="0" role="img" aria-label="L10: opposition, substantive. The programme of grounding the Christian religion on attested facts by the principles of historical certainty. Régis states and commends it; Hume denies that human testimony can make a miracle the foundation of a religion and tests the Pentateuch on those terms." data-tip="L10: opposition, substantive. The programme of grounding the Christian religion on attested facts by the principles of historical certainty. Régis states and commends it; Hume denies that human testimony can make a miracle the foundation of a religion and tests the Pentateuch on those terms."><title>L10: opposition, substantive. The programme of grounding the Christian religion on attested facts by the principles of historical certainty. Régis states and commends it; Hume denies that human testimony can make a miracle the foundation of a religion and tests the Pentateuch on those terms.</title><path class="lz-hit" d="M266,398.5 C435.3,398.5 464.7,368.5 634,368.5"/><path class="lz-curve lz-curve-substantive" d="M266,398.5 C435.3,398.5 464.7,368.5 634,368.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,419.5 C435.3,419.5 464.7,524.5 634,524.5"/><path class="lz-curve lz-curve-substantive" d="M266,419.5 C435.3,419.5 464.7,524.5 634,524.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,433.8 C435.3,433.8 464.7,379 634,379"/><path class="lz-curve lz-curve-substantive" d="M266,433.8 C435.3,433.8 464.7,379 634,379" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,439 C435.3,439 464.7,528 634,528"/><path class="lz-curve lz-curve-substantive" d="M266,439 C435.3,439 464.7,528 634,528" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,458.5 C435.3,458.5 464.7,389.5 634,389.5"/><path class="lz-curve lz-curve-substantive" d="M266,458.5 C435.3,458.5 464.7,389.5 634,389.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,479.5 C435.3,479.5 464.7,531.5 634,531.5"/><path class="lz-curve lz-curve-substantive" d="M266,479.5 C435.3,479.5 464.7,531.5 634,531.5" stroke="#2a78d6" stroke-width="3.4"/></g><rect class="lz-port" x="259" y="60.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="77" text-anchor="end">513</text><rect class="lz-port" x="259" y="90.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="107" text-anchor="end">514</text><rect class="lz-port" x="259" y="142.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="159" text-anchor="end">519</text><rect class="lz-port" x="259" y="172.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="189" text-anchor="end">520</text><rect class="lz-port" x="259" y="202.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="219" text-anchor="end">523</text><rect class="lz-port" x="259" y="232.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="249" text-anchor="end">524</text><rect class="lz-port" x="259" y="262.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="279" text-anchor="end">525</text><rect class="lz-port" x="259" y="314.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="331" text-anchor="end">527</text><rect class="lz-port" x="259" y="344.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="361" text-anchor="end">528</text><rect class="lz-port" x="259" y="396.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="413" text-anchor="end">530</text><rect class="lz-port" x="259" y="426.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="443" text-anchor="end">531</text><rect class="lz-port" x="259" y="456.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="473" text-anchor="end">532</text><rect class="lz-port" x="259" y="508.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="525" text-anchor="end">537</text><rect class="lz-port" x="635" y="60.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="77">¶1</text><rect class="lz-port" x="635" y="90.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="107">¶5</text><rect class="lz-port" x="635" y="120.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="137">¶8</text><rect class="lz-port" x="635" y="150.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="167">¶13</text><rect class="lz-port" x="635" y="202.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="219">¶17</text><rect class="lz-port" x="635" y="232.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="249">¶22</text><rect class="lz-port" x="635" y="262.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="279">¶23</text><rect class="lz-port" x="635" y="314.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="331">¶27</text><rect class="lz-port" x="635" y="366.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="383">¶35</text><rect class="lz-port" x="635" y="396.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="413">¶36</text><rect class="lz-port" x="635" y="426.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="443">¶37</text><rect class="lz-port" x="635" y="456.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="473">¶38</text><rect class="lz-port" x="635" y="508.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="525">¶40</text><rect class="lz-port" x="635" y="538.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="555">¶41</text></svg></div>
-    </figure>
+    <div class="lzr2-ws">
+      <figure class="lz-fig lzr2-fig" data-table="links-table">
+        <div class="lzr2-fighead">
+          <p class="lzr2-figtitle">Argument alignment</p>
+          <p class="lzr2-figstate" hidden><span class="lzr2-figsel"></span> <button type="button" class="lzr2-btn lzr2-showall">Show all links</button></p>
+        </div>
+        <ul class="lz-legend lzr2-legend" aria-label="Key to the lines">
+          <li class="lz-legend-h">Relation (end-mark and colour):</li>
+          <li class="lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg>opposition</li>
+          <li class="lzr2-rel-qualification"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg>qualification</li>
+          <li class="lzr2-rel-support"><svg class="lzr2-mk lzr2-mk-support" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.4,-3.4H3.4V3.4H-3.4Z"/></svg>support</li>
+          <li class="lzr2-rel-different_target"><svg class="lzr2-mk lzr2-mk-different_target" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.2L4.2,3.4H-4.2Z"/></svg>different target</li>
+          <li class="lz-legend-h">Rating (weight):</li>
+          <li><span class="lz-sw lz-sw-substantive"></span>substantive</li>
+          <li><span class="lz-sw lz-sw-partial"></span>partial</li>
+          <li><span class="lz-sw lz-sw-topical"></span>topical</li>
+        </ul>
+        <p class="lzr2-openfig" hidden><button type="button" class="lzr2-btn" aria-expanded="false" aria-controls="lzr2-figscroll">Open the full diagram</button> <span class="lzr2-hint">It scrolls sideways on a narrow screen.</span></p>
+        <p class="lz-scrollhint">On a narrow screen the figure scrolls sideways; the <a href="#links">table of links</a> below carries the same information.</p>
+        <div class="lz-figscroll" id="lzr2-figscroll"><svg class="lz-svg lz-align" viewBox="0 0 900 582" role="group" aria-label="Argument alignment: Régis and Hume on testimony and miracles"><text class="lz-t2 lz-tb" x="268" y="20" text-anchor="end">Régis: paragraph</text><text class="lz-t3" x="268" y="35" text-anchor="end">of the machine-read text, in book order</text><text class="lz-t2 lz-tb" x="632" y="20">Hume, EHU 10: paragraph</text><text class="lz-t3" x="632" y="35">in the order of Hume’s text</text><rect class="lz-stage" x="206" y="58" width="65" height="60" rx="4"/><path class="lz-bracket" d="M211,58 H206 V118 H211"/><text class="lz-t1 lz-tb" x="197" y="85.2" text-anchor="end">Rule for attested</text><text class="lz-t1 lz-tb" x="197" y="98.8" text-anchor="end">facts</text><rect class="lz-stage" x="206" y="140" width="65" height="150" rx="4"/><path class="lz-bracket" d="M211,140 H206 V290 H211"/><text class="lz-t1 lz-tb" x="197" y="212.2" text-anchor="end">Moses and the</text><text class="lz-t1 lz-tb" x="197" y="225.8" text-anchor="end">Pentateuch</text><rect class="lz-stage" x="206" y="312" width="65" height="60" rx="4"/><path class="lz-bracket" d="M211,312 H206 V372 H211"/><text class="lz-t1 lz-tb" x="197" y="339.2" text-anchor="end">Prophecy and the</text><text class="lz-t1 lz-tb" x="197" y="352.8" text-anchor="end">apostles</text><rect class="lz-stage" x="206" y="394" width="65" height="90" rx="4"/><path class="lz-bracket" d="M211,394 H206 V484 H211"/><text class="lz-t1 lz-tb" x="197" y="443" text-anchor="end">Method and its limits</text><rect class="lz-stage" x="206" y="506" width="65" height="30" rx="4"/><path class="lz-bracket" d="M211,506 H206 V536 H211"/><text class="lz-t1 lz-tb" x="197" y="525" text-anchor="end">Later echo</text><rect class="lz-stage" x="629" y="58" width="65" height="120" rx="4"/><path class="lz-bracket" d="M689,58 H694 V178 H689"/><text class="lz-t1 lz-tb" x="703" y="122" text-anchor="start">Rule of evidence</text><rect class="lz-stage" x="629" y="200" width="65" height="90" rx="4"/><path class="lz-bracket" d="M689,200 H694 V290 H689"/><text class="lz-t1 lz-tb" x="703" y="242.2" text-anchor="start">Causes of false</text><text class="lz-t1 lz-tb" x="703" y="255.8" text-anchor="start">report</text><rect class="lz-stage" x="629" y="312" width="65" height="30" rx="4"/><path class="lz-bracket" d="M689,312 H694 V342 H689"/><text class="lz-t1 lz-tb" x="703" y="331" text-anchor="start">Particular cases</text><rect class="lz-stage" x="629" y="364" width="65" height="120" rx="4"/><path class="lz-bracket" d="M689,364 H694 V484 H689"/><text class="lz-t1 lz-tb" x="703" y="428" text-anchor="start">Limits</text><rect class="lz-stage" x="629" y="506" width="65" height="60" rx="4"/><path class="lz-bracket" d="M689,506 H694 V566 H689"/><text class="lz-t1 lz-tb" x="703" y="533.2" text-anchor="start">Pentateuch and</text><text class="lz-t1 lz-tb" x="703" y="546.8" text-anchor="start">prophecy</text><g class="lz-lk" data-link="L14" data-rel="different_target" data-rating="topical"><a class="lz-lka" href="#L14"><title>L14: different target, topical. A days-long darkness as the prodigy under discussion. No shared argument; possibly coincidence.</title><path class="lz-hit" d="M266,225.5 C435.3,225.5 464.7,419.5 634,419.5"/><path class="lz-curve lz-curve-topical" d="M266,225.5 C435.3,225.5 464.7,419.5 634,419.5" stroke="#eda100" stroke-width="1.9" stroke-dasharray="5 4"/><path class="lz-mark lz-mark-different_target" transform="translate(625,419.5)" d="M0,-4.2L4.2,3.4H-4.2Z" fill="#eda100"/></a></g><g class="lz-lk" data-link="L1" data-rel="qualification" data-rating="partial"><a class="lz-lka" href="#L1"><title>L1: qualification, partial. Matters of fact carry no necessity, so belief on testimony is a posteriori. Régis denies a necessary link between facts and the nature of things; Hume denies one between a report and the event.</title><path class="lz-hit" d="M266,67.8 C435.3,67.8 464.7,92.5 634,92.5"/><path class="lz-curve lz-curve-partial" d="M266,67.8 C435.3,67.8 464.7,92.5 634,92.5" stroke="#eb6834" stroke-width="2.3"/><path class="lz-hit" d="M266,73 C435.3,73 464.7,122.5 634,122.5"/><path class="lz-curve lz-curve-partial" d="M266,73 C435.3,73 464.7,122.5 634,122.5" stroke="#eb6834" stroke-width="2.3"/><path class="lz-mark lz-mark-qualification" transform="translate(625,92.5)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/><path class="lz-mark lz-mark-qualification" transform="translate(625,122.5)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/></a></g><g class="lz-lk" data-link="L7" data-rel="opposition" data-rating="partial"><a class="lz-lka" href="#L7"><title>L7: opposition, partial. Publicity and hostile witnesses as a mark of truth. Régis treats a whole people of enemies as witnesses no impostor would choose; Hume gives a case with learned, hostile examiners and still rejects it. Hume&#x27;s case is not Régis&#x27;s.</title><path class="lz-hit" d="M266,218.5 C435.3,218.5 464.7,327 634,327"/><path class="lz-curve lz-curve-partial" d="M266,218.5 C435.3,218.5 464.7,327 634,327" stroke="#2a78d6" stroke-width="2.3"/><path class="lz-mark lz-mark-opposition" transform="translate(625,327)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L9" data-rel="opposition" data-rating="partial"><a class="lz-lka" href="#L9"><title>L9: opposition, partial. Fulfilled prophecy as a proof of revelation. Régis counts it as an independent attested fact; Hume subsumes it under miracle and applies the same test.</title><path class="lz-hit" d="M266,337.5 C435.3,337.5 464.7,540.5 634,540.5"/><path class="lz-curve lz-curve-partial" d="M266,337.5 C435.3,337.5 464.7,540.5 634,540.5" stroke="#2a78d6" stroke-width="2.3"/><path class="lz-hit" d="M266,444.2 C435.3,444.2 464.7,551 634,551"/><path class="lz-curve lz-curve-partial" d="M266,444.2 C435.3,444.2 464.7,551 634,551" stroke="#2a78d6" stroke-width="2.3"/><path class="lz-mark lz-mark-opposition" transform="translate(625,540.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,551)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L11" data-rel="qualification" data-rating="partial"><a class="lz-lka" href="#L11"><title>L11: qualification, partial. Historical proof is insufficient for belief without a supernatural operation. Régis says so sincerely (the gift of faith); Hume says so ironically (faith as itself a miracle) and reports Tillotson&#x27;s exception for the Holy Spirit.</title><path class="lz-hit" d="M266,428.5 C435.3,428.5 464.7,73 634,73"/><path class="lz-curve lz-curve-partial" d="M266,428.5 C435.3,428.5 464.7,73 634,73" stroke="#eb6834" stroke-width="2.3"/><path class="lz-hit" d="M266,449.5 C435.3,449.5 464.7,561.5 634,561.5"/><path class="lz-curve lz-curve-partial" d="M266,449.5 C435.3,449.5 464.7,561.5 634,561.5" stroke="#eb6834" stroke-width="2.3"/><path class="lz-mark lz-mark-qualification" transform="translate(625,73)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/><path class="lz-mark lz-mark-qualification" transform="translate(625,561.5)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/></a></g><g class="lz-lk" data-link="L12" data-rel="opposition" data-rating="partial"><a class="lz-lka" href="#L12"><title>L12: opposition, partial. The appeal to divine omnipotence. Régis: God&#x27;s will is the rule of the possible, so nothing he does is impossible. Hume: ascribing the event to the Almighty does not make it more probable. Régis argues possibility, Hume probability.</title><path class="lz-hit" d="M266,469 C435.3,469 464.7,469 634,469"/><path class="lz-curve lz-curve-partial" d="M266,469 C435.3,469 464.7,469 634,469" stroke="#2a78d6" stroke-width="2.3"/><path class="lz-mark lz-mark-opposition" transform="translate(625,469)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L13" data-rel="support" data-rating="partial"><a class="lz-lka" href="#L13"><title>L13: support, partial. Testimony yields a lower certainty than sense. Régis holds both premises of the argument Hume reports from Tillotson (religion&#x27;s proof is testimonial; testimony is only morally certain) without drawing its conclusion.</title><path class="lz-hit" d="M266,62.5 C435.3,62.5 464.7,62.5 634,62.5"/><path class="lz-curve lz-curve-partial" d="M266,62.5 C435.3,62.5 464.7,62.5 634,62.5" stroke="#1baf7a" stroke-width="2.3"/><path class="lz-hit" d="M266,521 C435.3,521 464.7,83.5 634,83.5"/><path class="lz-curve lz-curve-partial" d="M266,521 C435.3,521 464.7,83.5 634,83.5" stroke="#1baf7a" stroke-width="2.3"/><path class="lz-mark lz-mark-support" transform="translate(625,62.5)" d="M-3.4,-3.4H3.4V3.4H-3.4Z" fill="#1baf7a"/><path class="lz-mark lz-mark-support" transform="translate(625,83.5)" d="M-3.4,-3.4H3.4V3.4H-3.4Z" fill="#1baf7a"/></a></g><g class="lz-lk" data-link="L2" data-rel="qualification" data-rating="substantive"><a class="lz-lka" href="#L2"><title>L2: qualification, substantive. The rule for sufficient attestation. Régis&#x27;s Axiom 1 looks only at the witnesses (number, times, nations, interests, first-hand, no collusion) and equates such testimony with eyesight. Hume grants a rule of that kind for the eight-day darkness, with a term absent from Régis&#x27;s rule: the unusualness of the fact diminishes the testimony.</title><path class="lz-hit" d="M266,78.2 C435.3,78.2 464.7,133 634,133"/><path class="lz-curve lz-curve-substantive" d="M266,78.2 C435.3,78.2 464.7,133 634,133" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,83.5 C435.3,83.5 464.7,398.5 634,398.5"/><path class="lz-curve lz-curve-substantive" d="M266,83.5 C435.3,83.5 464.7,398.5 634,398.5" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,92.5 C435.3,92.5 464.7,143.5 634,143.5"/><path class="lz-curve lz-curve-substantive" d="M266,92.5 C435.3,92.5 464.7,143.5 634,143.5" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,113.5 C435.3,113.5 464.7,409 634,409"/><path class="lz-curve lz-curve-substantive" d="M266,113.5 C435.3,113.5 464.7,409 634,409" stroke="#eb6834" stroke-width="3.4"/><path class="lz-mark lz-mark-qualification" transform="translate(625,133)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/><path class="lz-mark lz-mark-qualification" transform="translate(625,398.5)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/><path class="lz-mark lz-mark-qualification" transform="translate(625,143.5)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/><path class="lz-mark lz-mark-qualification" transform="translate(625,409)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/></a></g><g class="lz-lk" data-link="L3" data-rel="opposition" data-rating="substantive"><a class="lz-lka" href="#L3"><title>L3: opposition, substantive. Testimony rests on a constancy in human nature; may mass folly be supposed? Régis makes the supposition of actual madness in a great number the limit of historical certainty. Hume shares the ground (the delirious man has no authority) but holds fraud and credulity common enough to be preferred to a violation of nature.</title><path class="lz-hit" d="M266,144.5 C435.3,144.5 464.7,103 634,103"/><path class="lz-curve lz-curve-substantive" d="M266,144.5 C435.3,144.5 464.7,103 634,103" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,155 C435.3,155 464.7,428.5 634,428.5"/><path class="lz-curve lz-curve-substantive" d="M266,155 C435.3,155 464.7,428.5 634,428.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,234.5 C435.3,234.5 464.7,113.5 634,113.5"/><path class="lz-curve lz-curve-substantive" d="M266,234.5 C435.3,234.5 464.7,113.5 634,113.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,255.5 C435.3,255.5 464.7,449.5 634,449.5"/><path class="lz-curve lz-curve-substantive" d="M266,255.5 C435.3,255.5 464.7,449.5 634,449.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-mark lz-mark-opposition" transform="translate(625,103)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,428.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,113.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,449.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L4" data-rel="opposition" data-rating="substantive"><a class="lz-lka" href="#L4"><title>L4: opposition, substantive. The falsehood of the record treated as itself a miracle, said of the same book. Régis: it would be a kind of miracle had the Jews accepted the Law from a man who did nothing extraordinary. Hume: the falsehood must be more miraculous than the miracles related, and for the Pentateuch it is not.</title><path class="lz-hit" d="M266,264.5 C435.3,264.5 464.7,152.5 634,152.5"/><path class="lz-curve lz-curve-substantive" d="M266,264.5 C435.3,264.5 464.7,152.5 634,152.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,275 C435.3,275 464.7,517.5 634,517.5"/><path class="lz-curve lz-curve-substantive" d="M266,275 C435.3,275 464.7,517.5 634,517.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-mark lz-mark-opposition" transform="translate(625,152.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,517.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L5" data-rel="opposition" data-rating="substantive"><a class="lz-lka" href="#L5"><title>L5: opposition, substantive. The conditions of the Pentateuch&#x27;s attestation, point against point: universal corroboration versus none; contemporaneous writing versus composition long after; the people as interested guardians versus the people as the author&#x27;s partial countrymen.</title><path class="lz-hit" d="M266,165.5 C435.3,165.5 464.7,510.5 634,510.5"/><path class="lz-curve lz-curve-substantive" d="M266,165.5 C435.3,165.5 464.7,510.5 634,510.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,185 C435.3,185 464.7,514 634,514"/><path class="lz-curve lz-curve-substantive" d="M266,185 C435.3,185 464.7,514 634,514" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,285.5 C435.3,285.5 464.7,521 634,521"/><path class="lz-curve lz-curve-substantive" d="M266,285.5 C435.3,285.5 464.7,521 634,521" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-mark lz-mark-opposition" transform="translate(625,510.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,514)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,521)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L6" data-rel="qualification" data-rating="substantive"><a class="lz-lka" href="#L6"><title>L6: qualification, substantive. A rule about impostors: they avoid audiences that are hard to deceive. Shared major premise; the minor premise is opposite (Régis: 600,000 watchful men; Hume ¶40: the opposite character of the same people).</title><path class="lz-hit" d="M266,204.5 C435.3,204.5 464.7,245 634,245"/><path class="lz-curve lz-curve-substantive" d="M266,204.5 C435.3,204.5 464.7,245 634,245" stroke="#eb6834" stroke-width="3.4"/><path class="lz-hit" d="M266,211.5 C435.3,211.5 464.7,275 634,275"/><path class="lz-curve lz-curve-substantive" d="M266,211.5 C435.3,211.5 464.7,275 634,275" stroke="#eb6834" stroke-width="3.4"/><path class="lz-mark lz-mark-qualification" transform="translate(625,245)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/><path class="lz-mark lz-mark-qualification" transform="translate(625,275)" d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z" fill="#eb6834"/></a></g><g class="lz-lk" data-link="L8" data-rel="opposition" data-rating="substantive"><a class="lz-lka" href="#L8"><title>L8: opposition, substantive. The deceived-or-deceiver dilemma applied to a report of a resurrection. Régis closes both horns; Hume makes the dilemma one side of a balance against the fact itself and treats both horns as open (enthusiasm, pious fraud).</title><path class="lz-hit" d="M266,316.5 C435.3,316.5 464.7,163 634,163"/><path class="lz-curve lz-curve-substantive" d="M266,316.5 C435.3,316.5 464.7,163 634,163" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,327 C435.3,327 464.7,204.5 634,204.5"/><path class="lz-curve lz-curve-substantive" d="M266,327 C435.3,327 464.7,204.5 634,204.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,346.5 C435.3,346.5 464.7,173.5 634,173.5"/><path class="lz-curve lz-curve-substantive" d="M266,346.5 C435.3,346.5 464.7,173.5 634,173.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,367.5 C435.3,367.5 464.7,225.5 634,225.5"/><path class="lz-curve lz-curve-substantive" d="M266,367.5 C435.3,367.5 464.7,225.5 634,225.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-mark lz-mark-opposition" transform="translate(625,163)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,204.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,173.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,225.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><g class="lz-lk" data-link="L10" data-rel="opposition" data-rating="substantive"><a class="lz-lka" href="#L10"><title>L10: opposition, substantive. The programme of grounding the Christian religion on attested facts by the principles of historical certainty. Régis states and commends it; Hume denies that human testimony can make a miracle the foundation of a religion and tests the Pentateuch on those terms.</title><path class="lz-hit" d="M266,398.5 C435.3,398.5 464.7,368.5 634,368.5"/><path class="lz-curve lz-curve-substantive" d="M266,398.5 C435.3,398.5 464.7,368.5 634,368.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,419.5 C435.3,419.5 464.7,524.5 634,524.5"/><path class="lz-curve lz-curve-substantive" d="M266,419.5 C435.3,419.5 464.7,524.5 634,524.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,433.8 C435.3,433.8 464.7,379 634,379"/><path class="lz-curve lz-curve-substantive" d="M266,433.8 C435.3,433.8 464.7,379 634,379" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,439 C435.3,439 464.7,528 634,528"/><path class="lz-curve lz-curve-substantive" d="M266,439 C435.3,439 464.7,528 634,528" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,458.5 C435.3,458.5 464.7,389.5 634,389.5"/><path class="lz-curve lz-curve-substantive" d="M266,458.5 C435.3,458.5 464.7,389.5 634,389.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-hit" d="M266,479.5 C435.3,479.5 464.7,531.5 634,531.5"/><path class="lz-curve lz-curve-substantive" d="M266,479.5 C435.3,479.5 464.7,531.5 634,531.5" stroke="#2a78d6" stroke-width="3.4"/><path class="lz-mark lz-mark-opposition" transform="translate(625,368.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,524.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,379)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,528)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,389.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/><path class="lz-mark lz-mark-opposition" transform="translate(625,531.5)" d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" fill="#2a78d6"/></a></g><rect class="lz-port" x="259" y="60.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="77" text-anchor="end">513</text><rect class="lz-port" x="259" y="90.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="107" text-anchor="end">514</text><rect class="lz-port" x="259" y="142.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="159" text-anchor="end">519</text><rect class="lz-port" x="259" y="172.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="189" text-anchor="end">520</text><rect class="lz-port" x="259" y="202.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="219" text-anchor="end">523</text><rect class="lz-port" x="259" y="232.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="249" text-anchor="end">524</text><rect class="lz-port" x="259" y="262.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="279" text-anchor="end">525</text><rect class="lz-port" x="259" y="314.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="331" text-anchor="end">527</text><rect class="lz-port" x="259" y="344.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="361" text-anchor="end">528</text><rect class="lz-port" x="259" y="396.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="413" text-anchor="end">530</text><rect class="lz-port" x="259" y="426.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="443" text-anchor="end">531</text><rect class="lz-port" x="259" y="456.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="473" text-anchor="end">532</text><rect class="lz-port" x="259" y="508.5" width="6" height="25" rx="3"/><text class="lz-t1" x="251" y="525" text-anchor="end">537</text><rect class="lz-port" x="635" y="60.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="77">¶1</text><rect class="lz-port" x="635" y="90.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="107">¶5</text><rect class="lz-port" x="635" y="120.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="137">¶8</text><rect class="lz-port" x="635" y="150.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="167">¶13</text><rect class="lz-port" x="635" y="202.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="219">¶17</text><rect class="lz-port" x="635" y="232.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="249">¶22</text><rect class="lz-port" x="635" y="262.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="279">¶23</text><rect class="lz-port" x="635" y="314.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="331">¶27</text><rect class="lz-port" x="635" y="366.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="383">¶35</text><rect class="lz-port" x="635" y="396.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="413">¶36</text><rect class="lz-port" x="635" y="426.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="443">¶37</text><rect class="lz-port" x="635" y="456.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="473">¶38</text><rect class="lz-port" x="635" y="508.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="525">¶40</text><rect class="lz-port" x="635" y="538.5" width="6" height="25" rx="3"/><text class="lz-t1" x="649" y="555">¶41</text></svg></div>
+        <figcaption>
+          <p>Each line joins a paragraph of Régis (left, in book order) to a paragraph of Hume (right, in the order of Hume's text) that one link pairs with it. Brackets group the paragraphs into the stages of each argument; lines that cross join paragraphs that come in a different order in the two texts. The stage labels were added for display; they are not the analyst's words. A link that joins several paragraphs is drawn once for each pair of paragraphs, so there are more lines than links. Colour is the relation recorded for the link; line weight and dash are its rating. Point at a line, or tab to it, for the link and its shared step. The table below carries the same information.</p>
+          <p class="lzr2-capnote">Each line also ends in a mark whose shape gives the relation. When a link is selected, the other lines are dimmed for context only.</p>
+        </figcaption>
+      </figure>
+      <aside class="lzr2-inspector" id="lzr2-inspector" aria-label="Selected relationship record" hidden></aside>
+    </div>
   </section>
   <p class="lz-note lz-levels-note">&#39;Substantive&#39; and &#39;partial&#39; are ratings assigned in an AI-assisted reading; they do not establish historical influence and have not been independently verified. Objections marked &#39;answered&#39; or &#39;conceded&#39; record the analyst&#39;s assessment of its own reading, not an independent adjudication.</p>
 
   <section class="lz-ai" id="links">
-    <h2 class="lz-h2">Links</h2>
+    <div class="lzr2-sechead">
+      <h2 class="lz-h2">Links</h2>
+      <p class="lzr2-count">14 links · 7 substantive · 6 partial · 1 topical</p>
+    </div>
     <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
     <div class="lz-tablewrap">
-    <table class="lz-table lz-stack" id="links-table">
+    <table class="lz-table lz-stack lzr2-table" id="links-table">
+      <caption class="lzr2-vh">Links between paragraphs of Régis and of Hume; each link opens its record below</caption>
       <thead>
-        <tr><th scope="col">Link</th><th scope="col">Régis</th><th scope="col">Hume</th><th scope="col">Relation</th><th scope="col">Rating</th><th scope="col">Specificity</th><th scope="col">Shared step</th></tr>
+        <tr><th scope="col">Link</th><th scope="col">Régis</th><th scope="col">Hume</th><th scope="col">Relation</th><th scope="col">Rating</th><th scope="col">Specificity</th></tr>
       </thead>
       <tbody>
-        <tr data-link="L1" tabindex="0">
-          <td data-label="Link">L1</td>
+        <tr data-link="L1">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L1">L1</a></td>
           <td data-label="Régis" class="lz-loc">para. 513</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶5, ¶8</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-partial" style="--c:#eb6834"></span> qualification</td>
-          <td data-label="Rating">partial</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-qualification"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg> qualification</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-partial lzr2-sw-qualification"></span> partial</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">Matters of fact carry no necessity, so belief on testimony is a posteriori. Régis denies a necessary link between facts and the nature of things; Hume denies one between a report and the event.</td>
         </tr>
-        <tr data-link="L2" tabindex="0">
-          <td data-label="Link">L2</td>
+        <tr data-link="L2">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L2">L2</a></td>
           <td data-label="Régis" class="lz-loc">para. 513, para. 514</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶8, ¶36</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#eb6834"></span> qualification</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-qualification"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg> qualification</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-qualification"></span> substantive</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">The rule for sufficient attestation. Régis&#39;s Axiom 1 looks only at the witnesses (number, times, nations, interests, first-hand, no collusion) and equates such testimony with eyesight. Hume grants a rule of that kind for the eight-day darkness, with a term absent from Régis&#39;s rule: the unusualness of the fact diminishes the testimony.</td>
         </tr>
-        <tr data-link="L3" tabindex="0">
-          <td data-label="Link">L3</td>
+        <tr data-link="L3">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L3">L3</a></td>
           <td data-label="Régis" class="lz-loc">para. 519, para. 524</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶5, ¶37</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-opposition"></span> substantive</td>
           <td data-label="Specificity">undetermined</td>
-          <td data-label="Shared step">Testimony rests on a constancy in human nature; may mass folly be supposed? Régis makes the supposition of actual madness in a great number the limit of historical certainty. Hume shares the ground (the delirious man has no authority) but holds fraud and credulity common enough to be preferred to a violation of nature.</td>
         </tr>
-        <tr data-link="L4" tabindex="0">
-          <td data-label="Link">L4</td>
+        <tr data-link="L4">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L4">L4</a></td>
           <td data-label="Régis" class="lz-loc">para. 525</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶13, ¶40</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-opposition"></span> substantive</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">The falsehood of the record treated as itself a miracle, said of the same book. Régis: it would be a kind of miracle had the Jews accepted the Law from a man who did nothing extraordinary. Hume: the falsehood must be more miraculous than the miracles related, and for the Pentateuch it is not.</td>
         </tr>
-        <tr data-link="L5" tabindex="0">
-          <td data-label="Link">L5</td>
+        <tr data-link="L5">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L5">L5</a></td>
           <td data-label="Régis" class="lz-loc">para. 519, para. 520, para. 525</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶40</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-opposition"></span> substantive</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">The conditions of the Pentateuch&#39;s attestation, point against point: universal corroboration versus none; contemporaneous writing versus composition long after; the people as interested guardians versus the people as the author&#39;s partial countrymen.</td>
         </tr>
-        <tr data-link="L6" tabindex="0">
-          <td data-label="Link">L6</td>
+        <tr data-link="L6">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L6">L6</a></td>
           <td data-label="Régis" class="lz-loc">para. 523</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶22, ¶23</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#eb6834"></span> qualification</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-qualification"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg> qualification</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-qualification"></span> substantive</td>
           <td data-label="Specificity">undetermined</td>
-          <td data-label="Shared step">A rule about impostors: they avoid audiences that are hard to deceive. Shared major premise; the minor premise is opposite (Régis: 600,000 watchful men; Hume ¶40: the opposite character of the same people).</td>
         </tr>
-        <tr data-link="L7" tabindex="0">
-          <td data-label="Link">L7</td>
+        <tr data-link="L7">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L7">L7</a></td>
           <td data-label="Régis" class="lz-loc">para. 523</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶27</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-partial" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">partial</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-partial lzr2-sw-opposition"></span> partial</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">Publicity and hostile witnesses as a mark of truth. Régis treats a whole people of enemies as witnesses no impostor would choose; Hume gives a case with learned, hostile examiners and still rejects it. Hume&#39;s case is not Régis&#39;s.</td>
         </tr>
-        <tr data-link="L8" tabindex="0">
-          <td data-label="Link">L8</td>
+        <tr data-link="L8">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L8">L8</a></td>
           <td data-label="Régis" class="lz-loc">para. 527, para. 528</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶13, ¶17</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-opposition"></span> substantive</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">The deceived-or-deceiver dilemma applied to a report of a resurrection. Régis closes both horns; Hume makes the dilemma one side of a balance against the fact itself and treats both horns as open (enthusiasm, pious fraud).</td>
         </tr>
-        <tr data-link="L9" tabindex="0">
-          <td data-label="Link">L9</td>
+        <tr data-link="L9">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L9">L9</a></td>
           <td data-label="Régis" class="lz-loc">para. 527, para. 531</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶41</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-partial" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">partial</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-partial lzr2-sw-opposition"></span> partial</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">Fulfilled prophecy as a proof of revelation. Régis counts it as an independent attested fact; Hume subsumes it under miracle and applies the same test.</td>
         </tr>
-        <tr data-link="L10" tabindex="0">
-          <td data-label="Link">L10</td>
+        <tr data-link="L10">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L10">L10</a></td>
           <td data-label="Régis" class="lz-loc">para. 530, para. 531, para. 532</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶35, ¶40</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-substantive" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">substantive</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-substantive lzr2-sw-opposition"></span> substantive</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">The programme of grounding the Christian religion on attested facts by the principles of historical certainty. Régis states and commends it; Hume denies that human testimony can make a miracle the foundation of a religion and tests the Pentateuch on those terms.</td>
         </tr>
-        <tr data-link="L11" tabindex="0">
-          <td data-label="Link">L11</td>
+        <tr data-link="L11">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L11">L11</a></td>
           <td data-label="Régis" class="lz-loc">para. 531</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶1, ¶41</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-partial" style="--c:#eb6834"></span> qualification</td>
-          <td data-label="Rating">partial</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-qualification"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg> qualification</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-partial lzr2-sw-qualification"></span> partial</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">Historical proof is insufficient for belief without a supernatural operation. Régis says so sincerely (the gift of faith); Hume says so ironically (faith as itself a miracle) and reports Tillotson&#39;s exception for the Holy Spirit.</td>
         </tr>
-        <tr data-link="L12" tabindex="0">
-          <td data-label="Link">L12</td>
+        <tr data-link="L12">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L12">L12</a></td>
           <td data-label="Régis" class="lz-loc">para. 532</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶38</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-partial" style="--c:#2a78d6"></span> opposition</td>
-          <td data-label="Rating">partial</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-opposition"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg> opposition</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-partial lzr2-sw-opposition"></span> partial</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">The appeal to divine omnipotence. Régis: God&#39;s will is the rule of the possible, so nothing he does is impossible. Hume: ascribing the event to the Almighty does not make it more probable. Régis argues possibility, Hume probability.</td>
         </tr>
-        <tr data-link="L13" tabindex="0">
-          <td data-label="Link">L13</td>
+        <tr data-link="L13">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L13">L13</a></td>
           <td data-label="Régis" class="lz-loc">para. 513, para. 537</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶1</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-partial" style="--c:#1baf7a"></span> support</td>
-          <td data-label="Rating">partial</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-support"><svg class="lzr2-mk lzr2-mk-support" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.4,-3.4H3.4V3.4H-3.4Z"/></svg> support</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-partial lzr2-sw-support"></span> partial</td>
           <td data-label="Specificity">common to genre or tradition</td>
-          <td data-label="Shared step">Testimony yields a lower certainty than sense. Régis holds both premises of the argument Hume reports from Tillotson (religion&#39;s proof is testimonial; testimony is only morally certain) without drawing its conclusion.</td>
         </tr>
-        <tr data-link="L14" tabindex="0">
-          <td data-label="Link">L14</td>
+        <tr data-link="L14">
+          <td data-label="Link"><a class="lzr2-rowlink" href="#L14">L14</a></td>
           <td data-label="Régis" class="lz-loc">para. 523</td>
           <td data-label="Hume" class="lz-loc">EHU 10 ¶36</td>
-          <td data-label="Relation" class="lz-loc"><span class="lz-sw lz-sw-topical" style="--c:#eda100"></span> different target</td>
-          <td data-label="Rating">topical</td>
+          <td data-label="Relation" class="lz-loc lzr2-rel-different_target"><svg class="lzr2-mk lzr2-mk-different_target" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.2L4.2,3.4H-4.2Z"/></svg> different target</td>
+          <td data-label="Rating"><span class="lz-sw lz-sw-topical lzr2-sw-different_target"></span> topical</td>
           <td data-label="Specificity">undetermined</td>
-          <td data-label="Shared step">A days-long darkness as the prodigy under discussion. No shared argument; possibly coincidence.</td>
         </tr>
       </tbody>
     </table>
+    </div>
+
+    <div class="lzr2-records" id="records">
+      <div class="lzr2-records-head">
+        <h3 class="lz-h3">All 14 relationship records</h3>
+        <p class="lz-note">Each record has its own address, from #L1 to #L14, and a citation. Under “Shared step”, each record gives the analyst's statement of what the link connects.</p>
+        <p class="lzr2-recs-ctl" hidden><button type="button" class="lzr2-btn lzr2-allrecs" aria-expanded="false" aria-controls="records">Show all 14 records</button></p>
+      </div>
+      <article class="lzr2-rec lz-ai" id="L1" data-link="L1" aria-labelledby="L1-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L1 of 14</p>
+          <p class="lzr2-pn"><span class="lzr2-off">Previous</span> <span aria-hidden="true">·</span> <a href="#L2" rel="next" aria-label="Next record, L2">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-qualification" id="L1-h"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg><span class="lzr2-vh">L1: </span>Qualification</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">partial · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 513</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶5, ¶8</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">Matters of fact carry no necessity, so belief on testimony is a posteriori. Régis denies a necessary link between facts and the nature of things; Hume denies one between a report and the event.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L1">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L1</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L1 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L1. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L1. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L2" data-link="L2" aria-labelledby="L2-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L2 of 14</p>
+          <p class="lzr2-pn"><a href="#L1" rel="prev" aria-label="Previous record, L1">Previous</a> <span aria-hidden="true">·</span> <a href="#L3" rel="next" aria-label="Next record, L3">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-qualification" id="L2-h"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg><span class="lzr2-vh">L2: </span>Qualification</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 513, para. 514</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶8, ¶36</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">The rule for sufficient attestation. Régis&#39;s Axiom 1 looks only at the witnesses (number, times, nations, interests, first-hand, no collusion) and equates such testimony with eyesight. Hume grants a rule of that kind for the eight-day darkness, with a term absent from Régis&#39;s rule: the unusualness of the fact diminishes the testimony.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L2">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L2</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L2 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L2. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L2. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L3" data-link="L3" aria-labelledby="L3-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L3 of 14</p>
+          <p class="lzr2-pn"><a href="#L2" rel="prev" aria-label="Previous record, L2">Previous</a> <span aria-hidden="true">·</span> <a href="#L4" rel="next" aria-label="Next record, L4">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L3-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L3: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · undetermined</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 519, para. 524</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶5, ¶37</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">Testimony rests on a constancy in human nature; may mass folly be supposed? Régis makes the supposition of actual madness in a great number the limit of historical certainty. Hume shares the ground (the delirious man has no authority) but holds fraud and credulity common enough to be preferred to a violation of nature.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L3">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L3</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L3 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L3. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L3. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L4" data-link="L4" aria-labelledby="L4-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L4 of 14</p>
+          <p class="lzr2-pn"><a href="#L3" rel="prev" aria-label="Previous record, L3">Previous</a> <span aria-hidden="true">·</span> <a href="#L5" rel="next" aria-label="Next record, L5">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L4-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L4: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 525</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶13, ¶40</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">The falsehood of the record treated as itself a miracle, said of the same book. Régis: it would be a kind of miracle had the Jews accepted the Law from a man who did nothing extraordinary. Hume: the falsehood must be more miraculous than the miracles related, and for the Pentateuch it is not.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L4">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L4</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L4 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L4. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L4. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L5" data-link="L5" aria-labelledby="L5-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L5 of 14</p>
+          <p class="lzr2-pn"><a href="#L4" rel="prev" aria-label="Previous record, L4">Previous</a> <span aria-hidden="true">·</span> <a href="#L6" rel="next" aria-label="Next record, L6">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L5-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L5: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 519, para. 520, para. 525</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶40</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">The conditions of the Pentateuch&#39;s attestation, point against point: universal corroboration versus none; contemporaneous writing versus composition long after; the people as interested guardians versus the people as the author&#39;s partial countrymen.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L5">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L5</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L5 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L5. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L5. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L6" data-link="L6" aria-labelledby="L6-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L6 of 14</p>
+          <p class="lzr2-pn"><a href="#L5" rel="prev" aria-label="Previous record, L5">Previous</a> <span aria-hidden="true">·</span> <a href="#L7" rel="next" aria-label="Next record, L7">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-qualification" id="L6-h"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg><span class="lzr2-vh">L6: </span>Qualification</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · undetermined</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 523</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶22, ¶23</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">A rule about impostors: they avoid audiences that are hard to deceive. Shared major premise; the minor premise is opposite (Régis: 600,000 watchful men; Hume ¶40: the opposite character of the same people).</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L6">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L6</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L6 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L6. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L6. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L7" data-link="L7" aria-labelledby="L7-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L7 of 14</p>
+          <p class="lzr2-pn"><a href="#L6" rel="prev" aria-label="Previous record, L6">Previous</a> <span aria-hidden="true">·</span> <a href="#L8" rel="next" aria-label="Next record, L8">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L7-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L7: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">partial · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 523</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶27</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">Publicity and hostile witnesses as a mark of truth. Régis treats a whole people of enemies as witnesses no impostor would choose; Hume gives a case with learned, hostile examiners and still rejects it. Hume&#39;s case is not Régis&#39;s.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L7">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L7</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L7 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L7. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L7. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L8" data-link="L8" aria-labelledby="L8-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L8 of 14</p>
+          <p class="lzr2-pn"><a href="#L7" rel="prev" aria-label="Previous record, L7">Previous</a> <span aria-hidden="true">·</span> <a href="#L9" rel="next" aria-label="Next record, L9">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L8-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L8: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 527, para. 528</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶13, ¶17</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">The deceived-or-deceiver dilemma applied to a report of a resurrection. Régis closes both horns; Hume makes the dilemma one side of a balance against the fact itself and treats both horns as open (enthusiasm, pious fraud).</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L8">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L8</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L8 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L8. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L8. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L9" data-link="L9" aria-labelledby="L9-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L9 of 14</p>
+          <p class="lzr2-pn"><a href="#L8" rel="prev" aria-label="Previous record, L8">Previous</a> <span aria-hidden="true">·</span> <a href="#L10" rel="next" aria-label="Next record, L10">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L9-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L9: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">partial · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 527, para. 531</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶41</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">Fulfilled prophecy as a proof of revelation. Régis counts it as an independent attested fact; Hume subsumes it under miracle and applies the same test.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L9">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L9</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L9 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L9. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L9. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L10" data-link="L10" aria-labelledby="L10-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L10 of 14</p>
+          <p class="lzr2-pn"><a href="#L9" rel="prev" aria-label="Previous record, L9">Previous</a> <span aria-hidden="true">·</span> <a href="#L11" rel="next" aria-label="Next record, L11">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L10-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L10: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">substantive · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 530, para. 531, para. 532</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶35, ¶40</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">The programme of grounding the Christian religion on attested facts by the principles of historical certainty. Régis states and commends it; Hume denies that human testimony can make a miracle the foundation of a religion and tests the Pentateuch on those terms.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L10">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L10</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L10 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L10. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L10. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L11" data-link="L11" aria-labelledby="L11-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L11 of 14</p>
+          <p class="lzr2-pn"><a href="#L10" rel="prev" aria-label="Previous record, L10">Previous</a> <span aria-hidden="true">·</span> <a href="#L12" rel="next" aria-label="Next record, L12">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-qualification" id="L11-h"><svg class="lzr2-mk lzr2-mk-qualification" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.4L4.4,0L0,4.4L-4.4,0Z"/></svg><span class="lzr2-vh">L11: </span>Qualification</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">partial · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 531</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶1, ¶41</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">Historical proof is insufficient for belief without a supernatural operation. Régis says so sincerely (the gift of faith); Hume says so ironically (faith as itself a miracle) and reports Tillotson&#39;s exception for the Holy Spirit.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L11">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L11</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L11 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L11. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L11. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L12" data-link="L12" aria-labelledby="L12-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L12 of 14</p>
+          <p class="lzr2-pn"><a href="#L11" rel="prev" aria-label="Previous record, L11">Previous</a> <span aria-hidden="true">·</span> <a href="#L13" rel="next" aria-label="Next record, L13">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-opposition" id="L12-h"><svg class="lzr2-mk lzr2-mk-opposition" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.6,0a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z"/></svg><span class="lzr2-vh">L12: </span>Opposition</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">partial · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 532</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶38</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">The appeal to divine omnipotence. Régis: God&#39;s will is the rule of the possible, so nothing he does is impossible. Hume: ascribing the event to the Almighty does not make it more probable. Régis argues possibility, Hume probability.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L12">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L12</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L12 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L12. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L12. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L13" data-link="L13" aria-labelledby="L13-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L13 of 14</p>
+          <p class="lzr2-pn"><a href="#L12" rel="prev" aria-label="Previous record, L12">Previous</a> <span aria-hidden="true">·</span> <a href="#L14" rel="next" aria-label="Next record, L14">Next</a></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-support" id="L13-h"><svg class="lzr2-mk lzr2-mk-support" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M-3.4,-3.4H3.4V3.4H-3.4Z"/></svg><span class="lzr2-vh">L13: </span>Support</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">partial · common to genre or tradition</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 513, para. 537</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶1</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">Testimony yields a lower certainty than sense. Régis holds both premises of the argument Hume reports from Tillotson (religion&#39;s proof is testimonial; testimony is only morally certain) without drawing its conclusion.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L13">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L13</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L13 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L13. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L13. Accessed [date].</p>
+        </div>
+      </article>
+      <article class="lzr2-rec lz-ai" id="L14" data-link="L14" aria-labelledby="L14-h">
+        <div class="lzr2-rec-top">
+          <p class="lzr2-rec-pos">L14 of 14</p>
+          <p class="lzr2-pn"><a href="#L13" rel="prev" aria-label="Previous record, L13">Previous</a> <span aria-hidden="true">·</span> <span class="lzr2-off">Next</span></p>
+        </div>
+        <h4 class="lzr2-rec-h lzr2-rel-different_target" id="L14-h"><svg class="lzr2-mk lzr2-mk-different_target" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false"><path d="M0,-4.2L4.2,3.4H-4.2Z"/></svg><span class="lzr2-vh">L14: </span>Different target</h4>
+        <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
+        <p class="lzr2-rec-sub">topical · undetermined</p>
+        <dl class="lzr2-loc">
+          <dt>Pierre-Sylvain Régis</dt>
+          <dd><span class="lzr2-locv">para. 523</span><span class="lzr2-locn">Paragraph numbers of the project's machine-read text, not printed pages</span><span class="lzr2-locl"><a href="../../works/CL084-05/index.html">Work record</a> · <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a></span></dd>
+          <dt>David Hume</dt>
+          <dd><span class="lzr2-locv">EHU 10 ¶36</span><span class="lzr2-locn">Paragraph numbers within a section of Hume</span></dd>
+        </dl>
+        <h5 class="lzr2-rec-sh">Shared step</h5>
+        <p class="lzr2-rec-step">A days-long darkness as the prodigy under discussion. No shared argument; possibly coincidence.</p>
+        <p class="lzr2-rec-act"><a href="#alignment" data-show="L14">Show in the figure</a> <span aria-hidden="true">·</span> <a href="#links-table">Back to the table</a> <span aria-hidden="true">·</span> <a href="#objections">Objections and checks for the zone</a></p>
+        <div class="lzr2-cite">
+          <p class="lzr2-cite-h">Cite L14</p>
+          <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles”, relationship record L14 (AI-assisted reading; not human-verified). Identifier: regis-ehu10-testimony#L14. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html#L14. Accessed [date].</p>
+        </div>
+      </article>
     </div>
   </section>
 
   <section class="lz-ai" id="objections">
     <h2 class="lz-h2">Objections the analyst raised against its own reading</h2>
     <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
-    <ul class="lz-list">
+    <p class="lzr2-secnote">6 objections.</p>
+    <ul class="lz-list lzr2-objections" id="lzr2-objections">
       <li><span class="lz-tagline">strong objection · conceded</span> Every link is stock material of the seventeenth-century proof of Christianity from facts, the genre Hume ¶40 addresses; the convergence is with the genre, not with Régis.</li>
       <li><span class="lz-tagline">moderate objection · open</span> Hume&#39;s section was read in part. If the paragraphs read were chosen for resemblance to the source, the density of links is partly an artefact of selection.</li>
       <li><span class="lz-tagline">moderate objection · answered</span> Most links are oppositions constructed by reading Hume as an answer; several Hume paragraphs (¶22-23, ¶27) are about other cases altogether.</li>
@@ -505,7 +1187,8 @@
   <section class="lz-ai" id="no-counterpart">
     <h2 class="lz-h2">What has no counterpart</h2>
     <p class="lz-ai-label">AI-assisted reading (one model analyst, one pass; not reviewed by a second reader; not human-verified)</p>
-    <div class="lz-two">
+    <p class="lzr2-secnote">10 items in Régis · 8 items in Hume</p>
+    <div class="lz-two" id="lzr2-nc">
       <div>
         <h3 class="lz-h3">In Régis, with no counterpart in Hume as read</h3>
         <ul class="lz-list">
@@ -537,7 +1220,7 @@
     </div>
   </section>
 
-  <h2 class="lz-h2">Checks</h2>
+  <h2 class="lz-h2" id="checks">Checks</h2>
   <div class="lz-two">
     <div>
       <h3 class="lz-h3">Checks done</h3>
@@ -549,7 +1232,7 @@
     </div>
   </div>
 
-  <h2 class="lz-h2">Comparison in this zone</h2>
+  <h2 class="lz-h2" id="comparison">Comparison in this zone</h2>
   <p class="lz-p">Held on the <a href="../../comparisons/index.html">comparisons page</a> as <a href="../../comparisons/index.html#c-hz7t33k14b2a">Régis, Cours entier de philosophie para. 513, para. 530 and Hume, EHU 10 ¶8</a>.</p>
   <div class="lz-tablewrap">
   <table class="lz-table lz-stack lz-cmp-table" id="lz-zone-cmps">
@@ -600,42 +1283,246 @@
   </table>
   </div>
 
-  <h2 class="lz-h2">The work</h2>
+  <h2 class="lz-h2" id="work">The work</h2>
   <p class="lz-p"><a href="../../works/CL084-05/index.html">Pierre-Sylvain Régis, <cite>Cours entier de philosophie, ou système général selon les principes de M. Descartes</cite></a>: all comparisons held for this work, and where they fall in the text. <a href="https://archive.org/details/bub_gb_goRdeu4pJdgC" rel="noopener">Scan from which the machine-read text was made</a>.</p>
+  <div class="lzr2-cite lzr2-cite-zone">
+    <p class="lzr2-cite-h">Cite this investigation</p>
+    <p class="lzr2-cite-t">Historical Libraries Research Portal. “Régis and Hume on testimony and miracles” (putative zone; AI-assisted reading and summary; not human-verified). Identifier: regis-ehu10-testimony. Record generated November 17, 2026. Website version V2.1, revised December 4, 2026. Responsibility: Mark Collier, principal investigator. https://mdcollier.github.io/hume-lafleche-catalogue/lafleche/zones/regis-ehu10-testimony/index.html. Accessed [date].</p>
+  </div>
   <p class="lz-note"><a href="../../zones/index.html">← All zones</a></p>
+</div>
 <script>
 (function(){
-  var t=document.createElement('div');t.className='lz-tip';t.setAttribute('role','status');t.hidden=true;document.body.appendChild(t);
-  Array.prototype.forEach.call(document.querySelectorAll('[data-tip] > title'),function(n){n.parentNode.removeChild(n);});
-  function show(el,ev){
-    t.textContent=el.getAttribute('data-tip');t.hidden=false;
-    var r=el.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,W=window.innerWidth,H=window.innerHeight,gap=10,x,y;
-    var cx=ev?ev.clientX:r.left+r.width/2,above=r.top-gap-h;
-    if(r.bottom+gap+h<=H-8){y=r.bottom+gap;x=cx-w/2;}
-    else if(above>=8){y=above;x=cx-w/2;}
-    else if(r.right+gap+w<=W-8){x=r.right+gap;y=(ev?ev.clientY:r.top)-h/2;}
-    else if(r.left-gap-w>=8){x=r.left-gap-w;y=(ev?ev.clientY:r.top)-h/2;}
-    else{x=cx+14;y=(ev?ev.clientY:r.bottom)+16;}
-    t.style.left=Math.max(8,Math.min(x,W-w-8))+'px';
-    t.style.top=Math.max(8,Math.min(y,H-h-8))+'px';
+  var root = document.getElementById('lzr2');
+  if (!root || !window.matchMedia || !root.classList || !root.closest || !root.querySelector) return;
+  var wideQ = window.matchMedia('(min-width: 1180px)');
+  var narrowQ = window.matchMedia('(max-width: 760px)');
+  var svg = root.querySelector('.lz-align');
+  var figBox = document.getElementById('lzr2-figscroll');
+  var insp = document.getElementById('lzr2-inspector');
+  var recBox = document.getElementById('records');
+  var recs = Array.prototype.slice.call(root.querySelectorAll('.lzr2-records > .lzr2-rec'));
+  var ids = recs.map(function (r) { return r.id; });
+  var figState = root.querySelector('.lzr2-figstate');
+  var figSel = root.querySelector('.lzr2-figsel');
+  var showAll = root.querySelector('.lzr2-showall');
+  var recCtl = root.querySelector('.lzr2-recs-ctl');
+  var recBtn = root.querySelector('.lzr2-allrecs');
+  var align = document.getElementById('alignment');
+  var cur = null;         /* the line shown in the figure and the inspector: the selection, or a keyboard preview */
+  var committed = null;   /* the selection made by a click, Enter, an address or a table row */
+  var preview = false;    /* true while a wide-screen keyboard focus is previewing a line */
+  /* every control the folded state depends on must exist before anything is folded */
+  if (!svg || !figBox || !insp || !recBox || !ids.length || !figState || !figSel || !showAll || !recCtl || !recBtn || !align) return;
+  root.classList.add('lzr2-js');
+
+  function each(list, fn) { Array.prototype.forEach.call(list, fn); }
+  function isRec(id) { return ids.indexOf(id) !== -1; }
+  function focusHeading(h) { if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
+  function retag(el, tag) {   /* the inspector sits under a level-2 heading: lift the copy's headings one level */
+    var n = document.createElement(tag);
+    n.className = el.className;
+    while (el.firstChild) n.appendChild(el.firstChild);
+    el.parentNode.replaceChild(n, el);
   }
-  function hide(){t.hidden=true;}
-  Array.prototype.forEach.call(document.querySelectorAll('[data-tip]'),function(el){
-    el.addEventListener('mousemove',function(e){show(el,e);});
-    el.addEventListener('mouseleave',hide);
-    el.addEventListener('focus',function(){show(el,null);});
-    el.addEventListener('blur',hide);
+
+  function fill() {   /* the copy carries the record's own AI-assisted label */
+    if (!wideQ.matches) { insp.hidden = true; insp.textContent = ''; return; }
+    insp.hidden = false;
+    insp.textContent = '';
+    if (!cur) {
+      var hint = document.createElement('p');
+      hint.className = 'lzr2-insp-hint';
+      hint.textContent = 'Select a line in the figure, or tab to it, to read its record here. Each record also has its own address and citation below the table.';
+      insp.appendChild(hint);
+      return;
+    }
+    var copy = document.getElementById(cur).cloneNode(true);
+    copy.removeAttribute('id');
+    copy.removeAttribute('aria-labelledby');
+    copy.removeAttribute('aria-current');
+    each(copy.querySelectorAll('[id]'), function (e) { e.removeAttribute('id'); });
+    each(copy.querySelectorAll('h4'), function (e) { retag(e, 'h3'); });
+    each(copy.querySelectorAll('h5'), function (e) { retag(e, 'h4'); });
+    insp.appendChild(copy);
+  }
+
+  /* the figure, its status line and the inspector follow the line shown */
+  function show(id) {
+    if (!isRec(id)) return;
+    if (id !== cur) {
+      cur = id;
+      svg.classList.add('lzr2-sel');
+      each(svg.querySelectorAll('.lz-lk'), function (g) { g.classList.toggle('lzr2-on', g.getAttribute('data-link') === id); });
+      fill();
+    }
+    figState.hidden = false;
+    /* "Show all links" clears a selection; during a preview with nothing selected there is nothing to clear, and a
+       button shown only then would vanish under the focus that Shift+Tab sends to it */
+    showAll.hidden = !committed;
+    figSel.textContent = preview && id !== committed ? 'Previewing ' + id + '. Press Enter to select it.' : 'Selected: ' + id + '.';
+  }
+
+  function unshow() {
+    cur = null;
+    svg.classList.remove('lzr2-sel');
+    each(svg.querySelectorAll('.lz-lk'), function (g) { g.classList.remove('lzr2-on'); });
+    figState.hidden = true;
+    fill();
+  }
+
+  /* a selection: the table row and the static record become current; a preview never does this */
+  function commit(id) {
+    if (!isRec(id)) return;
+    committed = id;
+    preview = false;
+    each(root.querySelectorAll('#links-table tr[data-link]'), function (tr) {
+      if (tr.getAttribute('data-link') === id) tr.setAttribute('aria-current', 'true'); else tr.removeAttribute('aria-current');
+    });
+    recs.forEach(function (r) {
+      r.classList.toggle('lzr2-cur', r.id === id);
+      if (r.id === id) r.setAttribute('aria-current', 'true'); else r.removeAttribute('aria-current');
+    });
+    show(id);
+  }
+
+  function clearSel() {
+    committed = null;
+    preview = false;
+    each(root.querySelectorAll('[aria-current]'), function (e) { e.removeAttribute('aria-current'); });
+    recs.forEach(function (r) { r.classList.remove('lzr2-cur'); });
+    unshow();
+  }
+
+  function setHash(id) { if (window.history && history.replaceState) history.replaceState(null, '', '#' + id); }
+
+  /* to the static, citable record (it is always shown when current, folded list or not) */
+  function toRecord(id, moveFocus) {
+    commit(id);
+    document.getElementById(id).scrollIntoView({ block: 'start' });
+    if (moveFocus) focusHeading(document.getElementById(id + '-h'));
+  }
+
+  /* to the inspector beside the figure (wide screens) */
+  function toInspector(id, moveFocus) {
+    commit(id);
+    var box = insp.getBoundingClientRect();
+    if (box.top < 0 || box.top > window.innerHeight) insp.scrollIntoView({ block: 'nearest' });
+    if (moveFocus) focusHeading(insp.querySelector('.lzr2-rec-h'));
+  }
+
+  root.addEventListener('click', function (ev) {
+    var a = ev.target.closest('a');
+    if (!a || !root.contains(a)) return;
+    var sh = a.getAttribute('data-show');
+    if (sh && isRec(sh)) {
+      ev.preventDefault();
+      commit(sh);
+      setHash(sh);
+      align.scrollIntoView({ block: 'start' });
+      return;
+    }
+    var href = a.getAttribute('href') || '';
+    var id = href.charAt(0) === '#' ? href.slice(1) : '';
+    if (!isRec(id)) return;
+    ev.preventDefault();
+    setHash(id);
+    if (wideQ.matches && a.closest('.lz-align')) toInspector(id, false);
+    else if (wideQ.matches && insp.contains(a)) toInspector(id, true);
+    else toRecord(id, true);
   });
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'){hide();}});
-  Array.prototype.forEach.call(document.querySelectorAll('tr[data-link]'),function(tr){
-    var g=document.querySelector('.lz-lk[data-link="'+tr.getAttribute('data-link')+'"]');
-    if(!g){return;}
-    var svg=g.ownerSVGElement;
-    function on(){g.classList.add('lz-on');svg.classList.add('lz-dim');}
-    function off(){g.classList.remove('lz-on');svg.classList.remove('lz-dim');}
-    tr.addEventListener('mouseenter',on);tr.addEventListener('mouseleave',off);
-    tr.addEventListener('focusin',on);tr.addEventListener('focusout',off);
+
+  /* below 1180px: the site's tooltip panel beside a focused line (style .lz-tip, placement as on the published
+     zone pages: under the line's box, else above it, else beside it) */
+  var tip = document.createElement('div');
+  tip.className = 'lz-tip lzr2-tip';
+  tip.setAttribute('aria-hidden', 'true');
+  tip.hidden = true;
+  document.body.appendChild(tip);
+  var tipFor = null;
+  function placeTip() {
+    if (!tipFor) return;
+    var r = tipFor.getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight;
+    tip.hidden = r.bottom < 0 || r.top > H || r.right < 0 || r.left > W;   /* the line scrolled out of view: no panel pinned to the window's edge */
+    if (tip.hidden) return;
+    var w = tip.offsetWidth, h = tip.offsetHeight, gap = 10, x, y;
+    var cx = r.left + r.width / 2, above = r.top - gap - h;
+    if (r.bottom + gap + h <= H - 8) { y = r.bottom + gap; x = cx - w / 2; }
+    else if (above >= 8) { y = above; x = cx - w / 2; }
+    else if (r.right + gap + w <= W - 8) { x = r.right + gap; y = r.top - h / 2; }
+    else if (r.left - gap - w >= 8) { x = r.left - gap - w; y = r.top - h / 2; }
+    else { x = cx + 14; y = r.bottom + 16; }
+    tip.style.left = Math.max(8, Math.min(x, W - w - 8)) + 'px';
+    tip.style.top = Math.max(8, Math.min(y, H - h - 8)) + 'px';
+  }
+  function showTip(a) {
+    var t = a.querySelector('title');
+    if (!t) return;
+    tipFor = a;
+    tip.textContent = t.textContent;
+    placeTip();
+    if (window.requestAnimationFrame) window.requestAnimationFrame(placeTip);   /* again once the browser has scrolled the line into view */
+  }
+  function hideTip() { tipFor = null; tip.hidden = true; }
+  window.addEventListener('scroll', placeTip, true);
+  window.addEventListener('resize', placeTip);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(); });
+
+  /* tabbing to a line: a preview in the inspector on a wide screen, the tooltip panel otherwise. The figure and the
+     inspector beside it are one preview zone; leaving both ends the preview. */
+  figBox.addEventListener('focusin', function (ev) {
+    var a = ev.target.closest && ev.target.closest('.lz-lka');
+    if (!a) return;
+    if (wideQ.matches) { preview = true; show((a.getAttribute('href') || '').slice(1)); }
+    else showTip(a);
   });
+  function endPreview(ev) {
+    var to = ev.relatedTarget;
+    if (!preview || (to && (figBox.contains(to) || insp.contains(to)))) return;
+    preview = false;
+    if (committed) show(committed); else unshow();
+  }
+  figBox.addEventListener('focusout', function (ev) { hideTip(); endPreview(ev); });
+  insp.addEventListener('focusout', endPreview);
+
+  showAll.addEventListener('click', function () { clearSel(); focusHeading(root.querySelector('.lzr2-figtitle')); });   /* the button hides with the status line: focus stays in the figure */
+
+  /* the record list: folded to the current record; "Show all" unfolds the complete list */
+  recCtl.hidden = false;
+  recBtn.addEventListener('click', function () {
+    var open = recBox.classList.toggle('lzr2-all');
+    recBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    recBtn.textContent = open ? 'Fold the list of records' : 'Show all ' + ids.length + ' records';
+  });
+
+  /* on a phone the figure (which scrolls sideways) opens on request; the table carries the same information.
+     The fold follows the screen width, so a wider window or a rotated tablet shows the figure. */
+  var figCtl = root.querySelector('.lzr2-openfig');
+  var figBtn = figCtl && figCtl.querySelector('button');
+  var figOpened = false;
+  function figMode() {
+    if (!figCtl || !figBtn) return;
+    var fold = narrowQ.matches && !figOpened;
+    figBox.classList.toggle('lzr2-folded', fold);
+    figCtl.hidden = !narrowQ.matches;
+    figBtn.setAttribute('aria-expanded', fold ? 'false' : 'true');
+    figBtn.textContent = fold ? 'Open the full diagram' : 'Close the diagram';
+  }
+  if (figBtn) figBtn.addEventListener('click', function () { figOpened = figBox.classList.contains('lzr2-folded'); figMode(); });
+
+  function onWide() {
+    root.classList.toggle('lzr2-wide', wideQ.matches);
+    hideTip();
+    if (preview) { preview = false; if (committed) show(committed); else unshow(); }
+    fill();
+  }
+  function listen(q, fn) { if (q.addEventListener) q.addEventListener('change', fn); else if (q.addListener) q.addListener(fn); }
+  listen(wideQ, onWide);
+  listen(narrowQ, figMode);
+  window.addEventListener('hashchange', function () { var id = location.hash.slice(1); if (isRec(id)) toRecord(id, false); });
+  onWide();
+  figMode();
+  if (location.hash && isRec(location.hash.slice(1))) toRecord(location.hash.slice(1), false);   /* arriving: like the browser, no focus move */
 })();
 </script>
 
@@ -649,7 +1536,7 @@
       <a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a>
       <a href="https://umn-morris-rai.github.io/">UMN-Morris Responsible AI Lab</a>
     </nav>
-    <p class="scholar-footer-note">Public research instrument, V2.1. Last updated December 3, 2026. Pages are generated from project data; experimental review tools are marked as such.</p>
+    <p class="scholar-footer-note">Public research instrument, V2.1. Last updated December 4, 2026. Pages are generated from project data; experimental review tools are marked as such.</p>
   </div>
 </footer>
 </body>
