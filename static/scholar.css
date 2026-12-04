@@ -1,22 +1,31 @@
-/* La Flèche — scholar surface stylesheet
- * Editorial / library aesthetic. Warm ivory ground, ink text, single
- * sienna accent. Deliberately distinct from the operator dashboard.
- * Shared by all /scholar/* pages.
+/* Historical Libraries — research pages stylesheet
+ * The "glossed page" identity (accepted 4 December 2026), palette "rubric and gilt": a madder red after the
+ * rubrics of early printed books, a muted gilt after the tooling of bindings, neutral reading surfaces, ink text.
+ * The shell (masthead, navigation, notice, footer) is in app/templates/public/_hl_shell.html.j2.
+ * Tokens: the older names (--ink-2, --mute, --ground ...) are kept for existing rules and now carry the new values;
+ * the newer names (--paper, --muted, --band ...) are those of the identity layer. --mute and --mute-2 now meet
+ * WCAG AA for text on the page ground (they were 3.7:1 and lower).
  */
 
 :root {
-  --ink:      #1a1612;
-  --ink-2:    #3d352b;
-  --ink-3:    #5b534a;
-  --mute:     #8a7f66;
-  --mute-2:   #a39a85;
-  --rule:     #d9d1bd;
-  --ground:   #faf7f0;
-  --panel:    #f2ecd7;
-  --panel-2:  #f8f4e3;
-  --accent:   #9c3d2e;
-  --accent-2: #c48a13;
-  --caveat:   #d9c385;
+  --ink:      #1a1818;
+  --ink-2:    #3b3636;
+  --ink-3:    #4a4545;
+  --mute:     #5d5757;
+  --mute-2:   #6b6560;
+  --rule:     #cdc9c6;
+  --ground:   #f3f3f1;
+  --panel:    #ebeae7;
+  --panel-2:  #f6f5f3;
+  --accent:   #82202b;
+  --accent-2: #76581a;
+  --caveat:   #d6b35f;
+  --paper: #f3f3f1; --surface: #ffffff; --ink2: #3b3636; --muted: #5d5757; --rule2: #e4e1de;
+  --focus: #82202b; --band: #561019; --onband: #ffffff; --onband2: #eddcd8; --gold: #d6b35f; --goldink: #76581a;
+  --ai: #41464d; --sel: #f6efdc; --tgt: #faf7ee; --stagefill: #ecebe8;
+  --serif: 'EB Garamond', Garamond, 'Times New Roman', serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
 
 * { box-sizing: border-box; }
@@ -59,11 +68,11 @@ a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
   font-size: 10px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #6f675c; /* WCAG 1.4.3: #8a7f66 was about 3.7:1 on the ground; #6f675c is 5.2:1 */
+  color: var(--mute); /* WCAG 1.4.3 */
   margin-bottom: 4px;
 }
 .scholar-brand-title {
-  font-family: 'Cormorant Garamond', 'EB Garamond', Garamond, serif;
+  font-family: 'EB Garamond', Garamond, serif;
   font-size: 24px;
   font-weight: 500;
   letter-spacing: -0.005em;
@@ -140,7 +149,7 @@ main.scholar-embed {
 }
 .scholar-muted { color: var(--mute); font-style: italic; }
 .scholar-h1 {
-  font-family: 'Cormorant Garamond', 'EB Garamond', Garamond, serif;
+  font-family: 'EB Garamond', Garamond, serif;
   font-size: 2.1rem;
   font-weight: 500;
   line-height: 1.15;
@@ -157,7 +166,7 @@ main.scholar-embed {
 /* ---------- Landing page ---------- */
 
 .scholar-landing h1 {
-  font-family: 'Cormorant Garamond', 'EB Garamond', Garamond, serif;
+  font-family: 'EB Garamond', Garamond, serif;
   font-size: 2.4rem;
   font-weight: 500;
   line-height: 1.1;
@@ -241,7 +250,7 @@ main.scholar-embed {
 }
 .scholar-subsection { margin-top: 18px; font-size: 14px; }
 .scholar-subsection .scholar-kicker { margin-bottom: 4px; }
-.scholar-link { color: var(--accent); text-decoration: underline; text-decoration-color: #c99688; text-underline-offset: 2px; }
+.scholar-link { color: var(--accent); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
 .scholar-link:hover { text-decoration-color: var(--accent); }
 .scholar-confidence { margin-left: 10px; color: var(--mute); font-style: italic; font-size: 12px; }
 
@@ -390,7 +399,7 @@ main.scholar-embed {
   display: inline-block;
   color: var(--accent);
   text-decoration: underline;
-  text-decoration-color: #c99688;
+  text-decoration-color: var(--rule);
   text-underline-offset: 2px;
   font-weight: 500;
 }
@@ -446,7 +455,7 @@ main.scholar-embed {
   padding: 0 32px;
 }
 .scholar-embed-header h1 {
-  font-family: 'Cormorant Garamond', 'EB Garamond', Garamond, serif;
+  font-family: 'EB Garamond', Garamond, serif;
   font-size: 1.8rem;
   font-weight: 500;
   margin: 0 0 4px 0;
