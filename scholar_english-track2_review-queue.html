@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>British Contexts · Review-status queue</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/scholar.css">
 <style>
   .crumbs{font-size:12px;color:var(--muted);margin:0 0 8px}
@@ -41,54 +41,59 @@
   .scholar-brand{display:grid;grid-template-columns:46px auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;color:var(--onband)}
   .scholar-brand::before{content:"";grid-row:1/3;width:46px;height:46px;
     background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46'%3E%3Cg fill='none' stroke='%23d6b35f' stroke-linecap='round'%3E%3Cpath stroke-width='3' d='M6 8v8M6 19v8M6 30v8M40 8v8M40 19v8M40 30v8'/%3E%3Cpath stroke-width='2' d='M9 12C23 12 23 34 37 34M9 34C23 34 23 12 37 12M9 23H37'/%3E%3C/g%3E%3C/svg%3E") center/46px 46px no-repeat}
-  .scholar-brand-kicker{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.16em;text-transform:none;font-variant-caps:all-small-caps;color:var(--gold);margin:0 0 3px;white-space:nowrap}
+  .scholar-brand-kicker{font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 4px;white-space:nowrap}
   .scholar-brand-title{font-family:var(--serif);font-style:italic;font-size:27px;font-weight:400;letter-spacing:0;color:var(--onband)}
-  .scholar-nav{font-family:var(--serif);font-size:16px;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;gap:4px 22px;flex-wrap:wrap;justify-content:flex-end}
-  .scholar-nav a{color:var(--onband);border-bottom:1px solid transparent}
-  .scholar-nav a:hover,.scholar-nav a.active{color:var(--gold);border-bottom-color:var(--gold)}
+  .scholar-nav{font-family:var(--sans);font-size:16px;font-weight:500;letter-spacing:.01em;text-transform:none;gap:4px 24px;flex-wrap:wrap;justify-content:flex-end}
+  .scholar-nav a{color:var(--onband);border-bottom:0;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:6px}
+  .scholar-nav a:hover{text-decoration-color:var(--gold)}
+  .scholar-nav a.active,.scholar-nav a[aria-current="page"]{color:var(--gold);text-decoration-color:var(--gold)}
   .scholar-header a:focus-visible,.scholar-footer a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
   @media (max-width:1179px){
     .scholar-header-inner{flex-direction:column;align-items:flex-start;gap:12px}
     .scholar-nav{justify-content:flex-start}
   }
   @media (max-width:760px){
-    .scholar-header-inner{padding:16px 16px 14px}
-    .scholar-brand{grid-template-columns:38px auto;column-gap:12px}
-    .scholar-brand::before{width:38px;height:38px;background-size:38px 38px}
-    .scholar-brand-title{font-size:23px}
-    .scholar-brand-kicker{font-size:13px;letter-spacing:.08em}
-    .scholar-nav{font-size:15px;gap:2px 16px}
+    .scholar-header-inner{padding:12px 16px 10px;gap:8px}
+    .scholar-brand{grid-template-columns:30px auto;column-gap:10px}
+    .scholar-brand::before{width:30px;height:30px;background-size:30px 30px}
+    .scholar-brand-title{font-size:20px}
+    .scholar-brand-kicker{font-size:11px;letter-spacing:.1em;margin:0 0 1px}
+    .scholar-nav{font-size:15px;gap:0 16px;line-height:2}
   }
   /* page head: crumbs, title, running head, notice */
   main.scholar-main{padding-top:30px}
-  .crumbs{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0 0 14px}
+  .crumbs{font-family:var(--sans);font-size:14.5px;color:var(--muted);margin:0 0 14px}
   .crumbs a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
   .crumbs a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
   .scholar-landing h1{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;color:var(--ink)}
-  .scholar-landing .subtitle{font-family:var(--serif);font-style:italic;color:var(--ink2)}
-  .lf-subnav{background:none;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:9px 0 10px;margin:0 0 22px;gap:6px 30px}
-  .lf-group-label{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;color:var(--muted)}
-  .lf-link{font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--ink2);border-bottom:2px solid transparent}
-  .lf-link:hover{color:var(--accent);border-bottom-color:var(--rule)}
-  .lf-cur{color:var(--accent);border-bottom-color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--accent)}
-  .lf-link:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
-  .bc-subnav{background:none;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:8px 0;gap:0 4px}
-  .bc-tab{background:none;border:0;border-radius:0;border-bottom:2px solid transparent;font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--ink2);min-width:0;flex:0 1 auto;padding:6px 12px}
-  .bc-tab:hover{background:none;color:var(--accent);border-bottom-color:var(--rule)}
-  .bc-tab-tool{background:none;color:var(--ink2);border-color:transparent}
+  .scholar-landing .subtitle{font-family:var(--serif);font-style:normal;color:var(--ink2)}
+  /* local navigation: grouped, and its links look like links (accent, underlined, larger sans); the current page is
+     shown in ink with a gilt bar, not as a link */
+  .lf-subnav{background:none;border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:12px 0 14px;margin:0 0 24px;gap:12px 40px}
+  .lf-group-label{display:block;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:0 0 4px}
+  .lf-links{gap:4px 20px}
+  .lf-link{font-family:var(--sans);font-size:17px;font-weight:600;line-height:1.5;color:var(--accent);border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--accent)}
+  .lf-link:hover{text-decoration-thickness:2px}
+  .lf-link.lf-cur{color:var(--ink);text-decoration:none;box-shadow:inset 0 -3px 0 var(--gold)}
+  .lf-link:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+  .bc-subnav{background:none;border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:8px 0;gap:2px 8px}
+  .bc-tab{background:none;border:0;border-radius:0;font-family:var(--sans);font-size:17px;font-weight:600;color:var(--accent);min-width:0;flex:0 1 auto;padding:6px 10px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+  .bc-tab:hover{background:none;text-decoration-thickness:2px}
+  .bc-tab-tool{background:none;color:var(--accent);border-color:transparent}
   .bc-tab-tool:hover{background:none}
-  .bc-tab-cur,.bc-tab-tool.bc-tab-cur{background:none;color:var(--accent);border-bottom-color:var(--gold);box-shadow:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
-  .banner{background:var(--surface);border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:12px 16px;font-family:var(--sans);font-size:13.5px;line-height:1.55;color:var(--ink2)}
-  .banner strong{font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--accent)}
+  .bc-tab-cur,.bc-tab-tool.bc-tab-cur{background:none;color:var(--ink);text-decoration:none;box-shadow:inset 0 -3px 0 var(--gold)}
+  .bc-tab:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .banner{background:var(--surface);border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:12px 16px;font-family:var(--sans);font-size:15px;line-height:1.55;color:var(--ink2)}
+  .banner strong{font-family:var(--sans);font-size:16px;font-weight:600;letter-spacing:.01em;font-variant-caps:normal;color:var(--accent)}
   /* footer: the band again, closing the page */
   .scholar-footer{background:var(--band);border-top:0;position:relative;margin-top:48px}
   .scholar-footer::before{content:"";position:absolute;left:0;right:0;top:-7px;height:7px;
     background:linear-gradient(var(--gold),var(--gold)) top/100% 1px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom/100% 3px no-repeat}
   .scholar-footer-inner{padding:18px 32px 22px}
-  .scholar-footer-nav{font-family:var(--serif);font-size:16px;letter-spacing:.06em;font-variant-caps:all-small-caps}
-  .scholar-footer-nav a{color:var(--onband)}
-  .scholar-footer-nav a:hover{color:var(--gold)}
-  .scholar-footer-note{font-family:var(--sans);font-size:13px;color:var(--onband2)}
+  .scholar-footer-nav{font-family:var(--sans);font-size:15.5px;font-weight:500;letter-spacing:.01em}
+  .scholar-footer-nav a{color:var(--onband);text-decoration:underline;text-decoration-color:var(--onband2);text-underline-offset:4px}
+  .scholar-footer-nav a:hover{color:var(--gold);text-decoration-color:var(--gold)}
+  .scholar-footer-note{font-family:var(--sans);font-size:14.5px;color:var(--onband2)}
   @media (max-width:760px){.scholar-footer-inner{padding:16px 16px 20px}}
   /* links in running text carry an underline, not colour alone (WCAG 1.4.1); navigation lists keep theirs plain */
   main :is(p,li,dd,figcaption,td,th) a:not(.lz-card):not(.lzr2-rowlink):not(nav a):not(.lzr2-toc a):not(.lzr2-ways a){text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:2px}
@@ -103,18 +108,18 @@
 
 
   .bc-lead{font-size:15px;line-height:1.6;color:var(--ink2);margin:0 0 8px;max-width:78ch}
-  .bc-note{font-size:12.5px;line-height:1.55;margin:0 0 8px;max-width:78ch}
+  .bc-note{font-size:14px;line-height:1.55;margin:0 0 8px;max-width:78ch}
   .bc-h2{margin:22px 0 8px}
-  .rq-demote{font-size:12.5px;line-height:1.55;color:var(--muted);background:#f4efe3;border:1px solid var(--rule);border-left:3px solid var(--goldink);border-radius:5px;padding:9px 13px;margin:0 0 12px;max-width:78ch}
+  .rq-demote{font-size:14px;line-height:1.55;color:var(--muted);background:#f4efe3;border:1px solid var(--rule);border-left:3px solid var(--goldink);border-radius:5px;padding:9px 13px;margin:0 0 12px;max-width:78ch}
   .rq-tiers{display:flex;flex-direction:column;gap:10px}
   .rq-tier{padding:12px 15px;border:1px solid var(--rule);border-left:3px solid #6f7f52;border-radius:5px;background:var(--surface)}
   .rq-tier-head{margin-bottom:4px}
   .rq-tier-name{font-weight:600;font-size:15px;color:var(--ink)}
-  .rq-count{font-size:11px;color:#4a5a2e;background:#eef1e4;border:1px solid #cdd6b6;border-radius:8px;padding:1px 7px;margin-left:6px}
-  .rq-rationale{font-size:12.5px;line-height:1.5;color:var(--ink2);margin-bottom:3px}
-  .rq-action{font-size:12.5px;line-height:1.5;color:var(--ink2);margin-bottom:5px}
-  .rq-ids{font-family:ui-monospace,SFMono-Regular,monospace;font-size:10.5px;color:var(--muted);line-height:1.5;word-break:break-word}
-  .rq-remaining{margin:2px 0 4px;padding-left:18px;font-size:13px;line-height:1.6;color:var(--ink2)}
+  .rq-count{font-size:13.5px;color:#4a5a2e;background:#eef1e4;border:1px solid #cdd6b6;border-radius:8px;padding:1px 7px;margin-left:6px}
+  .rq-rationale{font-size:14px;line-height:1.5;color:var(--ink2);margin-bottom:3px}
+  .rq-action{font-size:14px;line-height:1.5;color:var(--ink2);margin-bottom:5px}
+  .rq-ids{font-family:ui-monospace,SFMono-Regular,monospace;font-size:12.5px;color:var(--muted);line-height:1.5;word-break:break-word}
+  .rq-remaining{margin:2px 0 4px;padding-left:18px;font-size:14.5px;line-height:1.6;color:var(--ink2)}
   .rq-remaining li{padding:2px 0}
   .rq-grp{font-weight:600;color:var(--ink2)}
 
@@ -128,11 +133,11 @@
       <span class="scholar-brand-title">British Contexts</span>
     </a>
     <nav class="scholar-nav" aria-label="Primary">
-      <a href="https://mdcollier.github.io/historical-libraries-research/">Research Portal</a>
-      <a href="index.html">Home</a>
-      <a href="lafleche/index.html">La Flèche</a>
-      <a href="english/index.html">British Contexts</a>
+      <a href="https://mdcollier.github.io/historical-libraries-research/">Portal home</a>
+      <a href="index.html">Research index</a>
+      <a href="lafleche/index.html">Hume and La Flèche</a>
       <a href="founding-fathers/index.html">Libraries of the Founders</a>
+      <a href="english/index.html">British Contexts</a>
       <a href="about/index.html">About / Citation</a>
     </nav>
   </div>
@@ -182,7 +187,7 @@
 <footer class="scholar-footer">
   <div class="scholar-footer-inner">
     <nav class="scholar-footer-nav" aria-label="Site information">
-      <a href="index.html">Home</a>
+      <a href="index.html">Research index</a>
       <a href="about/index.html">About / Citation</a>
       <a href="https://mdcollier.github.io/historical-libraries-research/">Research Portal</a>
       <a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a>

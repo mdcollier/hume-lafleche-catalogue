@@ -23,8 +23,8 @@
   --paper: #f3f3f1; --surface: #ffffff; --ink2: #3b3636; --muted: #5d5757; --rule2: #e4e1de;
   --focus: #82202b; --band: #561019; --onband: #ffffff; --onband2: #eddcd8; --gold: #d6b35f; --goldink: #76581a;
   --ai: #41464d; --sel: #f6efdc; --tgt: #faf7ee; --stagefill: #ecebe8;
-  --serif: 'EB Garamond', Garamond, 'Times New Roman', serif;
-  --sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Source Serif 4', 'Source Serif Pro', 'EB Garamond', Georgia, serif;   /* EB Garamond: carried pages that load only it */
+  --sans: 'Source Sans 3', 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
 
@@ -33,8 +33,8 @@ html, body { margin: 0; padding: 0; }
 body.scholar-surface {
   background: var(--ground);
   color: var(--ink);
-  font-family: 'EB Garamond', Garamond, Baskerville, 'Baskerville Old Face', serif;
-  font-size: 16px;
+  font-family: var(--serif);
+  font-size:16px;
   line-height: 1.55;
 }
 
@@ -64,16 +64,16 @@ a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
 }
 .scholar-brand:hover { text-decoration: none; }
 .scholar-brand-kicker {
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 10px;
+  font-family: var(--sans);
+  font-size:12.5px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--mute); /* WCAG 1.4.3 */
   margin-bottom: 4px;
 }
 .scholar-brand-title {
-  font-family: 'EB Garamond', Garamond, serif;
-  font-size: 24px;
+  font-family: var(--serif);
+  font-size:24px;
   font-weight: 500;
   letter-spacing: -0.005em;
   color: var(--ink);
@@ -82,8 +82,8 @@ a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
   display: flex;
   align-items: baseline;
   gap: 24px;
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 11px;
+  font-family: var(--sans);
+  font-size:13.5px;
   text-transform: uppercase;
   letter-spacing: 0.16em;
 }
@@ -96,7 +96,7 @@ a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
 .scholar-nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
 .scholar-nav a.scholar-ops-link {
   color: var(--mute);
-  font-style: italic;
+  font-style:normal;
 }
 /* Narrow screens: the brand and the links stack, and the links wrap, so the header never makes a page scroll
    sideways. (The La Flèche pages carry the same rule in their own styles.) Wider screens are unaffected. */
@@ -124,16 +124,16 @@ main.scholar-embed {
 }
 
 .scholar-kicker {
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 10px;
+  font-family: var(--sans);
+  font-size:12.5px;
   text-transform: uppercase;
   letter-spacing: 0.22em;
   color: var(--mute);
   margin-bottom: 10px;
 }
 .scholar-kicker-small {
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 10px;
+  font-family: var(--sans);
+  font-size:12.5px;
   text-transform: uppercase;
   letter-spacing: 0.18em;
   color: var(--mute);
@@ -142,14 +142,14 @@ main.scholar-embed {
   border-left: 2px solid var(--accent);
   padding: 2px 0 2px 16px;
   margin: 24px 0;
-  font-style: italic;
+  font-style:normal;
   color: var(--ink-3);
   max-width: 760px;
-  font-size: 14.5px;
+  font-size:14.5px;
 }
-.scholar-muted { color: var(--mute); font-style: italic; }
+.scholar-muted { color: var(--mute); font-style:normal; }
 .scholar-h1 {
-  font-family: 'EB Garamond', Garamond, serif;
+  font-family: var(--serif);
   font-size: 2.1rem;
   font-weight: 500;
   line-height: 1.15;
@@ -157,7 +157,7 @@ main.scholar-embed {
   letter-spacing: -0.005em;
 }
 .scholar-h2 {
-  font-family: 'EB Garamond', Garamond, serif;
+  font-family: var(--serif);
   font-size: 1.2rem;
   font-weight: 600;
   margin: 0 0 8px 0;
@@ -166,7 +166,7 @@ main.scholar-embed {
 /* ---------- Landing page ---------- */
 
 .scholar-landing h1 {
-  font-family: 'EB Garamond', Garamond, serif;
+  font-family: var(--serif);
   font-size: 2.4rem;
   font-weight: 500;
   line-height: 1.1;
@@ -174,7 +174,7 @@ main.scholar-embed {
   letter-spacing: -0.008em;
 }
 .scholar-landing .subtitle {
-  font-style: italic;
+  font-style:normal;
   color: var(--ink-3);
   font-size: 1.1rem;
   margin-bottom: 28px;
@@ -199,29 +199,29 @@ main.scholar-embed {
   border-color: var(--accent);
 }
 .scholar-card .card-title {
-  font-family: 'EB Garamond', Garamond, serif;
+  font-family: var(--serif);
   font-size: 1.35rem;
   font-weight: 600;
   margin-bottom: 6px;
   color: var(--ink);
 }
 .scholar-card .card-desc {
-  font-size: 14px;
+  font-size:14px;
   color: var(--ink-3);
   line-height: 1.45;
 }
 .scholar-card .card-stats {
   margin-top: 10px;
-  font-size: 12.5px;
+  font-size:14px;
   color: var(--mute);
-  font-style: italic;
+  font-style:normal;
 }
 
 /* ---------- Text detail page ---------- */
 
 .scholar-breadcrumb {
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 11px;
+  font-family: var(--sans);
+  font-size:13.5px;
   text-transform: uppercase;
   letter-spacing: 0.18em;
   color: var(--mute);
@@ -237,9 +237,9 @@ main.scholar-embed {
 .scholar-text-detail .layer + .layer { border-top: 1px solid var(--rule); padding-top: 32px; }
 
 .scholar-text-detail .layer-a .scholar-title-line {
-  font-family: 'EB Garamond', Garamond, serif;
+  font-family: var(--serif);
   font-size: 1.3rem;
-  font-style: italic;
+  font-style:normal;
   color: var(--ink-2);
   margin-bottom: 10px;
 }
@@ -248,27 +248,27 @@ main.scholar-embed {
   color: var(--ink-3);
   margin-bottom: 18px;
 }
-.scholar-subsection { margin-top: 18px; font-size: 14px; }
+.scholar-subsection { margin-top: 18px; font-size:14px; }
 .scholar-subsection .scholar-kicker { margin-bottom: 4px; }
 .scholar-link { color: var(--accent); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
 .scholar-link:hover { text-decoration-color: var(--accent); }
-.scholar-confidence { margin-left: 10px; color: var(--mute); font-style: italic; font-size: 12px; }
+.scholar-confidence { margin-left: 10px; color: var(--mute); font-style:normal; font-size:14px; }
 
 .scholar-caveat {
   border-left: 2px solid var(--caveat);
   padding: 6px 0 6px 16px;
 }
 .scholar-caveat p {
-  font-style: italic;
+  font-style:normal;
   color: var(--ink-3);
-  font-size: 13.5px;
+  font-size:15px;
   margin: 0;
   line-height: 1.55;
 }
 
 /* Layer B — scholarly finding */
 .scholar-summary {
-  font-size: 15px;
+  font-size:15px;
   line-height: 1.6;
   color: var(--ink);
   margin: 0 0 22px 0;
@@ -285,8 +285,8 @@ main.scholar-embed {
 }
 .scholar-metrics .metric { display: flex; flex-direction: column; }
 .scholar-metrics .n {
-  font-family: 'EB Garamond', Garamond, serif;
-  font-size: 20px;
+  font-family: var(--serif);
+  font-size:20px;
   font-weight: 600;
   font-feature-settings: "tnum";
   color: var(--ink);
@@ -294,8 +294,8 @@ main.scholar-embed {
 }
 .scholar-metrics .n.accent { color: var(--accent); }
 .scholar-metrics .l {
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 10px;
+  font-family: var(--sans);
+  font-size:12.5px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--mute);
@@ -310,7 +310,7 @@ main.scholar-embed {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 13px;
+  font-size:14.5px;
   margin-bottom: 4px;
 }
 .scholar-section-distribution .label {
@@ -339,14 +339,14 @@ main.scholar-embed {
 }
 .scholar-section-distribution .count {
   width: 70px;
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 11px;
+  font-family: var(--sans);
+  font-size:13.5px;
   color: var(--ink-3);
 }
 .scholar-legend {
   margin-top: 10px;
-  font-size: 11px;
-  font-style: italic;
+  font-size:13.5px;
+  font-style:normal;
   color: var(--mute);
 }
 
@@ -360,21 +360,21 @@ main.scholar-embed {
   margin-bottom: 5px;
   flex-wrap: wrap;
 }
-.scholar-pairs .rank { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11px; color: var(--mute); }
-.scholar-pairs .section { font-size: 13px; font-weight: 600; }
+.scholar-pairs .rank { font-family: ui-monospace, SFMono-Regular, monospace; font-size:13.5px; color: var(--mute); }
+.scholar-pairs .section { font-size:14.5px; font-weight: 600; }
 .scholar-pairs .section.accent { color: var(--accent); }
-.scholar-pairs .score { font-size: 12px; color: var(--ink-3); font-family: ui-sans-serif, system-ui, sans-serif; }
-.scholar-pairs .stance { font-size: 11px; font-style: italic; color: var(--mute); }
+.scholar-pairs .score { font-size:14px; color: var(--ink-3); font-family: var(--sans); }
+.scholar-pairs .stance { font-size:13.5px; font-style:normal; color: var(--mute); }
 .scholar-pairs .pair-body {
   border-left: 2px solid #e5ddc6;
   padding-left: 14px;
-  font-size: 13.5px;
+  font-size:15px;
   line-height: 1.5;
 }
 .scholar-pairs .pair-body > div + div { margin-top: 6px; }
 .scholar-pairs .side {
-  font-family: ui-sans-serif, system-ui, sans-serif;
-  font-size: 10px;
+  font-family: var(--sans);
+  font-size:12.5px;
   text-transform: uppercase;
   letter-spacing: 0.14em;
   color: var(--mute);
@@ -383,7 +383,7 @@ main.scholar-embed {
 .scholar-secondary-link {
   display: inline-block;
   margin-top: 18px;
-  font-size: 12px;
+  font-size:14px;
   color: var(--mute);
 }
 .scholar-secondary-link a { color: var(--ink-3); }
@@ -392,8 +392,8 @@ main.scholar-embed {
   margin-top: 22px;
   padding-top: 14px;
   border-top: 1px dashed var(--rule);
-  font-family: 'EB Garamond', Garamond, serif;
-  font-size: 13.5px;
+  font-family: var(--serif);
+  font-size:15px;
 }
 .scholar-report-link a {
   display: inline-block;
@@ -409,7 +409,7 @@ main.scholar-embed {
 
 /* Layer D — technical record (collapsed) */
 .technical-record {
-  font-size: 12.5px;
+  font-size:14px;
   color: var(--ink-2);
 }
 .technical-record summary {
@@ -421,14 +421,14 @@ main.scholar-embed {
   color: var(--mute);
 }
 .technical-record summary::-webkit-details-marker { display: none; }
-.technical-record summary::before { content: "▸"; font-size: 10px; color: var(--accent); }
+.technical-record summary::before { content: "▸"; font-size:12.5px; color: var(--accent); }
 .technical-record[open] summary::before { content: "▾"; }
 .technical-record summary:hover { color: var(--accent); }
 .technical-record summary .scholar-kicker { margin: 0; }
 .tech-kv {
   margin: 16px 0 0;
   font-family: ui-monospace, SFMono-Regular, monospace;
-  font-size: 12px;
+  font-size:14px;
   display: grid;
   grid-template-columns: max-content 1fr;
   gap: 4px 16px;
@@ -437,9 +437,9 @@ main.scholar-embed {
 .tech-kv dd { margin: 0; color: var(--ink); word-break: break-all; }
 .tech-notes { margin-top: 16px; }
 .tech-notes p {
-  font-family: 'EB Garamond', Garamond, serif;
-  font-style: italic;
-  font-size: 13px;
+  font-family: var(--serif);
+  font-style:normal;
+  font-size:14.5px;
   color: var(--ink-2);
 }
 
@@ -455,15 +455,15 @@ main.scholar-embed {
   padding: 0 32px;
 }
 .scholar-embed-header h1 {
-  font-family: 'EB Garamond', Garamond, serif;
+  font-family: var(--serif);
   font-size: 1.8rem;
   font-weight: 500;
   margin: 0 0 4px 0;
 }
 .scholar-embed-header .subtitle {
-  font-style: italic;
+  font-style:normal;
   color: var(--ink-3);
-  font-size: 14px;
+  font-size:14px;
 }
 .scholar-embed-mount {
   background: var(--ground);
@@ -474,6 +474,6 @@ main.scholar-embed {
   padding: 24px;
   border: 1px dashed var(--rule);
   background: #fff;
-  font-style: italic;
+  font-style:normal;
   color: var(--ink-3);
 }

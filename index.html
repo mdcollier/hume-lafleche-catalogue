@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Research pages — Historical Libraries Research Portal</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<title>Research index — Historical Libraries Research Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/scholar.css">
 <style>
   .crumbs{font-size:12px;color:var(--muted);margin:0 0 8px}
@@ -41,54 +41,59 @@
   .scholar-brand{display:grid;grid-template-columns:46px auto;grid-template-rows:auto auto;column-gap:14px;align-items:center;color:var(--onband)}
   .scholar-brand::before{content:"";grid-row:1/3;width:46px;height:46px;
     background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46'%3E%3Cg fill='none' stroke='%23d6b35f' stroke-linecap='round'%3E%3Cpath stroke-width='3' d='M6 8v8M6 19v8M6 30v8M40 8v8M40 19v8M40 30v8'/%3E%3Cpath stroke-width='2' d='M9 12C23 12 23 34 37 34M9 34C23 34 23 12 37 12M9 23H37'/%3E%3C/g%3E%3C/svg%3E") center/46px 46px no-repeat}
-  .scholar-brand-kicker{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.16em;text-transform:none;font-variant-caps:all-small-caps;color:var(--gold);margin:0 0 3px;white-space:nowrap}
+  .scholar-brand-kicker{font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 4px;white-space:nowrap}
   .scholar-brand-title{font-family:var(--serif);font-style:italic;font-size:27px;font-weight:400;letter-spacing:0;color:var(--onband)}
-  .scholar-nav{font-family:var(--serif);font-size:16px;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;gap:4px 22px;flex-wrap:wrap;justify-content:flex-end}
-  .scholar-nav a{color:var(--onband);border-bottom:1px solid transparent}
-  .scholar-nav a:hover,.scholar-nav a.active{color:var(--gold);border-bottom-color:var(--gold)}
+  .scholar-nav{font-family:var(--sans);font-size:16px;font-weight:500;letter-spacing:.01em;text-transform:none;gap:4px 24px;flex-wrap:wrap;justify-content:flex-end}
+  .scholar-nav a{color:var(--onband);border-bottom:0;text-decoration:underline;text-decoration-color:transparent;text-decoration-thickness:2px;text-underline-offset:6px}
+  .scholar-nav a:hover{text-decoration-color:var(--gold)}
+  .scholar-nav a.active,.scholar-nav a[aria-current="page"]{color:var(--gold);text-decoration-color:var(--gold)}
   .scholar-header a:focus-visible,.scholar-footer a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
   @media (max-width:1179px){
     .scholar-header-inner{flex-direction:column;align-items:flex-start;gap:12px}
     .scholar-nav{justify-content:flex-start}
   }
   @media (max-width:760px){
-    .scholar-header-inner{padding:16px 16px 14px}
-    .scholar-brand{grid-template-columns:38px auto;column-gap:12px}
-    .scholar-brand::before{width:38px;height:38px;background-size:38px 38px}
-    .scholar-brand-title{font-size:23px}
-    .scholar-brand-kicker{font-size:13px;letter-spacing:.08em}
-    .scholar-nav{font-size:15px;gap:2px 16px}
+    .scholar-header-inner{padding:12px 16px 10px;gap:8px}
+    .scholar-brand{grid-template-columns:30px auto;column-gap:10px}
+    .scholar-brand::before{width:30px;height:30px;background-size:30px 30px}
+    .scholar-brand-title{font-size:20px}
+    .scholar-brand-kicker{font-size:11px;letter-spacing:.1em;margin:0 0 1px}
+    .scholar-nav{font-size:15px;gap:0 16px;line-height:2}
   }
   /* page head: crumbs, title, running head, notice */
   main.scholar-main{padding-top:30px}
-  .crumbs{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0 0 14px}
+  .crumbs{font-family:var(--sans);font-size:14.5px;color:var(--muted);margin:0 0 14px}
   .crumbs a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
   .crumbs a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
   .scholar-landing h1{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;color:var(--ink)}
-  .scholar-landing .subtitle{font-family:var(--serif);font-style:italic;color:var(--ink2)}
-  .lf-subnav{background:none;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:9px 0 10px;margin:0 0 22px;gap:6px 30px}
-  .lf-group-label{font-family:var(--serif);font-size:15px;font-weight:500;letter-spacing:.08em;text-transform:none;font-variant-caps:all-small-caps;color:var(--muted)}
-  .lf-link{font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--ink2);border-bottom:2px solid transparent}
-  .lf-link:hover{color:var(--accent);border-bottom-color:var(--rule)}
-  .lf-cur{color:var(--accent);border-bottom-color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--accent)}
-  .lf-link:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
-  .bc-subnav{background:none;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:8px 0;gap:0 4px}
-  .bc-tab{background:none;border:0;border-radius:0;border-bottom:2px solid transparent;font-family:var(--serif);font-size:16.5px;font-weight:500;color:var(--ink2);min-width:0;flex:0 1 auto;padding:6px 12px}
-  .bc-tab:hover{background:none;color:var(--accent);border-bottom-color:var(--rule)}
-  .bc-tab-tool{background:none;color:var(--ink2);border-color:transparent}
+  .scholar-landing .subtitle{font-family:var(--serif);font-style:normal;color:var(--ink2)}
+  /* local navigation: grouped, and its links look like links (accent, underlined, larger sans); the current page is
+     shown in ink with a gilt bar, not as a link */
+  .lf-subnav{background:none;border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:12px 0 14px;margin:0 0 24px;gap:12px 40px}
+  .lf-group-label{display:block;font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:0 0 4px}
+  .lf-links{gap:4px 20px}
+  .lf-link{font-family:var(--sans);font-size:17px;font-weight:600;line-height:1.5;color:var(--accent);border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--accent)}
+  .lf-link:hover{text-decoration-thickness:2px}
+  .lf-link.lf-cur{color:var(--ink);text-decoration:none;box-shadow:inset 0 -3px 0 var(--gold)}
+  .lf-link:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+  .bc-subnav{background:none;border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:8px 0;gap:2px 8px}
+  .bc-tab{background:none;border:0;border-radius:0;font-family:var(--sans);font-size:17px;font-weight:600;color:var(--accent);min-width:0;flex:0 1 auto;padding:6px 10px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+  .bc-tab:hover{background:none;text-decoration-thickness:2px}
+  .bc-tab-tool{background:none;color:var(--accent);border-color:transparent}
   .bc-tab-tool:hover{background:none}
-  .bc-tab-cur,.bc-tab-tool.bc-tab-cur{background:none;color:var(--accent);border-bottom-color:var(--gold);box-shadow:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
-  .banner{background:var(--surface);border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:12px 16px;font-family:var(--sans);font-size:13.5px;line-height:1.55;color:var(--ink2)}
-  .banner strong{font-family:var(--serif);font-size:16px;font-weight:600;letter-spacing:.06em;font-variant-caps:all-small-caps;color:var(--accent)}
+  .bc-tab-cur,.bc-tab-tool.bc-tab-cur{background:none;color:var(--ink);text-decoration:none;box-shadow:inset 0 -3px 0 var(--gold)}
+  .bc-tab:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .banner{background:var(--surface);border:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);border-radius:0;padding:12px 16px;font-family:var(--sans);font-size:15px;line-height:1.55;color:var(--ink2)}
+  .banner strong{font-family:var(--sans);font-size:16px;font-weight:600;letter-spacing:.01em;font-variant-caps:normal;color:var(--accent)}
   /* footer: the band again, closing the page */
   .scholar-footer{background:var(--band);border-top:0;position:relative;margin-top:48px}
   .scholar-footer::before{content:"";position:absolute;left:0;right:0;top:-7px;height:7px;
     background:linear-gradient(var(--gold),var(--gold)) top/100% 1px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom/100% 3px no-repeat}
   .scholar-footer-inner{padding:18px 32px 22px}
-  .scholar-footer-nav{font-family:var(--serif);font-size:16px;letter-spacing:.06em;font-variant-caps:all-small-caps}
-  .scholar-footer-nav a{color:var(--onband)}
-  .scholar-footer-nav a:hover{color:var(--gold)}
-  .scholar-footer-note{font-family:var(--sans);font-size:13px;color:var(--onband2)}
+  .scholar-footer-nav{font-family:var(--sans);font-size:15.5px;font-weight:500;letter-spacing:.01em}
+  .scholar-footer-nav a{color:var(--onband);text-decoration:underline;text-decoration-color:var(--onband2);text-underline-offset:4px}
+  .scholar-footer-nav a:hover{color:var(--gold);text-decoration-color:var(--gold)}
+  .scholar-footer-note{font-family:var(--sans);font-size:14.5px;color:var(--onband2)}
   @media (max-width:760px){.scholar-footer-inner{padding:16px 16px 20px}}
   /* links in running text carry an underline, not colour alone (WCAG 1.4.1); navigation lists keep theirs plain */
   main :is(p,li,dd,figcaption,td,th) a:not(.lz-card):not(.lzr2-rowlink):not(nav a):not(.lzr2-toc a):not(.lzr2-ways a){text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:2px}
@@ -102,27 +107,46 @@
   main a:focus-visible,main button:focus-visible,main summary:focus-visible,main select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 
 
-  .lz-home-lead{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:7px;background:var(--surface);padding:20px 24px 16px;margin:6px 0 26px}
-  .lz-home-kicker{font-family:ui-sans-serif,system-ui,sans-serif;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-  .lz-home-lead h2{font-family:'EB Garamond',serif;font-size:1.75rem;font-weight:500;line-height:1.15;color:var(--ink);margin:0 0 8px}
-  .lz-home-p{font-size:16px;line-height:1.55;color:var(--ink);margin:0 0 6px;max-width:74ch}
-  .lz-home-ceiling{font-size:13.5px;line-height:1.55;color:var(--ink2);margin:0 0 12px;max-width:80ch}
-  .lz-home-counts{display:flex;flex-wrap:wrap;gap:8px 12px;list-style:none;margin:0 0 12px;padding:0}
-  .lz-home-counts a{display:flex;align-items:baseline;gap:7px;border:1px solid var(--rule);border-radius:6px;background:#fff;padding:6px 14px;color:inherit;text-decoration:none}
-  .lz-home-counts a:hover{border-color:var(--accent)}
-  .lz-home-counts b{font-family:'EB Garamond',serif;font-size:1.7rem;font-weight:600;line-height:1;color:var(--ink)}
-  .lz-home-counts span{font-family:ui-sans-serif,system-ui,sans-serif;font-size:12px;color:var(--muted)}
-  .lz-home-links{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;font-size:14px;font-weight:600}
-  .lz-home-links a{color:var(--accent)}
-  .root-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
-  .root-card{display:flex;flex-direction:column;padding:22px 22px 18px;border:1px solid var(--rule);border-top:3px solid var(--goldink);border-radius:7px;background:var(--surface);text-decoration:none;color:inherit;transition:border-color .15s,box-shadow .15s,transform .15s}
-  .root-card:hover{border-color:var(--accent);box-shadow:0 3px 14px rgba(0,0,0,.08);transform:translateY(-2px)}
-  .card-kicker{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-  .card-label{font-family:'EB Garamond',serif;font-size:1.5rem;line-height:1.15;color:var(--ink);margin-bottom:8px}
-  .card-sub{font-size:13px;line-height:1.55;color:var(--ink2);flex:1}
-  .card-cta{margin-top:14px;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.01em}
-  .root-card:hover .card-cta{text-decoration:underline}
-  .root-scope{font-size:12.5px;color:var(--muted);line-height:1.55;border-top:1px solid var(--rule2);padding-top:14px;margin-top:24px}
+  .ri-intro{font-size:19px;line-height:1.55;max-width:46rem;margin:0 0 8px;color:var(--ink2)}
+  .ri-sec{border-top:2px solid var(--ink);margin:34px 0 0;padding-top:14px;counter-increment:ri}
+  .ri-sec.ri-supporting{border-top:1px solid var(--rule)}
+  main{counter-reset:ri}
+  .ri-role{font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--goldink);margin:0 0 2px}
+  .ri-supporting .ri-role{color:var(--muted)}
+  .ri-h{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.15;margin:0 0 6px}
+  .ri-supporting .ri-h{font-size:26px}
+  .ri-h a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:6px}
+  .ri-h a:hover{color:var(--accent)}
+  .ri-h a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+  .ri-status{font-family:var(--sans);font-size:15px;color:var(--ink2);margin:0 0 8px}
+  .ri-status span{font-weight:700}
+  .ri-desc{font-size:18px;line-height:1.6;max-width:46rem;margin:0 0 14px}
+  .ri-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:4px 34px;margin:6px 0 4px}
+  .ri-col-h{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:8px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--rule)}
+  .ri-links{list-style:none;margin:0;padding:0}
+  .ri-links li{margin:0 0 7px;font-family:var(--sans);font-size:17px;line-height:1.4}
+  .ri-links a{font-weight:600;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  .ri-links a:hover{text-decoration-thickness:2px}
+  .ri-links a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .ri-note{display:block;font-size:14.5px;font-weight:400;color:var(--ink2);margin-top:1px}
+  .ri-inline{display:flex;flex-wrap:wrap;gap:4px 24px}
+  .ri-about{border-top:1px solid var(--rule)}
+  .ri-about .ri-desc{font-family:var(--sans);font-size:15px;color:var(--ink2)}
+  /* the lead block: ruled figures, not boxes */
+  .lz-home-lead{margin:10px 0 14px;max-width:none}
+  .lz-home-lead h3{font-family:var(--serif);font-size:21px;font-weight:600;margin:0 0 4px}
+  .lz-home-p{font-size:17.5px;line-height:1.55;max-width:46rem;margin:0 0 6px}
+  .lz-home-ceiling{font-family:var(--sans);font-size:14.5px;line-height:1.5;color:var(--ink2);border-left:3px solid var(--accent);padding:1px 0 1px 12px;max-width:46rem;margin:0 0 10px}
+  .lz-home-counts{list-style:none;margin:0 0 6px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:0 22px;border-top:1px solid var(--ink)}
+  .lz-home-counts li{border-bottom:1px solid var(--rule2)}
+  main .lz-home-counts a{display:block;padding:8px 0 9px;text-decoration:none;color:var(--ink)}
+  .lz-home-counts b{display:block;font-family:var(--serif);font-size:30px;font-weight:600;line-height:1.1;color:var(--accent)}
+  .lz-home-counts span{display:block;font-family:var(--sans);font-size:14.5px;color:var(--ink2);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+  .lz-home-counts a:hover span{text-decoration-color:var(--accent)}
+  .lz-home-counts a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .lz-home-links{display:flex;flex-wrap:wrap;gap:4px 22px;margin:6px 0 0;font-family:var(--sans);font-size:16px}
+  .lz-home-links a{font-weight:600;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+  @media (max-width:760px){ .ri-h{font-size:27px} .ri-supporting .ri-h{font-size:23px} }
 
 </style>
 </head>
@@ -131,65 +155,124 @@
   <div class="scholar-header-inner">
     <a class="scholar-brand" href="index.html">
       <span class="scholar-brand-kicker">Historical Libraries Research Portal</span>
-      <span class="scholar-brand-title">Research pages</span>
+      <span class="scholar-brand-title">Research index</span>
     </a>
     <nav class="scholar-nav" aria-label="Primary">
-      <a href="https://mdcollier.github.io/historical-libraries-research/">Research Portal</a>
-      <a href="index.html">Home</a>
-      <a href="lafleche/index.html">La Flèche</a>
-      <a href="english/index.html">British Contexts</a>
+      <a href="https://mdcollier.github.io/historical-libraries-research/">Portal home</a>
+      <a href="index.html">Research index</a>
+      <a href="lafleche/index.html">Hume and La Flèche</a>
       <a href="founding-fathers/index.html">Libraries of the Founders</a>
+      <a href="english/index.html">British Contexts</a>
       <a href="about/index.html">About / Citation</a>
     </nav>
   </div>
 </header>
 <main class="scholar-main scholar-landing">
-  <h1>Research pages</h1>
-  <div class="subtitle">Digital tools for studying early modern intellectual history.</div>
+  <h1>Research index</h1>
+  <div class="subtitle">Historical sources, comparative investigations and research instruments</div>
 
-  <section class="lz-home-lead" aria-labelledby="lz-home-lead-h">
-    <div class="lz-home-kicker">La Flèche study</div>
-    <h2 id="lz-home-lead-h">The La Flèche library catalogue and Hume: comparisons and zones</h2>
-    <p class="lz-home-p">Books recorded in the catalogue of the library of the Jesuit college at La Flèche, the town where Hume lived from 1735 to 1737, are compared passage by passage with Hume&#39;s texts.</p>
-    <p class="lz-home-ceiling">These pages record textual relations that may warrant historical investigation. They are not evidence that Hume read, used, borrowed from, recalled or replied to any of these books.</p>
-    <ul class="lz-home-counts">
-      <li><a href="lafleche/zones/index.html"><b>2</b><span>putative zones</span></a></li>
-      <li><a href="lafleche/zones/index.html"><b>3</b><span>recorded zones</span></a></li>
-      <li><a href="lafleche/works/index.html"><b>53</b><span>works with a page</span></a></li>
-      <li><a href="lafleche/comparisons/index.html"><b>53</b><span>comparisons, held for 9 works</span></a></li>
-      <li><a href="lafleche/texts/index.html"><b>19</b><span>works with published working texts (22 texts)</span></a></li>
-      <li><a href="lafleche/texts/index.html#earlier-format"><b>4</b><span>works with earlier source previews</span></a></li>
-    </ul>
-    <p class="lz-home-links"><a href="lafleche/index.html">La Flèche overview →</a><a href="lafleche/zones/index.html">Zones →</a><a href="lafleche/studies/index.html">Studies →</a></p>
+  <p class="ri-intro">An index into the historical sources, comparative investigations and research instruments of the programme. The research, its questions and its investigations are introduced on the <a href="https://mdcollier.github.io/historical-libraries-research/">Research Portal</a>.</p>
+  <section class="ri-sec" id="hume-and-la-fleche" aria-labelledby="hume-and-la-fleche-h">
+    <p class="ri-role">Principal investigation</p>
+    <h2 class="ri-h" id="hume-and-la-fleche-h"><a href="lafleche/index.html">Hume and La Flèche</a></h2>
+    <p class="ri-status"><span>Status:</span> Active research</p>
+    <p class="ri-desc">Hume&#39;s relationship to French philosophy, beginning from the library of the Jesuit college at La Flèche, where he lived from 1735 to 1737. The library&#39;s catalogue was compiled in 1776–1777; it does not by itself show which books were there in Hume&#39;s time.</p>
+    <section class="lz-home-lead" aria-labelledby="lz-home-lead-h">
+      <h3 id="lz-home-lead-h">The La Flèche library catalogue and Hume: comparisons and zones</h3>
+      <p class="lz-home-p">Books recorded in the catalogue of the library of the Jesuit college at La Flèche, the town where Hume lived from 1735 to 1737, are compared passage by passage with Hume&#39;s texts.</p>
+      <p class="lz-home-ceiling">These pages record textual relations that may warrant historical investigation. They are not evidence that Hume read, used, borrowed from, recalled or replied to any of these books.</p>
+      <ul class="lz-home-counts">
+        <li><a href="lafleche/zones/index.html"><b>2</b><span>putative zones</span></a></li>
+        <li><a href="lafleche/zones/index.html"><b>3</b><span>recorded zones</span></a></li>
+        <li><a href="lafleche/works/index.html"><b>53</b><span>works with a page</span></a></li>
+        <li><a href="lafleche/comparisons/index.html"><b>53</b><span>comparisons, held for 9 works</span></a></li>
+        <li><a href="lafleche/texts/index.html"><b>19</b><span>works with published working texts (22 texts)</span></a></li>
+        <li><a href="lafleche/texts/index.html#earlier-format"><b>4</b><span>works with earlier source previews</span></a></li>
+      </ul>
+      <p class="lz-home-links"><a href="lafleche/index.html">Hume and La Flèche overview →</a><a href="lafleche/zones/index.html">Zones of convergence →</a><a href="lafleche/studies/index.html">Studies →</a></p>
+    </section>
+    <div class="ri-cols">
+      <div class="ri-col">
+        <h3 class="ri-col-h">Historical sources</h3>
+        <ul class="ri-links">
+          <li><a href="lafleche/catalogue/index.html">The 1776–1777 catalogue</a> <span class="ri-note">Its sections and the works examined in each. A complete browsable catalogue is prospective, pending permission to reuse the records of the modern edition.</span></li>
+          <li><a href="lafleche/works/index.html">Works</a> <span class="ri-note">Catalogue entries, editions and the copies consulted.</span></li>
+          <li><a href="lafleche/texts/index.html">Working texts</a> <span class="ri-note">Machine-read texts, citable by paragraph.</span></li>
+        </ul>
+      </div>
+      <div class="ri-col">
+        <h3 class="ri-col-h">Comparative research</h3>
+        <ul class="ri-links">
+          <li><a href="lafleche/zones/regis-ehu10-testimony/index.html">Testimony and miracles</a> <span class="ri-note">Régis and Hume: a putative zone, with its argument alignment.</span></li>
+          <li><a href="lafleche/zones/index.html">Zones of convergence</a> <span class="ri-note">Where a French work and a section of Hume converge.</span></li>
+          <li><a href="lafleche/comparisons/index.html">Comparisons</a> <span class="ri-note">Passages of French works set beside passages of Hume.</span></li>
+          <li><a href="lafleche/by-hume-section/index.html">By section of Hume</a> <span class="ri-note">The same research arranged by Hume&#39;s texts.</span></li>
+        </ul>
+      </div>
+      <div class="ri-col">
+        <h3 class="ri-col-h">Research record</h3>
+        <ul class="ri-links">
+          <li><a href="lafleche/method/index.html">Method</a></li>
+          <li><a href="lafleche/studies/index.html">Studies</a></li>
+          <li><a href="lafleche/corrections/index.html">Corrections</a></li>
+          <li><a href="lafleche/glossary/index.html">Glossary</a></li>
+          <li><a href="lafleche/data/index.html">Data</a></li>
+        </ul>
+      </div>
+    </div>
   </section>
-  <div class="root-cards">
-    <a class="root-card" href="lafleche/index.html">
-      <div class="card-kicker">Main current focus</div>
-      <div class="card-label">La Flèche library catalogue (1776–1777)</div>
-      <div class="card-sub">Catalogue orientation, approved source previews, method records, and review tools for the 1776–1777 catalogue of the library of the former Jesuit college at La Flèche, associated with Hume&#39;s residence at La Flèche in the 1730s.</div>
-      <div class="card-cta">Open La Flèche project →</div>
-    </a>
-    <a class="root-card" href="english/index.html">
-      <div class="card-kicker">Comparison track</div>
-      <div class="card-label">British Contexts</div>
-      <div class="card-sub">A comparison track drawing on English Philosophical Texts Online, developed and maintained by Amyas Merivale, and using the project&#39;s architecture to surface candidate comparison relations among Hume, Berkeley, and other early modern British philosophers for scholarly review.</div>
-      <div class="card-cta">Open British Contexts →</div>
-    </a>
-    <a class="root-card" href="founding-fathers/index.html">
-      <div class="card-kicker">Planned track</div>
-      <div class="card-label">American Founders</div>
-      <div class="card-sub">A planned track using the project&#39;s architecture to support scholarly review of candidate intersections between Hume&#39;s political and economic essays, Scottish Enlightenment texts, and writings associated with the American founders.</div>
-      <div class="card-cta">American Founders (planned) →</div>
-    </a>
-  </div>
-  <p class="root-scope">Scope note: source texts shown here are working project texts. They may be OCR-corrected, machine-assisted, or normalized for readability. They are not diplomatic transcriptions or critical editions, and residual errors may remain. The site does not claim Humean influence, contact, source-dependence, discovery, validation, recall, or coverage.</p>
-  <p class="scholar-muted" style="font-size:12px;margin:12px 0 0"><a class="scholar-link" href="legacy/index.html">Archive</a></p>
+  <section class="ri-sec" id="libraries-of-the-founders" aria-labelledby="libraries-of-the-founders-h">
+    <p class="ri-role">Principal investigation</p>
+    <h2 class="ri-h" id="libraries-of-the-founders-h"><a href="founding-fathers/index.html">Libraries of the Founders</a></h2>
+    <p class="ri-status"><span>Status:</span> In preparation; calibration pilot completed</p>
+    <p class="ri-desc">The intellectual formation of the American Founders and their relationship to the Scottish Enlightenment. The reconstruction of individual Founders&#39; libraries is a continuing research objective; the collections below are preparatory.</p>
+    <div class="ri-cols">
+      <div class="ri-col">
+        <h3 class="ri-col-h">Collections</h3>
+        <ul class="ri-links">
+          <li><a href="founding-fathers/founders.html">Founders corpus</a> <span class="ri-note">Founder entries and documentary editions.</span></li>
+          <li><a href="founding-fathers/scottish-thinkers.html">Scottish thinkers catalogue</a> <span class="ri-note">Authors, works, editions and availability.</span></li>
+        </ul>
+      </div>
+      <div class="ri-col">
+        <h3 class="ri-col-h">Research instruments</h3>
+        <ul class="ri-links">
+          <li><a href="founding-fathers/pairings.html">Pairing browser</a> <span class="ri-note">Every founder-and-thinker pairing; no pair-level finding is displayed.</span></li>
+          <li><a href="experiments/index.html">Method studies</a> <span class="ri-note">Including the completed internal calibration pilot.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="ri-sec ri-supporting" id="british-contexts" aria-labelledby="british-contexts-h">
+    <p class="ri-role">Supporting comparative resource</p>
+    <h2 class="ri-h" id="british-contexts-h"><a href="english/index.html">British Contexts</a></h2>
+    <p class="ri-status"><span>Status:</span> Comparison and calibration resource</p>
+    <p class="ri-desc">Early modern British philosophical texts from English Philosophical Texts Online, developed and maintained by Amyas Merivale, used to compare and calibrate the project&#39;s methods. It supports the two investigations and is not an investigation of its own.</p>
+    <div class="ri-cols">
+      <div class="ri-col">
+        <h3 class="ri-col-h">Resources</h3>
+        <ul class="ri-links">
+          <li><a href="scholar_english-track2.html">Catalogue of comparison texts</a></li>
+          <li><a href="english/relations/index.html">Relation records</a></li>
+          <li><a href="english/dossiers/index.html">Dossiers</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="ri-sec ri-about" id="about-these-pages" aria-labelledby="about-these-pages-h">
+    <h2 class="ri-h" id="about-these-pages-h">About these pages</h2>
+    <p class="ri-desc">Scope note: source texts shown here are working project texts. They may be OCR-corrected, machine-assisted, or normalized for readability. They are not diplomatic transcriptions or critical editions, and residual errors may remain. The site does not claim Humean influence, contact, source-dependence, discovery, validation, recall, or coverage.</p>
+    <ul class="ri-links ri-inline">
+      <li><a href="about/index.html">About and citation</a></li>
+      <li><a href="legacy/index.html">Archive of earlier versions</a></li>
+    </ul>
+  </section>
 
 </main>
 <footer class="scholar-footer">
   <div class="scholar-footer-inner">
     <nav class="scholar-footer-nav" aria-label="Site information">
-      <a href="index.html">Home</a>
+      <a href="index.html">Research index</a>
       <a href="about/index.html">About / Citation</a>
       <a href="https://mdcollier.github.io/historical-libraries-research/">Research Portal</a>
       <a href="https://mdcollier.github.io/historical-libraries/">Historical Libraries</a>
